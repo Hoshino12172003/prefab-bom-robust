@@ -1,0 +1,20 @@
+{
+  "runroot": "<REPOSITORY_ROOT>\\experiments\\b0_operating_regime_runs\\20261203_143928",
+  "stage_root": "D:\\b0_operating_logs\\20261203_143928",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "engineering_code": {
+    "scripts\\run_b0_operating_regime_pilot.py": "ca502adf1a07b0af3c1aa16663ba1b0bedf97211b660178227649c9f1a478202",
+    "scripts\\prepare_b0_operating_regime_pilot.py": "f11e424a0a850aab81c30a1dd84a7359286ca58f6bf1ff73e7a9b9e3c159e50c",
+    "tests\\test_b0_operating_regime.py": "d1c1c4dfeda8368ddf16a314a8af6a0e0f878fd98cb0c6123eea4e3605796fe1",
+    "src\\prefab_b0_operating_regime\\__init__.py": "a77dfdd42356d81de4b7c30cf10661906279ac38f684ef5e7b3c80ba58a7e650",
+    "src\\prefab_b0_operating_regime\\design.py": "8d466e0c3c576eb919d1e1201cc389c1118aa10983638c904594bf1855e2dc13",
+    "src\\prefab_b0_efficiency\\timing.py": "31d784515aa6a065842569ef149c20fa8ed7b721dbfcc5ae1297a84f3c660d86"
+  },
+  "frozen_files": {
+    "docs\\phase22_b0_operating_regime_pilot\\frozen_tasks.json": "a5154f235a5512bd5f7a400c1503d1c3032b923bb240378ae02d4ffb49e98ffd",
+    "docs\\phase22_b0_operating_regime_pilot\\frozen_policy_sources.json": "f27c8f679c94464d1ce94c13c9c4821de549a09cbea2674712879f5649ad958f",
+    "docs\\phase22_b0_operating_regime_pilot\\execution_config.json": "872b1611c0022eee1aa9ce57fad0510820edbb2640f1995835583a833dcb1c47",
+    "docs\\phase22_b0_operating_regime_pilot\\operating_regime_protocol.md": "77aaf178bb8537e8975de4e2a1e3a71cf555aad04864dfb991eeeab549db0f65",
+    "docs\\phase22_b0_operating_regime_pilot\\freeze_receipt.json": "8a393982f330ed68b1350bf2a894c44c07ce3549cbd6d6cb85cfde1fa8da2d09"
+  }
+}

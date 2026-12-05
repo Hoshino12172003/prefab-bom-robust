@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checks": {
+    "18_original_sources_registered": true,
+    "23_distinct_evidence_records": true,
+    "evidence_sources_resolve": true,
+    "original_urls_and_locators_present": true,
+    "source_grades_preserved": true,
+    "no_direct_current_instance_calibration_claim": true,
+    "30_parameter_rows": true,
+    "new_target_bounds_null_and_blocked": true,
+    "no_formal_parameter_assignments": true,
+    "12_cost_rows_with_scope_fields": true,
+    "42_prior_parameters_reviewed_without_replacement": true,
+    "prior_names_and_classifications_match": true,
+    "12_open_gaps": true,
+    "24_access_records": true,
+    "preparation_window_evidence.csv_rows_and_identity": true,
+    "production_capacity_evidence.csv_rows_and_identity": true,
+    "transportation_capacity_evidence.csv_rows_and_identity": true,
+    "arithmetic_reference_consistency": true,
+    "1545_protected_inputs_unchanged": true,
+    "tracked_workspace_state_unchanged": true,
+    "no_unrelated_new_or_removed_untracked_entries": true,
+    "10_required_deliverables_present": true
+  },
+  "check_count": 22,
+  "protected_input_files": 1545,
+  "changed_protected_inputs": [],
+  "scope": "Static metadata, arithmetic and local input integrity; no solver or model execution",
+  "not_claimed": "Automated validation does not independently prove external-source interpretation"
+}

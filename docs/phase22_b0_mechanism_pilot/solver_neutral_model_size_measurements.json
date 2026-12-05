@@ -1,0 +1,206 @@
+[
+  {
+    "label": "A_NR",
+    "mode": "A",
+    "W": 22,
+    "scenarios": 1,
+    "variables": 4932,
+    "integer_variables": 4932,
+    "constraints": 2927,
+    "nonzeros": 13000,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 4,
+      "integer_variables": 4,
+      "constraints": 7,
+      "nonzeros": 18
+    },
+    "build_wall_seconds": 0.07027029991149902,
+    "RSS_after_build": 58642432,
+    "peak_sampled_process_RSS": 58642432,
+    "recourse_signature": "c1eb9464550cb5a24e94a34e8681fc75035c0a91af936528b598e985cbbde351"
+  },
+  {
+    "label": "P0_NR",
+    "mode": "P0",
+    "W": 22,
+    "scenarios": 1,
+    "variables": 4932,
+    "integer_variables": 4932,
+    "constraints": 2927,
+    "nonzeros": 13000,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 4,
+      "integer_variables": 4,
+      "constraints": 7,
+      "nonzeros": 18
+    },
+    "build_wall_seconds": 0.07649300014600158,
+    "RSS_after_build": 59207680,
+    "peak_sampled_process_RSS": 59187200,
+    "recourse_signature": "c1eb9464550cb5a24e94a34e8681fc75035c0a91af936528b598e985cbbde351"
+  },
+  {
+    "label": "P1_NR",
+    "mode": "P1",
+    "W": 22,
+    "scenarios": 1,
+    "variables": 5211,
+    "integer_variables": 5211,
+    "constraints": 3149,
+    "nonzeros": 13965,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 283,
+      "integer_variables": 283,
+      "constraints": 229,
+      "nonzeros": 983
+    },
+    "build_wall_seconds": 0.07722079986706376,
+    "RSS_after_build": 59248640,
+    "peak_sampled_process_RSS": 59187200,
+    "recourse_signature": "c1eb9464550cb5a24e94a34e8681fc75035c0a91af936528b598e985cbbde351"
+  },
+  {
+    "label": "P2_NR",
+    "mode": "P2",
+    "W": 22,
+    "scenarios": 1,
+    "variables": 5211,
+    "integer_variables": 5211,
+    "constraints": 3149,
+    "nonzeros": 13965,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 283,
+      "integer_variables": 283,
+      "constraints": 229,
+      "nonzeros": 983
+    },
+    "build_wall_seconds": 0.08313810033723712,
+    "RSS_after_build": 59412480,
+    "peak_sampled_process_RSS": 60858368,
+    "recourse_signature": "c1eb9464550cb5a24e94a34e8681fc75035c0a91af936528b598e985cbbde351"
+  },
+  {
+    "label": "P1_SCREEN4",
+    "mode": "P1",
+    "W": 22,
+    "scenarios": 4,
+    "variables": 19995,
+    "integer_variables": 19995,
+    "constraints": 11909,
+    "nonzeros": 52911,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 283,
+      "integer_variables": 283,
+      "constraints": 229,
+      "nonzeros": 983
+    },
+    "build_wall_seconds": 0.3620206001214683,
+    "RSS_after_build": 63578112,
+    "peak_sampled_process_RSS": 62787584
+  },
+  {
+    "label": "P1_FAMILY19",
+    "mode": "P1",
+    "W": 22,
+    "scenarios": 19,
+    "variables": 93915,
+    "integer_variables": 93915,
+    "constraints": 55709,
+    "nonzeros": 247641,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 283,
+      "integer_variables": 283,
+      "constraints": 229,
+      "nonzeros": 983
+    },
+    "build_wall_seconds": 2.7175902002491057,
+    "RSS_after_build": 154836992,
+    "peak_sampled_process_RSS": 154836992
+  },
+  {
+    "label": "P1_ALL55",
+    "mode": "P1",
+    "W": 22,
+    "scenarios": 55,
+    "variables": 271323,
+    "integer_variables": 271323,
+    "constraints": 160829,
+    "nonzeros": 714993,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 283,
+      "integer_variables": 283,
+      "constraints": 229,
+      "nonzeros": 983
+    },
+    "build_wall_seconds": 7.964934200048447,
+    "RSS_after_build": 379793408,
+    "peak_sampled_process_RSS": 381964288
+  },
+  {
+    "label": "P2_QR_MAX_W23_ALL55",
+    "mode": "P2",
+    "W": 23,
+    "scenarios": 55,
+    "variables": 271335,
+    "integer_variables": 271335,
+    "constraints": 160838,
+    "nonzeros": 715047,
+    "per_scenario_block": {
+      "variables": 4928,
+      "integer_variables": 4928,
+      "constraints": 2920,
+      "nonzeros": 12982
+    },
+    "preparation_plus_epigraph": {
+      "variables": 295,
+      "integer_variables": 295,
+      "constraints": 238,
+      "nonzeros": 1037
+    },
+    "build_wall_seconds": 7.492689699865878,
+    "RSS_after_build": 381693952,
+    "peak_sampled_process_RSS": 383864832
+  }
+]

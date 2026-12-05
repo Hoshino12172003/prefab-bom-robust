@@ -1,0 +1,2 @@
+﻿P0_task,P1_task,status,P0_service,P1_service,P0_cost,P1_cost,R1_ranges_equal,complete_joint_set_claim,general_equivalence_theorem_proved_by_anchor,JIT_reconstruction,JIT_reconstruction_certification
+OPT_002,OPT_003,PASS_ANCHOR_RANGES,215,215,215,215,True,False,False,"C:-20;T:u-21,p-1;O:u-22,p-2,f-1;W22/Q,no rate cap","independent certify_witness reconstructs every P0 stage's u/p/f, all time-state balances and terminal inventory"

@@ -1,0 +1,377 @@
+[
+  {
+    "stage": "primary_service",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_C_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_C_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_T_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_T_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_O_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R0_x_O_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "secondary_cost",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_C_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_C_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_T_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_T_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_O_min",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "R1_x_O_max",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  },
+  {
+    "stage": "joint_6",
+    "policy": [
+      0,
+      2,
+      0
+    ],
+    "exact_cost": "2",
+    "exposure": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 0,
+      "WIP": 0,
+      "V": 0
+    },
+    "feasible_service_by_risk": {
+      "NR": 2
+    },
+    "physical_checks_pass": true,
+    "integer_bound_checks_pass": true,
+    "risk_semantics_checks_pass": true,
+    "nonanticipativity_pass": true,
+    "source": "PRIMITIVE_INPUT_CUMULATIVE_EVENT_ACCOUNTING_NOT_IR_ROWS"
+  }
+]

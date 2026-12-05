@@ -1,0 +1,130 @@
+{
+  "L2_PARAMETRIC_OPERATING_REGIME_EXPOSURE": {
+    "judgment": "NOT_EXECUTED",
+    "evidence_source": "operating_regime_revision_proposal.md",
+    "scope": "DO ordinary operating supply;distinct from prepared-resource DB/DR",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Only design/independently certify DO if an additional operating-regime comparison is needed"
+  },
+  "L3_PARAMETRIC_OPERATING_REGIME_EXPOSURE": {
+    "judgment": "NOT_EXECUTED",
+    "evidence_source": "operating_regime_revision_proposal.md",
+    "scope": "DO ordinary operating supply;distinct from prepared-resource DB/DR",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Only design/independently certify DO if an additional operating-regime comparison is needed"
+  },
+  "OPERATING_REGIME_DESIGN_VALIDITY": {
+    "judgment": "CONDITIONAL_DESIGN;DO_NOT_EXECUTED",
+    "evidence_source": "operating_regime_design.md;operating_regime_scenario_register.csv",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "NORMALIZED_COST_DESIGN_VALIDITY": {
+    "judgment": "SUPPORTED_FLOW_BASED_NO_DUPLICATE_MATERIAL_VALUE",
+    "evidence_source": "normalized_economic_design.md;independent cost certificate",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "PARAMETRIC_RISK_DESIGN_VALIDITY": {
+    "judgment": "CANDIDATE_TRANSPARENT_FACTORS;NOT_IMPLEMENTED",
+    "evidence_source": "parametric_risk_design.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "PARAMETRIC_MODEL_VALIDITY": {
+    "judgment": "SUPPORTED_UNDER_EXPLICIT_Q_MODEL_ASSUMPTIONS",
+    "evidence_source": "T1 and independent exact witness certification",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Does not establish physical enterprise period-by-period capacity sufficiency",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "PARAMETRIC_PARAMETER_DESIGN": {
+    "judgment": "SUPPORTED_SOURCE_CLASSES_AND_DESIGNED_FACTORS_SEPARATED",
+    "evidence_source": "parameter_provenance_register.csv;frozen_design.json",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "PARAMETRIC_INSTANCE_VALIDITY": {
+    "judgment": "PASS_CURRENT_21_TASKS_IN_DECLARED_SCOPE",
+    "evidence_source": "exact_stage_certification.csv;case_facts.json",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "PARAMETRIC_EXPERIMENT_READINESS": {
+    "judgment": "CONDITIONAL_READY_FOR_NEXT_PROTOCOL_FREEZE",
+    "evidence_source": "formal_parametric_experiment_entry_gate.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Real cost calibration is not a universal gate;holdout/protocol and execution authorization still required",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "FORMAL_PARAMETRIC_PROTOCOL_READINESS": {
+    "judgment": "READY_FOR_FREEZE_WITH_RECORDED_SCOPE_LIMITS",
+    "evidence_source": "formal_parametric_experiment_entry_gate.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "FORMAL_PARAMETRIC_EXPERIMENT_READY": {
+    "judgment": "NOT_READY_PENDING_FROZEN_INDEPENDENT_INSTANCES_AND_AUTHORIZATION",
+    "evidence_source": "development_holdout_separation.md;formal entry gate",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "REAL_CASE_ECONOMIC_CALIBRATION": {
+    "judgment": "BLOCK",
+    "evidence_source": "prior economic/operating/event evidence;parameter provenance NULL fields",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Limits empirical claims;does not automatically block parametric research",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "REAL_CASE_OPERATIONAL_CALIBRATION": {
+    "judgment": "BLOCK",
+    "evidence_source": "prior economic/operating/event evidence;parameter provenance NULL fields",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Limits empirical claims;does not automatically block parametric research",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "REAL_CASE_RISK_CALIBRATION": {
+    "judgment": "BLOCK",
+    "evidence_source": "prior economic/operating/event evidence;parameter provenance NULL fields",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Limits empirical claims;does not automatically block parametric research",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "EMPIRICAL_CASE_STUDY_READINESS": {
+    "judgment": "BLOCK",
+    "evidence_source": "prior economic/operating/event evidence;parameter provenance NULL fields",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Limits empirical claims;does not automatically block parametric research",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "FORMAL_SOLVER_EXECUTION_AUTHORIZED": {
+    "judgment": "FALSE",
+    "evidence_source": "scoped_solver_authorization.json;formal entry gate",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Exploratory54 calls completed;no new formal authorization",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  }
+}

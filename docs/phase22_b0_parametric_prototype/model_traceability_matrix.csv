@@ -1,0 +1,10 @@
+﻿equation_id,module,interface,code,line,data,verification
+F01-F06,"pre-tau u,p,f and stocks",replay,<REPOSITORY_ROOT>\src\prefab_b0_parametric\preparation.py,15,Plan;sourceleads;componentquotas,"V02,V03,V04,V07,V08,V14,V16"
+F07-F08,"dedicated resources,Q/QR",structural_bounds,<REPOSITORY_ROOT>\src\prefab_b0_parametric\preparation.py,82,Preparation;not case sparecap,"V06,V09,V10,V19,V20,V21"
+F09-F11,pipeline and exposure,replay,<REPOSITORY_ROOT>\src\prefab_b0_parametric\preparation.py,15,mutuallyexclusive trace,"V14,V16,V17"
+F12,P0 endpoint projection,aggregate_feasible,<REPOSITORY_ROOT>\src\prefab_b0_parametric\preparation.py,54,Q-only;nonbindingprestorage,projection tests W19..23
+C01,one acquisition and flow incremental costs,cost_ledger,<REPOSITORY_ROOT>\src\prefab_b0_parametric\preparation.py,73,"alpha,beta explicit synthetic",costbridge andduplicationtests
+R01,"L1floor,fullnetworkBOM,caps,stock,dues",build_direct,<REPOSITORY_ROOT>\src\prefab_b0_parametric\direct.py,22,same Phase22dataclasses;frozenriskcatalog,"V05,V11-V13;enginebranch/lockedboundtests"
+OBJ,strict maxservice then mincost;R0/R1,enumerate_reference,<REPOSITORY_ROOT>\src\prefab_b0_parametric\verification.py,134,micro only;complete policy projection,V15;noepsilon objective tests
+CERT,exact rational row audit of independentwitness,assignment_certificate,<REPOSITORY_ROOT>\src\prefab_b0_parametric\verification.py,156,microDP+preflowreplay,all19referencecases
+SOURCE,frozenfullnetwork RSP-C adapter,load_phase22,<REPOSITORY_ROOT>\src\prefab_b0_parametric\phase22.py,17,"915manifestentries,5registeredcodehashes,XLSB",phase22_adapter_identity.json;no realmodel solve

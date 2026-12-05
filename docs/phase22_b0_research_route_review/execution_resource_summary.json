@@ -1,0 +1,29 @@
+{
+  "new_calls": 54,
+  "native_solver_Runtime_seconds": 17.604000091552734,
+  "wall_seconds": 683.7516934000887,
+  "execution_wall_seconds": 669.4095188002102,
+  "peak_sampled_process_tree_RSS_bytes": 1205501952,
+  "minimum_sampled_available_RAM_bytes": 14926487552,
+  "sample_interval_seconds": 0.1,
+  "phase_seconds": {
+    "model_build": 30.68431380018592,
+    "task_inclusive": 637.7082249005325,
+    "archive_hash": 7.370878102257848,
+    "integer_mapping": 25.192156101111323,
+    "JSON_serialization": 65.50611509941518,
+    "atomic_metadata_write": 1.4731394005939364,
+    "SDK_translation": 8.127958099357784,
+    "checkpoint_atomic_write": 0.8181070955470204,
+    "native_optimize_wall": 18.268812200054526,
+    "witness_extraction": 9.70010079909116,
+    "native_model_export": 22.825022300705314,
+    "exact_matrix": 177.3600747990422,
+    "physical_cost_service": 80.86845229938626,
+    "optimality": 0.007271099835634232
+  },
+  "phase_caution": "Nested instrumented phases overlap;do not add all categories into wall time",
+  "memory_limit_semantics": "Gurobi1GB soft/2GB hard environment memory;not absolute OS process-tree ceiling",
+  "monitor_overhead_separate": null,
+  "checkpoint_serialization_overlap": "checkpoint_atomic_write includes JSON serialization and fsync;both retained,not disjoint"
+}

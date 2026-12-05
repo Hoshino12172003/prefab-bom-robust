@@ -1,0 +1,16 @@
+{
+  "pass_gate": true,
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "original_protected_files": 11766,
+  "total_protected_files": 11802,
+  "test_passes": 163,
+  "original_tasks": 19,
+  "given_trajectories": 2,
+  "previous_witnesses": 35,
+  "previous_exact_rows": 10582,
+  "backend_code_sha256": "38910719d5b6b9f4f946250d67277ba4d57910a19fba8c05ad99277b8188c3ba",
+  "task_manifest_sha256": "281e3e7241597c08be9eacaa058dcd27e143243f5be4458af215c2a06ca0ba8f",
+  "independent_reference_sha256": "2259e88059593c98601e38c3e55a000e070fae3475d07354942fdebca9f25978",
+  "config_sha256": "b20f13d7289d00643762ab6cccf15edfcf8dec33bad3efaa3b6b5e3c7eafb394",
+  "real_sdk_calls_before_gate": 0
+}

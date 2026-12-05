@@ -1,0 +1,9 @@
+{
+  "initial_combined_test_run": "132passed;2setupErrors",
+  "error": "WinError5 in pytest's preexisting <USER_HOME>/AppData/Local/Temp/pytest-of-LOCAL_USER during os.scandir",
+  "exact_external_cause": "UNKNOWN_PERMISSION_OR_ACCESS_STATE;NO_PROCESS_OR_SECURITY_SOFTWARE_CAUSE_ASSERTED",
+  "resolution": "Only new tests stopped depending on unnecessary tmp_path;authorization-denial tests use verified uncreated paths",
+  "OS_permissions_changed": false,
+  "prior_results_overwritten": false,
+  "solver_called": false
+}

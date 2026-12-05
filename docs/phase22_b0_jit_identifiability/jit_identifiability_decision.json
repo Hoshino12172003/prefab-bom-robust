@@ -1,0 +1,144 @@
+{
+  "task": "Phase 2.2 B0 JIT Degeneracy and Buffer Position Identifiability Audit",
+  "date": "2026-11-30",
+  "baseline": {
+    "branch": "v2.5-phase1-numerical-certification",
+    "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+    "frozen_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+    "frozen_entries": 915,
+    "upstream_manifest_identities": 4,
+    "registered_model_code_identities": 5,
+    "protected_files": 1586,
+    "previous_parametric_package_sha256": "PASS",
+    "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "sheets": 12,
+    "nodes": 12,
+    "arcs": 11,
+    "bom_rows": 87059,
+    "battery_recipe": [
+      [
+        "componment_battery1",
+        10
+      ],
+      [
+        "componment_battery2",
+        6
+      ],
+      [
+        "componment_battery3",
+        4
+      ]
+    ],
+    "lead_periods": [
+      20,
+      1,
+      1
+    ],
+    "source_vins": 28000,
+    "bev_vins": 3003,
+    "bev_groups": 28,
+    "reveal": "0- receipt phase precedes tau0 revelation; post t1..14",
+    "formal_implementation": "static terminal buffers; no pre-period production/transport or holding account",
+    "archived_economic_tie_records": 77,
+    "cross_version_inputs_used": false,
+    "gurobi_imported": false,
+    "optimize_calls": 0
+  },
+  "statuses": {
+    "JIT_DEGENERACY_CONFIRMED": "YES_UNDER_P0_CONDITIONS; NOT_A_FORMAL_CODE_LEADTIME_BUG",
+    "ROOT_CAUSE": "FREE_TIMING_WITH_WINDOW_TOTAL_QUOTAS_AND_NONNEGATIVE_NODE_HOLDING; NO_EXOGENOUS_OPPORTUNITY_CALENDAR",
+    "TEMPORAL_STATE_TRACKING_REQUIRED": "YES_FOR_EXPOSURE; ENDPOINT_PROJECTION_ONLY_WITH_PROVED_P0_CONDITIONS",
+    "INVENTORY_EXPOSURE_IDENTIFIABLE": "CONDITIONAL_GIVEN_FLOWS_AND_DATES; EMPIRICAL_HOLDING_COST_UNIDENTIFIED",
+    "BUFFER_FORM_IDENTIFIABLE": "PASS_PHYSICAL_CLASSES; CONDITIONAL_EFFECT_SEPARATION",
+    "BUFFER_POSITION_IDENTIFIABLE": "CONDITIONAL; NO_NEW_ECONOMIC_ADVANTAGE_CERTIFIED",
+    "MULTIPLE_OPTIMA_RESOLUTION": "PASS_PROTOCOL_ONLY; NEW_OPTIMAL_SETS_NOT_COMPUTED; ORIGINAL_REPRESENTATIVE_ISSUE_OPEN",
+    "CCG_REUSABILITY": "CONDITIONAL_STRUCTURE_ONLY; INTERFACE_AND_DOMAIN_REVALIDATION_REQUIRED",
+    "RECOMMENDED_FORMULATION": "DATA_GATED_EVENT_BALANCE_PLUS_EXPOSURE; A_AS_JIT_LIMIT_CASE",
+    "MODEL_IMPLEMENTATION_READINESS": "BLOCK_PENDING_OPPORTUNITY_DATA_LEDGER_EVENT_EQUIVALENCE_AND_OPTIMAL_SET_REVIEW",
+    "SOLVER_EXECUTION_AUTHORIZED": false
+  },
+  "source_code_leadtime_omission_found": false,
+  "formal_B0_implementation_exists": false,
+  "p0_site_holding_sensitivity_of_minimum_endpoint_formation_cost": "ZERO_UNDER_STATED_CONDITIONS",
+  "p0_all_optimal_schedules_jit": "NOT_CLAIMED",
+  "p0_plateau": "W>=22 only with fixed total resources and P0 assumptions",
+  "key_counterexamples": [
+    "same terminalT withH_T0or2",
+    "same terminalO withH_O0or2",
+    "artificial event grid can create positive wait by deleting valid dates",
+    "external opportunities can induce positive exposure without minimum dwell",
+    "fixed-lead pipeline fee columns are collinear"
+  ],
+  "safeguards": {
+    "minimum_holding_time_added": false,
+    "artificial_early_arrival_required": false,
+    "epsilon_objective_used": false,
+    "new_risk_type_added": false,
+    "old_optional_minimum_dwell_suggestion_adopted": false
+  },
+  "unknowns": {
+    "real_preparation_window": null,
+    "actual_pre_opportunity_calendar": null,
+    "dedicated_quota_values": null,
+    "preparation_site_storage": null,
+    "unit_acquisition_and_incremental_fees": null,
+    "node_holding_fees": null,
+    "account_ownership_and_budget_mapping": null,
+    "new_B0_unique_policy": null,
+    "new_B0_complete_position_bounds": null
+  },
+  "historical_optimal_set_evidence": "77 archived label-condition pairs; not complete sets or independent networks",
+  "tests": {
+    "command": "python -B docs/phase22_b0_jit_identifiability/test_temporal_math.py",
+    "result": "PASS",
+    "observed_tests": 24,
+    "observed_failures": 0,
+    "observed_errors": 0,
+    "observed_wall_test_seconds": 0.011,
+    "tests": [
+      "test_01_zero_window_has_only_zero_given_flow",
+      "test_02_component_path20",
+      "test_03_t1_path21",
+      "test_04_oem_path22",
+      "test_05_jit_all_three_site_exposures_zero",
+      "test_06_all_quantity_identities",
+      "test_07_pipeline_exposures_not_zero",
+      "test_08_material_time_partition_identity",
+      "test_09_same_t1_endpoint_different_holding",
+      "test_10_same_oem_endpoint_different_transport_time",
+      "test_11_external_opportunities_can_force_wait_without_min_dwell",
+      "test_12_wip_cannot_be_shipped_as_completed_stock",
+      "test_13_arrival_after_reveal_is_not_first_stage",
+      "test_14_event_grid_requires_real_time_widths",
+      "test_15_missing_dispatch_event_breaks_compression",
+      "test_16_coarse_grid_can_create_false_positive_wait",
+      "test_17_source_calendar_not_subject_to_universal22_plateau",
+      "test_18_p0_jit_construction_unchanged_beyond22",
+      "test_19_terminal_instant_not_an_extra_holding_period",
+      "test_20_bom_unit_and_kit_fee_conversion",
+      "test_21_fixed_lead_fee_components_are_collinear",
+      "test_22_positive_holding_fee_changes_given_schedule_cost_only",
+      "test_23_archived_tie_is_not_a_new_optimal_set_calculation",
+      "test_24_no_gurobi_imported"
+    ],
+    "test_source_sha256": "50ac7c4c8b6ac10ab627ba7ccb74d139ad989716efd212e9e51d960ea7fff575",
+    "record_type": "Observed successful terminal execution; not an independent replay or raw transcript"
+  },
+  "execution": {
+    "gurobi_imports": 0,
+    "gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ml_fits": 0,
+    "formal_experiments": 0,
+    "formal_model_modifications": 0,
+    "formal_code_modifications": 0,
+    "formal_data_modifications": 0,
+    "bom_modifications": 0,
+    "uncertainty_modifications": 0,
+    "formal_ccg_modifications": 0,
+    "previous_audit_modifications": 0,
+    "pr_merges": 0,
+    "solver_execution_authorized": false
+  },
+  "next_state": "STOPPED_FOR_HUMAN_REVIEW"
+}

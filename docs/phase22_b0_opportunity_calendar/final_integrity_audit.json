@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "static_checks": 20,
+  "checks": {
+    "required_nine_files_present": true,
+    "old_18_sources_23_evidence_42_parameters_restored": true,
+    "old_parameter_names_values_and_classifications_preserved": true,
+    "evidence_counts_7_6_6": true,
+    "nineteen_unique_evidence_ids": true,
+    "sources_resolve": true,
+    "original_links_locators_issuers_present": true,
+    "no_current_case_A_calendar_claim": true,
+    "grades_5_B_14_C": true,
+    "transfer_rows_match_evidence_ids": true,
+    "no_formal_calendar_parameters_assigned": true,
+    "nine_calendar_designs_without_numbers": true,
+    "ten_dimensional_route_comparison": true,
+    "raw_test_transcript_20_passed": true,
+    "frozen_counts_and_breakpoints": true,
+    "protected_1606_inputs_unchanged": true,
+    "outside_audit_directory_git_state_unchanged": true,
+    "empirical_calendar_unknowns_still_null": true,
+    "no_gurobi_imports": true,
+    "implementation_block_and_authorization_false": true
+  },
+  "solver_free_tests": 20,
+  "protected_files": 1606,
+  "changed_protected_files": [],
+  "limitation": "Local integrity/schema checks do not establish empirical transferability or optimal position superiority"
+}

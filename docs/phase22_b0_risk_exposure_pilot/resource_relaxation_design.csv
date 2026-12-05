@@ -1,0 +1,7 @@
+﻿task,variant,quantity_basis,unchanged
+Cell__R1,"{""kind"": ""RELAX"", ""addition"": 2791}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"
+Cell__R2,"{""kind"": ""RELAX"", ""relax"": [""production""]}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"
+Cell__R3,"{""kind"": ""RELAX"", ""relax"": [""transport""]}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"
+Cell__R4,"{""kind"": ""RELAX"", ""addition"": 2791, ""relax"": [""production"", ""transport""]}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"
+Cell__R1_L2,"{""kind"": ""RELAX_U0"", ""addition"": 2791, ""risk_id"": ""L2_S3_LONG_GRADUAL""}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"
+Cell__R1_L3,"{""kind"": ""RELAX_U0"", ""addition"": 2791, ""risk_id"": ""L3_S3_LONG_GRADUAL""}",3003 total demand; addition=3003-212=2791 kits,"orders,BOM,leads,other product/group caps,inventory bounds,complete PRE,cost"

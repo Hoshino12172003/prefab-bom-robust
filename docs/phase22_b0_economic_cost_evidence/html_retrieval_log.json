@@ -1,0 +1,28 @@
+[
+  {
+    "source_id": "BNEF24",
+    "url": "https://about.bnef.com/insights/commodities/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/",
+    "date": "2026-12-01",
+    "status": "ORIGINAL_HTML_SAVED_REQUIRES_CONTENT_CHECK",
+    "http_status": 200,
+    "sha256": "44208770a916c2be50cd27380360da5099971c6dd63ebc7adbbca41cc8f52ac4",
+    "bytes": 224241
+  },
+  {
+    "source_id": "BLS",
+    "url": "https://www.bls.gov/regions/mid-atlantic/data/ConsumerPriceIndexAnnualandSemiAnnual_Table.htm",
+    "date": "2026-12-01",
+    "status": "FAILED",
+    "http_status": 403,
+    "error": "403 Client Error: Forbidden for url: https://www.bls.gov/regions/mid-atlantic/data/ConsumerPriceIndexAnnualandSemiAnnual_Table.htm"
+  },
+  {
+    "source_id": "ISM22",
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2022/2022-01/the-monthly-metric-inventory-carrying-cost/",
+    "date": "2026-12-01",
+    "status": "ORIGINAL_HTML_SAVED_REQUIRES_CONTENT_CHECK",
+    "http_status": 200,
+    "sha256": "2b00e9ba5232405175ee282eb5bee399299c655c105edb7531500a5ffaa006dc",
+    "bytes": 922
+  }
+]

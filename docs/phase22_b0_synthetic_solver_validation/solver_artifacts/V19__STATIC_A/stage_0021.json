@@ -1,0 +1,26 @@
+{
+  "stage": "joint_7",
+  "objective": {
+    "terms": {},
+    "constant": 0,
+    "scale": 1,
+    "sense": "min"
+  },
+  "wall_seconds": 0.0005355998873710632,
+  "snapshot": {
+    "status": "INFEASIBLE",
+    "solution_count": 0,
+    "objective_value": null,
+    "objective_bound": "inf",
+    "gap": null,
+    "solver_runtime": 0.0,
+    "nodes": 0.0,
+    "values": {},
+    "statistics": {
+      "variables": 55,
+      "constraints": 68,
+      "nonzeros": 185
+    }
+  },
+  "model_sha256": "75c69d141ee872cc954224555c9a1e057f19ca16b34bffa6721f6887048bde98"
+}

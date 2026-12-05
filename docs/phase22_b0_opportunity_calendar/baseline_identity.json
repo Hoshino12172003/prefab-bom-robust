@@ -1,0 +1,52 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "frozen_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+  "frozen_entries": 915,
+  "upstream_manifests": 4,
+  "registered_code_hashes": 5,
+  "protected_files": 1606,
+  "old_jit_package_hashes": "PASS",
+  "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "source_sheet_count": 12,
+  "nodes": 12,
+  "arcs": 11,
+  "bom_rows": 87059,
+  "battery_recipe": [
+    [
+      "componment_battery1",
+      10
+    ],
+    [
+      "componment_battery2",
+      6
+    ],
+    [
+      "componment_battery3",
+      4
+    ]
+  ],
+  "lead_periods": [
+    20,
+    1,
+    1
+  ],
+  "structural_breakpoints": [
+    20,
+    21,
+    22
+  ],
+  "source_vins": 28000,
+  "bev_vins": 3003,
+  "bev_groups": 28,
+  "preparation_capacity_source_rows": 0,
+  "reveal": "0- receipt before tau0; post1..14",
+  "old_source_records": 18,
+  "old_evidence_records": 23,
+  "original_parameter_records": 42,
+  "current_case_enterprise_identity": "NOT_VERIFIED",
+  "current_case_calendar_recovered": false,
+  "cross_version_inputs_used": false,
+  "gurobi_imported": false,
+  "optimize_calls": 0
+}

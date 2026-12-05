@@ -1,0 +1,7 @@
+﻿path,role,admissibility
+<REPOSITORY_ROOT>\artifacts\v25_phase21_20261110_212532\battery_cost_ratio_evidence.csv,IN_SCOPE_EXTERNAL_MODEL_PROXY_METADATA,Ratio only; not matched firm monetary bill
+<REPOSITORY_ROOT>\artifacts\v25_phase21_20261110_212532\position_cost_evidence.csv,IN_SCOPE_PLAUSIBILITY_METADATA,No matched local freight/storage rate
+<REPOSITORY_ROOT>\artifacts\v25_phase22_20261110_222857\formal_cost_grid.csv,IN_SCOPE_FROZEN_STRESS_PRICING,Keep stress/proxy labels
+<REPOSITORY_ROOT>\artifacts\v25_phase22_20261110_222857\formal_budget_grid.csv,IN_SCOPE_FROZEN_DERIVED_BUDGET,Not enterprise financial allocation
+<REPOSITORY_ROOT>\artifacts\v25_phase110_20261110_201422\planned_flow_semantics_audit.csv,IN_SCOPE_UPSTREAM_SEMANTIC_REFERENCE,"Explains source upper-bound interpretation, not new occupied plan"
+<REPOSITORY_ROOT>\artifacts\v22_20261107_231530\bottleneck\fixed_plan_direct.json,EXCLUDED_OTHER_VERSION_SAMPLE,Different s0/s1/v/o network/risk fields; no Phase22 identity chain; do not transfer values

@@ -1,0 +1,188 @@
+{
+  "raw_stock": {
+    "component_quantities": [
+      930.0,
+      558.0,
+      372.0
+    ],
+    "component_kit_equivalent": [
+      "93",
+      "93",
+      "93"
+    ],
+    "OEM_Pack_quantity": 52.0,
+    "source_period": 60,
+    "historical_purchase_price": "NULL",
+    "ownership_and_payment_date": "NULL",
+    "protective_credit": "EXCLUDED_BY_FROZEN_RSP_C; no free reseeding"
+  },
+  "operations_records": [
+    [
+      "zp7",
+      "engine",
+      "car",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "zp7",
+      "gear",
+      "car",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "zp7",
+      "battery",
+      "car",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "zp7",
+      "seat",
+      "car",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "zp8",
+      "car",
+      "car",
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      "engine-supplier_inv",
+      "engine",
+      "engine",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "gear-supplier_inv",
+      "gear",
+      "gear",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "battery-supplier_inv",
+      "battery",
+      "battery",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "seat-supplier_inv",
+      "seat",
+      "seat",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "engine-supplier_prod",
+      "engine",
+      "engine",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "gear-supplier_prod",
+      "gear",
+      "gear",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "seat-supplier_prod",
+      "seat_componment",
+      "seat",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "battery-supplier_prod",
+      "battery_componment",
+      "battery",
+      20.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "seat-supplier_trans",
+      "seat_componment",
+      "seat_componment",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    [
+      "battery-supplier_trans",
+      "battery_componment",
+      "battery_componment",
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "products_transportation_size_values": [
+    0.0
+  ],
+  "alpha_beta_used_as_price": false,
+  "code_uses_beta_as_operation_filter": true,
+  "financial_fields_found": [],
+  "source_price_year": "NULL",
+  "original_cost_ratio_row": {
+    "id": "BATPAC50_EV",
+    "evidence_level": "EXTERNAL_MODEL_CALIBRATION",
+    "application": "diagnostic_base",
+    "pack_cost": "108",
+    "cell_cost": "76",
+    "cost_unit": "USD_per_kWh",
+    "ratio_exact": "27/19",
+    "ratio_display": "1.4210526316",
+    "source": "https://static.nhtsa.gov/nhtsa/downloads/CAFE/2023-NPRM-LD-2b3-2027-2035/Argonne-Databases/Documentation/BatPaC%205_2022_Summary%20of%20Updates%20%26%20Changes.pdf",
+    "locator": "BatPaC 5.0 Updates & Changes p. 5, paragraph preceding the chemistry guide",
+    "scope": "Both inputs are rounded EV model figures. Cell cost is a proxy for balanced kit-equivalent cell-content value."
+  },
+  "formal_cost_grid_rows": 12,
+  "formal_budget_grid_rows": 3,
+  "formal_objective_calls": [
+    {
+      "method": "setObjective",
+      "line": 79,
+      "expression": "z"
+    }
+  ],
+  "formal_solver_lexicographic_objectives": false,
+  "exact_cover_selection": "design.py:162-182 minO then min-cost firstC; no executed import",
+  "original_source_reinspection": "All12raw sheets and numeric operations read directly, not inferred from reports"
+}

@@ -1,0 +1,30 @@
+Observed command: python -B docs/phase22_b0_jit_identifiability/test_temporal_math.py
+Observed result: Ran 24 tests in 0.011s; OK
+Failures=0; errors=0; Gurobi imports=0; optimize calls=0
+Scope: given flow ledgers, event compression, units and old archived cost identity.
+No source-instance service optimum or full optimal set was computed.
+This file summarizes the observed terminal execution; it is not a raw transcript.
+PASS test_01_zero_window_has_only_zero_given_flow
+PASS test_02_component_path20
+PASS test_03_t1_path21
+PASS test_04_oem_path22
+PASS test_05_jit_all_three_site_exposures_zero
+PASS test_06_all_quantity_identities
+PASS test_07_pipeline_exposures_not_zero
+PASS test_08_material_time_partition_identity
+PASS test_09_same_t1_endpoint_different_holding
+PASS test_10_same_oem_endpoint_different_transport_time
+PASS test_11_external_opportunities_can_force_wait_without_min_dwell
+PASS test_12_wip_cannot_be_shipped_as_completed_stock
+PASS test_13_arrival_after_reveal_is_not_first_stage
+PASS test_14_event_grid_requires_real_time_widths
+PASS test_15_missing_dispatch_event_breaks_compression
+PASS test_16_coarse_grid_can_create_false_positive_wait
+PASS test_17_source_calendar_not_subject_to_universal22_plateau
+PASS test_18_p0_jit_construction_unchanged_beyond22
+PASS test_19_terminal_instant_not_an_extra_holding_period
+PASS test_20_bom_unit_and_kit_fee_conversion
+PASS test_21_fixed_lead_fee_components_are_collinear
+PASS test_22_positive_holding_fee_changes_given_schedule_cost_only
+PASS test_23_archived_tie_is_not_a_new_optimal_set_calculation
+PASS test_24_no_gurobi_imported

@@ -1,0 +1,4 @@
+﻿task_id,status,scenario,source_task,source_preparation_sha256,source_cost,exact_post_service,full_PRE_fixed,legacy_equivalent_terminal_projection,selection
+EVAL_166,CERTIFIED,"[""NR""]",OPT_014::secondary_cost_witness,4c4daab475f2d02b7495bf3d731f84a49b0b5cde2f0601d19882be43ae094492,215,172,True,False,immutable secondary-cost witness;no target-risk reselection
+EVAL_167,CERTIFIED,"[""L1_S1_SHORT_ABRUPT""]",OPT_014::secondary_cost_witness,4c4daab475f2d02b7495bf3d731f84a49b0b5cde2f0601d19882be43ae094492,215,172,True,False,immutable secondary-cost witness;no target-risk reselection
+LEGACY_NR_FIXED_CROSSCHECK,CERTIFIED,"[""NR""]",OPT_014::secondary_cost_witness,4c4daab475f2d02b7495bf3d731f84a49b0b5cde2f0601d19882be43ae094492,215,172,False,True,immutable secondary-cost witness;no target-risk reselection

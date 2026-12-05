@@ -1,0 +1,28 @@
+{
+  "Batch2": {
+    "new_calls": 36,
+    "wall_seconds": 925.6987308999524,
+    "execution_wall_seconds": 614.9713312000968,
+    "new_solver_Runtime_seconds": 16.481999397277832,
+    "peak_observed_RSS_bytes": 1200226304,
+    "memory_measurement": "SAMPLED_ROOT_PLUS_CHILDREN_RSS",
+    "minimum_observed_available_RAM_bytes": 14655647744,
+    "sampling_interval_seconds": 0.1,
+    "individual_task_wall_seconds": null,
+    "log_export_checkpoint_times": "NOT_SEPARATELY_MEASURED",
+    "memory_limit_semantics": "Gurobi environment SoftMemLimit=1GB and MemLimit=2GB;not OS process-tree absolute guarantees"
+  },
+  "RiskExposure": {
+    "new_calls": 56,
+    "wall_seconds": 103.40261820005253,
+    "execution_wall_seconds": null,
+    "new_solver_Runtime_seconds": 0.7229998111724854,
+    "peak_observed_RSS_bytes": 100298752,
+    "memory_measurement": "SAMPLED_ROOT_RSS_ONLY",
+    "minimum_observed_available_RAM_bytes": 15911776256,
+    "sampling_interval_seconds": 0.1,
+    "individual_task_wall_seconds": null,
+    "log_export_checkpoint_times": "NOT_SEPARATELY_MEASURED",
+    "memory_limit_semantics": "Gurobi environment SoftMemLimit=1GB and MemLimit=2GB;not OS process-tree absolute guarantees"
+  }
+}

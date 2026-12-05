@@ -1,0 +1,18 @@
+﻿parameter_id,symbol,meaning,unit,value_or_design,evidence_class,source_and_limits
+BOM,b_i,complete kit input coefficients,component/kit,10|6|4,SOURCE_PHYSICAL,XLSB BOM/operations;phase22 adapter
+LEADS,"l_U,l_P,l_F",upstream component flow;Pack processing;T1-OEM transportation,source_period,20|1|1,SOURCE_PHYSICAL,XLSB arcs.process_lead_time_l_ij
+W,W,free preparation window beforetau0,source_period,SYMBOLIC;tests19..23,SCENARIO,lead sums20/21/22;not supplierlead=warningwindow
+S_PRE,S_pre,dedicated complete-kit supply commitment,kit/window,SYMBOLIC;test0..4,SCENARIO,not ordinary initial stock or enterprise procurement
+COMP_PRE,S_i,individual component commitment,component/window,SYMBOLIC;testbom_or_shortage,SCENARIO,N<=min floor(S_i/b_i)
+C_PRE,C_pre,dedicated protective preparation production quota,Pack/window,SYMBOLIC;test0..2,SCENARIO,not actual spare capacity;not post294
+F_PRE,F_pre,dedicated protective preparation transportation quota,Pack/window,SYMBOLIC;test0..1,SCENARIO,not actual spare freight capacity
+RATE_PRE,"cbar,fbar","optional uniform each-period throughput,QR variant",Pack/source_period,NULL_Q or explicit1_SYNTHETIC,SCENARIO,not a fixed opportunity calendar
+ALPHA_COST,alpha,incremental processing/complete-kit referencecost,dimensionless,"None_SYMBOLIC;test0,1,2/3",SCENARIO,not legacytotalPack/Cellratio andnot quota ratio
+BETA_COST,beta,incremental transportation/complete-kit referencecost,dimensionless,"None_SYMBOLIC;test0,1,1/7",SCENARIO,not normalized-budgetbeta used inpreviousaudit
+B,B,normalized preparation proxy expenditure limit,complete_kit_reference_cost,SYMBOLIC;test0..5,SCENARIO,not realUSD or enterprisebudget
+H_NODE,"H_C,H_T,H_O",mutually exclusive node exposure,kit_or_Pack*source_period,DERIVED_FROM_FLOW,DERIVED,t=-W..-1;excludezeroendpoint
+H_PIPE,"H_U,H_WIP,H_V","upstreamtransit,WIP,Packtransit exposure",kit_or_Packeq*source_period,20N|P|F,DERIVED,fixedleads;not principalpurchasedagain
+H_RATE,h_n,six explicitly declared scenario exposure charges,normalized_cost/(state_unit*source_period),None_design;P2requiresall6includingexplicitzeros,SCENARIO,"separatekinds:nodeholding,WIPcapital,transitcapital;no WACC/paymentclaim"
+D,D,complete-network ontime vehicle demand,vehicle,3003_REAL;1..2_SYNTHETIC,SOURCE_PHYSICAL_OR_SYNTHETIC,do not transfer synthetic results to realnetwork
+L1,gamma_t,cumulative release of preprepared terminalC,dimensionless,FROZEN_CATALOG;micro1_or1/4,FROZEN_STRESS_OR_SYNTHETIC_TEST,K=floor(gamma*C);not new Cell receipts
+A_Q,qualified_receipt_at_0,completed/arrived/qualified before revelation,explicit_boolean,True_SYNTHETIC_ASSUMPTION,SCENARIO,unknown refusesnumericinstantiation

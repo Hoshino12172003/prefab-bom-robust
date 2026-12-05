@@ -1,0 +1,158 @@
+{
+  "task": "Phase 2.2 B0 Exogenous Opportunity Calendar Feasibility Audit",
+  "date": "2026-11-30",
+  "baseline": {
+    "branch": "v2.5-phase1-numerical-certification",
+    "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+    "frozen_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+    "frozen_entries": 915,
+    "upstream_manifests": 4,
+    "registered_code_hashes": 5,
+    "protected_files": 1606,
+    "old_jit_package_hashes": "PASS",
+    "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "source_sheet_count": 12,
+    "nodes": 12,
+    "arcs": 11,
+    "bom_rows": 87059,
+    "battery_recipe": [
+      [
+        "componment_battery1",
+        10
+      ],
+      [
+        "componment_battery2",
+        6
+      ],
+      [
+        "componment_battery3",
+        4
+      ]
+    ],
+    "lead_periods": [
+      20,
+      1,
+      1
+    ],
+    "structural_breakpoints": [
+      20,
+      21,
+      22
+    ],
+    "source_vins": 28000,
+    "bev_vins": 3003,
+    "bev_groups": 28,
+    "preparation_capacity_source_rows": 0,
+    "reveal": "0- receipt before tau0; post1..14",
+    "old_source_records": 18,
+    "old_evidence_records": 23,
+    "original_parameter_records": 42,
+    "current_case_enterprise_identity": "NOT_VERIFIED",
+    "current_case_calendar_recovered": false,
+    "cross_version_inputs_used": false,
+    "gurobi_imported": false,
+    "optimize_calls": 0
+  },
+  "statuses": {
+    "PRODUCTION_CALENDAR_EVIDENCE": "B_OPERATING_REGIME_AND_C_PROXY; NO_CURRENT_CASE_BATCH_OR_START_CALENDAR",
+    "TRANSPORT_CALENDAR_EVIDENCE": "B_JIS_COMPONENT_OPERATIONS_AND_C_PICKUP_RULES; NO_CURRENT_CASE_LANE_CALENDAR",
+    "OEM_RECEIVING_CALENDAR_EVIDENCE": "C_OTHER_SITE_WINDOWS_BOOKING; CURRENT_CASE_USABLE_RELEASE_UNKNOWN",
+    "EXOGENOUS_TIMING_CONSTRAINTS": "INDUSTRY_MECHANISMS_CONFIRMED; CASE_TRANSFER_AND_CONTROL_UNVERIFIED",
+    "FREE_TIMING_JIT_VALIDITY": "VALID_UNDER_P0_ASSUMPTIONS; OPERATIONAL_FREEDOM_NOT_CERTIFIED",
+    "CALENDAR_CONSTRAINED_B0_FEASIBILITY": "BLOCK_CURRENT_CASE_CALENDAR_NOT_RECOVERED",
+    "SCENARIO_CALENDAR_FEASIBILITY": "CONDITIONAL_DESIGN_ONLY; NUMERIC_CALENDAR_NOT_FROZEN",
+    "INVENTORY_EXPOSURE_IDENTIFIABILITY": "CONDITIONAL_GIVEN_EVENT_TRAJECTORY; EMPIRICAL_EXPOSURE_AND_FEES_UNIDENTIFIED",
+    "BUFFER_POSITION_IDENTIFIABILITY": "CONDITIONAL; NO_NEW_ECONOMIC_ADVANTAGE_CERTIFIED",
+    "CCG_REUSABILITY": "CONDITIONAL_STRUCTURE_ONLY; INTERFACE_AND_DOMAIN_REVALIDATION_REQUIRED",
+    "RECOMMENDED_ROUTE": "A_FREE_TIMING_REFERENCE_PLUS_C_CONDITIONAL_PROTOCOL; B_BLOCKED_UNTIL_CASE_CALENDAR",
+    "MODEL_IMPLEMENTATION_READINESS": "BLOCK",
+    "SOLVER_EXECUTION_AUTHORIZED": false
+  },
+  "grading_definition": {
+    "A": "Current case enterprise direct evidence",
+    "B": "Reliable automotive battery operations",
+    "C": "Other automotive or academic proxy",
+    "D": "Unverified hypothesis"
+  },
+  "counts": {
+    "prior_sources_reviewed": 18,
+    "prior_evidence_reviewed": 23,
+    "original_parameters_reviewed": 42,
+    "relevant_sources": 13,
+    "new_original_sources": 9,
+    "old_source_reopened_in_body": 1,
+    "prior_verified_sources_retained_with_limits": 3,
+    "new_evidence": 19,
+    "production": 7,
+    "transport": 6,
+    "receiving": 6,
+    "grade_A": 0,
+    "grade_B": 5,
+    "grade_C": 14,
+    "grade_D_operating_evidence": 0,
+    "actual_case_calendar_rows": 0,
+    "scenario_design_rows": 9,
+    "numeric_calendar_instances": 0
+  },
+  "actual_case_unknowns": {
+    "enterprise_mapping": null,
+    "production_batch_and_start_dates": null,
+    "dedicated_resource_reservation": null,
+    "pickup_or_dispatch_dates": null,
+    "receiving_windows_and_bookings": null,
+    "available_stock_release_times": null,
+    "minimum_pack_batch": null,
+    "date_dependent_transport_lead": null,
+    "extra_protection_order_permission": null,
+    "calendar_to_source_period_mapping": null
+  },
+  "key_findings": [
+    "Operational timing mechanisms exist; current case transfer is not established",
+    "Release/frozen-demand horizons are not physical start opportunities",
+    "Normal-order schedules do not automatically authorize protective extra orders",
+    "An exogenous slot menu may contain an endogenous first-stage booking choice",
+    "Finished, dispatched, arrived and released-usable quantities are different",
+    "Ten-working-day defect notification is not a mandatory inspection wait",
+    "No universal minimum Pack batch or date-varying travel lead was recovered",
+    "Source20/1/1 and structural20/21/22 remain unchanged"
+  ],
+  "safeguards": {
+    "legal_jit_options_preserved": true,
+    "minimum_dwell_added": false,
+    "artificial_departure_date_added": false,
+    "numerical_calendar_assigned": false,
+    "independent_positive_inspection_lag_added": false,
+    "new_risk_categories_added": false,
+    "calendar_scenarios_pooled_into_frozen_uncertainty": false
+  },
+  "access_limits": "See source_access_log.csv; third-party-only excerpts not used; some prior sources not reopened in full",
+  "external_file_sha256": "NOT_CAPTURED; original web-body/previous verified evidence locators retained",
+  "tests": {
+    "result": "PASS",
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "wall_test_seconds": 0.361,
+    "raw_transcript": "solver_free_test_results.txt",
+    "test_source_sha256": "87fbc6a61dc9f00a2479b90386e551ca5bcbebd4a069580cf649ebf5c826bfcb",
+    "scope": "Metadata and given event-gate semantics; no optimized policy or Oracle label"
+  },
+  "execution": {
+    "gurobi_imports": 0,
+    "gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ml_fits": 0,
+    "formal_experiments": 0,
+    "formal_model_modifications": 0,
+    "formal_data_modifications": 0,
+    "bom_modifications": 0,
+    "uncertainty_modifications": 0,
+    "L1_L2_L3_modifications": 0,
+    "formal_ccg_modifications": 0,
+    "original_experiment_config_modifications": 0,
+    "original_audit_modifications": 0,
+    "pr_merges": 0,
+    "solver_execution_authorized": false
+  },
+  "next_state": "STOPPED_FOR_HUMAN_REVIEW"
+}

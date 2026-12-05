@@ -1,0 +1,783 @@
+{
+  "profiles": [
+    {
+      "profiles": [
+        "NR"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "d5fbc07d6405cf7da5965de685db650831252d9cf2ca1c0aedc2597a9568b2d9",
+      "variable_domains_sha256": "e33c367fbd40b2df58d8c0ef0f6594d444f6d2525c4d74cd386c68f5e2ccaac0",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "0ed980e64e5f0c129792384420cdfce35eb31ec10a1b1a864057e34c42b26fda"
+    },
+    {
+      "profiles": [
+        "L1_S1_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "06f83d9de507fa3a55791c4569b4f2eb29c3e71fad8d288d0ff72705c2115383",
+      "variable_domains_sha256": "26bcbb7c56beaa871e0e6603abe36c5ab65a394d5cec54f887d19699072e8906",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "10d4523c522c8c34a85dee3edd18d8afec75706bd03ad13b20b9596399c7bc2e"
+    },
+    {
+      "profiles": [
+        "L1_S1_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "c3a65b0b3515ae8feb3a722a3da92130dbb1a6549df4b68d111c2f67bd66a923",
+      "variable_domains_sha256": "d0151ac93b5d40e5c7c829833531114952a8852476ac99649aa12dda94458cc7",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "132524538c513b6adab721fdbf0ffe4ee71fd4c32044bcf1d4a7cdc3d9a7d691"
+    },
+    {
+      "profiles": [
+        "L1_S1_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "da5fa527a4b309cbafe45caa86478f9b7db023bd8e41ea6f5be692926b9ae725",
+      "variable_domains_sha256": "fb6185ac23076e894057213480756a5322aab9d9b4e7903b2a061b47825ba343",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "df5df904f00932b4492a10c8ce5fa69f7aeb39d3a516db331c7d2bb668116b0c"
+    },
+    {
+      "profiles": [
+        "L1_S2_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "ed884ecf8e899979c6cadad3fa7576b6f01c5720e7d02964a0a4ba3ee6d7072d",
+      "variable_domains_sha256": "2f50cb7350462b7994e681602262f99c884955ae248821b50462c8d1dd148ea9",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "b45b023bf96bb391f7027973dcad5a093dc0fffc75e81b788e59fa86fa185521"
+    },
+    {
+      "profiles": [
+        "L1_S2_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "082dcce07aba3e14f801f7a6ceaa0cffd566ad3d7a022d2cffa1a6ce2cb86d0b",
+      "variable_domains_sha256": "52042918cd4345f01cc4f34d7d6ac62f87a806a49b699610aba80256bc213b1a",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "cb676779d9965dd3c918ee6e3e2503bb35043e99b1e82ba4bb5a986be3c5d6a3"
+    },
+    {
+      "profiles": [
+        "L1_S2_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "c9f8695c116f01e347c8bfbff1001f0409f625f767a56b6e1b9cc2f8309fd60a",
+      "variable_domains_sha256": "d90f88e2aee38f958c72ba225370ea49d5e74e3a7e6bd0736021114659ce6b16",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "02f6c92bf6b6231020542713c8fd13b9f3fd896a9f558d026e1c5f34dea36775"
+    },
+    {
+      "profiles": [
+        "L1_S3_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "456b9eea7b0aa94980010d11bd9d64535ae96bb943e61886d0dde6e623ea2844",
+      "variable_domains_sha256": "d326ac9a16e60db4656d6be8957a3ed90c2d08e4b55bb9af39e7683e70e9ef26",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "65bf09ecc9ebc2b707897c807b3c39c1b9e0bd2a5596b154021c1f46843e6ff0"
+    },
+    {
+      "profiles": [
+        "L1_S3_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "967390bbd4a1d1c6551ab52c7dd8370381dd62ae5fc7d75aa17439bc88197618",
+      "variable_domains_sha256": "62dd070e8a60893e501a0cbced5bb17ee4a3306ed5459ec6fd5705d966fb894e",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "8133e13e61433b337a52dda16deb228df05faa8b717486a9df29d3f4e23f0698"
+    },
+    {
+      "profiles": [
+        "L1_S3_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "18f973b67df30a7ec62d06bbecd5b9b45effa8aaefd86cd0a86b8bf829679bf5",
+      "variable_domains_sha256": "9e474675e701bdafd6cfb6ce12347a6e536b6d4bc63290bb77a0beb61e4c9cb2",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "6d4ebc64d5b8038677cac7bf983eb735a14b64e7d3a5312e16286ffe60093299"
+    },
+    {
+      "profiles": [
+        "L2_S1_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "f8cc2631849de069fdcf297007566c7a31f6247cb1a5bd0ad0f1e2653d9d4d58",
+      "variable_domains_sha256": "c064ccec0af625f3592c6504269b527b665422d20375602e85c2b7b139a4c1a5",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "0715cc9124f7c3dc2e2cafd86b26205ce51b0d70a63bb68b2b6098a0d6338b94"
+    },
+    {
+      "profiles": [
+        "L2_S1_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "e7d05f998207e94576b0152922e8bd1e651698fd2f78d2e83e7e3fbc4a6b194f",
+      "variable_domains_sha256": "a036fdb424e5ec2fa7224e964c56e99e280b2df59939af5e20e07221546ed1da",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "26de55c2605e673e73385628756e36bc1dd71e69ae3d1524cecf8c0a375eeb8b"
+    },
+    {
+      "profiles": [
+        "L2_S1_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "40b09b8005c8d107797e09e27ee07e27a67662c6ac4f2e29a86d248d83a7c02a",
+      "variable_domains_sha256": "814a990ec56ec9b05041846dd002bcbabdb33435136cb12f42d32733dca7dc40",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "ca1a8b1f27759b8b97ccfb38d0396629709066e84b11012fb86d30593e432d98"
+    },
+    {
+      "profiles": [
+        "L2_S2_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "0a9684d5b16db7cc9557b9b27a3cd29eb93e511f3d971db57ef9ebe2415a873b",
+      "variable_domains_sha256": "6e678afa84016e5382104e6b413851967fc4c58f5cdb32b6958bbb917e058caa",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "98457e4f59817948e128e4928d0965fe6cd2688bf58f227af6ba6876eebccaba"
+    },
+    {
+      "profiles": [
+        "L2_S2_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "b110b46336f8fc150c70593f18cf5ea5d6ada027feaeaef219fcca8442f16fa9",
+      "variable_domains_sha256": "9b374a98bef3d769d0ca5af614f54686526939fc56fa06ff04c173df1e2368f7",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "1df66b36e6a47a5ea5f9859d05caf853777ba31845d2210b566bfe8490526ca3"
+    },
+    {
+      "profiles": [
+        "L2_S2_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "f2ca6824353994775d255c0d7661ea6301b0592da950d66a93176c1760c8554c",
+      "variable_domains_sha256": "c550d8f87b1c8cfd342a6718f49a58f1c3dff00f3e329659b2792502dfcdda43",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "0ddd85c63e7a8c737da4117f40dde15d6e24f528debdc45051a46fdf8537e669"
+    },
+    {
+      "profiles": [
+        "L2_S3_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "a7add558cc7423e03fa9f6d9309fb43600b456f3129d7dd1e29797235234687e",
+      "variable_domains_sha256": "3380de0b4f820c5561acf0d9cfab628d51f00d38b3a1164cf69924a385b4796d",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "a4bda41b6709c2213d48aca881fa2c53251ec591be6d70deda4fa687f0be6ade"
+    },
+    {
+      "profiles": [
+        "L2_S3_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "c55bf4647d3007510bcc69e9af954f0317a7c95eb18f4885bc6b8640c813c051",
+      "variable_domains_sha256": "a814cc7cbd0b57dfeb554e749e1c80940b57a3e13a8f92596c946d95a2c2a620",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "b3e5a4b0751c36d6b0979f8f837af1e27bbbbbacae35b0e444fed7c1070fc96e"
+    },
+    {
+      "profiles": [
+        "L2_S3_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "8c978f01c8d9997669983b37bbe4cfebf52b65d3c506f46d494423eb76e0e952",
+      "variable_domains_sha256": "6ea75f9798fcb69f2b0679d7825d1d151d2dcf0526dd5c24fb6dcc52096e7219",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "180fe7fe0d73312128dd56a9168ca33949c8041eae41568408b2cb21f238a20d"
+    },
+    {
+      "profiles": [
+        "L3_S1_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "f8e449f42f607499460f61ff52339a4575fceda0b7675ed7b6591665fa00f687",
+      "variable_domains_sha256": "aea12a400dd588e500cdbcdc4aaff04b8e82a98e4cdbfdeb0400d950ac25b97f",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "5ca6904e0a08d49a26f585bc237dc2ce73f6600cbf2f5cf4dffe2c1073b8b57e"
+    },
+    {
+      "profiles": [
+        "L3_S1_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "3bb6f517fc499235398bf6c609029e850941cbf2b6be21d49f57dd20368811e8",
+      "variable_domains_sha256": "e1e26e128dd569d8dff4860d28d9d81134c47a2132bef486fe7e4c90befc0ca8",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "904710fe9f2fbe1e8291c51824bc6fed88751936fdbd2d557571f5595b851740"
+    },
+    {
+      "profiles": [
+        "L3_S1_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "493f4abe694e41c3df8da39c9990d5f9f4e332689b5c1e8376448f04ccb962e6",
+      "variable_domains_sha256": "029176679880374e2c24de86f70bf9a1223a79d09f5d58d0da1f83fcc7c88cb8",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "6bd3d45c173fcdce473fcbc686f313a653eafb5a7e1fb7b0ab7cc8df1509d35c"
+    },
+    {
+      "profiles": [
+        "L3_S2_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "412f3f2bca73f584d2cab48c0c0f87de440da6534437e935f316e450fb3773e7",
+      "variable_domains_sha256": "e1713a2f921e9f6be3e7a15c9daa9ca754fcf93601a2d1e471ab224ac49ea023",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "84083c7e18aab3fa260537d93576e5a2c00099c2b3eb39d3af92cf22f1975ba8"
+    },
+    {
+      "profiles": [
+        "L3_S2_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "9d293f6ee0ca8ab03e757f4688d8d1bb0a6926b10e0777ee888015caaa571023",
+      "variable_domains_sha256": "d04eb1236a943eb6630a9c810d82519935b6c1d8ac8ad959b34a51c9dcbb6ef3",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "31a7328b3c2d95e6f3d51098162dd2b9df9b0c9e4622a2f901ecc1d44d09d6c1"
+    },
+    {
+      "profiles": [
+        "L3_S2_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "7db854475482445e5d4ea1a9c3d4569d6281cf9b70a04dc69de1c55d334891b9",
+      "variable_domains_sha256": "3d64299e07c8c36928e2d1f0d691085323a6f3cd5072529a0cff99233f9fbc80",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "8c03024e001defd8358d141f05925e71c7dfbf3ad521c4b5a84bf48cc62a7469"
+    },
+    {
+      "profiles": [
+        "L3_S3_SHORT_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "8907d5c5582513894a294d601e4cb27df4567ef2ded236a57b062355a9316e87",
+      "variable_domains_sha256": "e168e8885d6c60d76afd3000cc321a188aa4f5fd7c0c2b361f2add0fbd3d2095",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "253511bbcf9055ee3d48722fa37ef690937c25bc364ea4d85ca4e6f047540f17"
+    },
+    {
+      "profiles": [
+        "L3_S3_MEDIUM_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "4ac88d751c83496ac9012665722cd4e5ea47be6ffa3232443a1b4d72f6ec20e8",
+      "variable_domains_sha256": "5ea526a7381591789c78afc8ca96ae4341ab05514a1b1fcda9343026ff41e183",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "048a86a35d2db8e9f7056383dd58cdf134e0829f2803f1eee38ecc107902e45a"
+    },
+    {
+      "profiles": [
+        "L3_S3_LONG_ABRUPT"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "b19634905bec6f4512e56bb9fca80c892748bede22a7da75f20b567051357610",
+      "variable_domains_sha256": "fb3f8cef93ec6c533b90670f884b559129e52caa5283703569e8e48093c81c52",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "f325b49371cab41b850cb4b7b8a6d87507a7828f58b9fcdac2e71b01d661534b"
+    },
+    {
+      "profiles": [
+        "L1_S1_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "bf8c7da8733f242a357e474bcefeac37c12b57d40a55393dce30f9884775bf97",
+      "variable_domains_sha256": "ae9ed6d8f4193656dfd5a44fb0c2fd85e9ab41406894db3eab985c8cd0862493",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "90a9e1f5f2fb547c7642f0cb74f6a6378738854eaaef672daaf967164f0ae85f"
+    },
+    {
+      "profiles": [
+        "L1_S1_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "803f6added29e790531a22c9a8dddb6c75cdef04a961a6fb25b62c2461099246",
+      "variable_domains_sha256": "d37fd1af3486aee53fb10bdd860f23b520a36251dd3668d204ba5bea0524ab36",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "882c82d84528e2c1eb7addbb73a044af4f9591eed7c85cf979cb318fb61d2482"
+    },
+    {
+      "profiles": [
+        "L1_S1_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "8367b32b2e5f37a88f447bef4941d07436eecc4f4db65be821dd02b00d8fa54f",
+      "variable_domains_sha256": "ef0ab880970121603e77eb5b65ff41c2ddbc4b1532800f6b511e56e7fe7084c4",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "4ce5648d290aaba9b0986fe2546dd03bde90f18ad331b1e87525774a47020ff9"
+    },
+    {
+      "profiles": [
+        "L1_S2_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "ed4cb5ea97f6ba82ad8a4be8e2d7842ce21add353099b0aec9a7373034625974",
+      "variable_domains_sha256": "2ce8683a2448c67722ea8b7449a2542904ff8c4341e943278cf9ec6b806886a6",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "332578c91af59be5364c245b0c0d28a7b6660804606b5eccb2cd12a51d4251be"
+    },
+    {
+      "profiles": [
+        "L1_S2_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "40cf38a9c03ec4b6f8e52d27af32c37e6d4ba70d0a1d5f249674ce525c0689e2",
+      "variable_domains_sha256": "f5403ec341518aa3e471870828a14baf59b49e075fe599270c2fc449f35b8589",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "6a01b778c96d990a50760226dd9a647bfe034835ecdac5a68e0b5500a94a7f07"
+    },
+    {
+      "profiles": [
+        "L1_S2_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "7c41f6cee4b1cfe1a3ddeb63749da147ffe17a6d7b96f9e632473c518167fc62",
+      "variable_domains_sha256": "3fb65305483c32a61b11b8928bdf46430a4587f9e01fd61219b9f53124cb8bec",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "97bd7d32e753e07f1ba4c119b558491ffe64709aa147a614256488885e8b7ff0"
+    },
+    {
+      "profiles": [
+        "L1_S3_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "b7e8e8b86c604599462966919cf25272ecc0d9d19d6152e2f43f43281741ad3d",
+      "variable_domains_sha256": "b5a0b65bec7c32a88b55bf02581fd53915bbab2cee0adc0859b34302f012e965",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "db2a3c278f79e1c8aa857fb6c51ce6dc899d96e01a6e291dd12afa9c605cbbc6"
+    },
+    {
+      "profiles": [
+        "L1_S3_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "aed5d3fc38388787b7b2ab90279bf8222213b1fc1b1ecdcd9735da183ed83f0e",
+      "variable_domains_sha256": "f639b2069223b32f57f3256db9c1f075bfdd415806097c92a273e090789e0666",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "f99936d6b29e9b75869ed9b825b1ab7d1f079a713535283fe1ef3578b6c8777a"
+    },
+    {
+      "profiles": [
+        "L1_S3_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "6834895fcf55017814dd7b4ea4f88d12f9e950c9747a1f9667aba84b42f980f6",
+      "variable_domains_sha256": "d078526b5b66659deb6130d299a32358f289ddd397bfc071db5e6624669c30a6",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "5b55f4a79cc738b5abec6412a213873ab3f7b88b52de37970931307b48ead35a"
+    },
+    {
+      "profiles": [
+        "L2_S1_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "7a1b706fa48e2af95f3cd1ca95dfb898fdfe9a4417e097e5cd5752bb8db0c665",
+      "variable_domains_sha256": "60877f1807759d563a7f8830f2fdc828818f3e57d532c6ac74a4ed566e3c7023",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "422984536d9f49278a2c333d4b59be84fd24cd784daa47b4137b6cf22f2d6d26"
+    },
+    {
+      "profiles": [
+        "L2_S1_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "51ad0acaf53cbee88d382e69076649a80532d9e4d9bf28e0b8c258c5877ef4a9",
+      "variable_domains_sha256": "4204416405e9efadc199be98aa5be699ea901b1f8d7449cac2531a9a1577dcbc",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "fb1b558df0d5b95391a6c1227e9f9888734d43d18805fd0a960fc82ea3cff776"
+    },
+    {
+      "profiles": [
+        "L2_S1_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "ccaabb8fb3a28f247558825a580e87e600fc75a18e9071c6b315e4f2cd51f689",
+      "variable_domains_sha256": "9f85f920bd08d0e05b6ace3a7144d8f7da672a8b25177834ec77ad217eaece66",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "8fbcbc803aba17678233483d4ffbe51ff4036e1b632025354df48b9e6bad75a2"
+    },
+    {
+      "profiles": [
+        "L2_S2_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "75c1b4b794d6978be944919c761487283b52aa73951d244175fbd26225a38738",
+      "variable_domains_sha256": "e9a78220d240d6e75281d64693eb2b943d83bf05b4c93ac059aef1e05b7d1a29",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "eb1c49fcadba20c698355b5eb8c77930bdbe26bfa9e855dbd956e3554860b147"
+    },
+    {
+      "profiles": [
+        "L2_S2_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "05eeb9d2bcb6cff65f8eb1be9e39256f02128864c40bd9d1c0a296528490ec1f",
+      "variable_domains_sha256": "d493f49fffe40929d99c0b753cbbfb1cc60b797b525c1961dc42f17ae94ccb19",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "d5f0992aef44d83ad90a584f68a9791903213cc54153da8d083e72bb72822b3e"
+    },
+    {
+      "profiles": [
+        "L2_S2_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "54b8dee9a4e93d991b1af9b3135672b1d1e7c946fb38f54f7136545fb8bea551",
+      "variable_domains_sha256": "1cefbe39d7b0261b4343aaa6177156702fe789e2a79d91cc0234acaee9c887ec",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "6a14ac1e4f460b7b646fd679e3af54994719d378b781121624f155a0f8482c35"
+    },
+    {
+      "profiles": [
+        "L2_S3_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "9d7735fee1a6bc3f39e1918fe33039403c9787d01e59bfd8f2c910b41a6df93f",
+      "variable_domains_sha256": "7e2cc2e7972113b1e48e21fa94601f684e7187e751f568eaa3574380b48f0d89",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "10c0227f41c25e7fcff03e539dc29961312285e990241173884533b3c460e1d2"
+    },
+    {
+      "profiles": [
+        "L2_S3_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "499f4e285387a1b67228d8d474fbeedf3dea1538a49eecf87473bf5b66b9ad20",
+      "variable_domains_sha256": "2c7756eab873d1f171c79c89d58184dc1da18cc7255fded1a2d3c94d739467c0",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "022bdd1dcff3a9cda0570addfd478571935f0bc7ad1c84a802d74bc9751e8093"
+    },
+    {
+      "profiles": [
+        "L2_S3_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "0f9f7be56c09d039c9c2854e47ec9fd7dbffc5ff7c33b74c53a6d570e370133d",
+      "variable_domains_sha256": "b6925b9d5e4f1f79cb41ee903659a98f2b5440ed49a8e5ffd3114ea039889ae4",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "7badc1ba5af4110abc8123d235f8289553236a83f0d96cf5d0bfbe49da6d903f"
+    },
+    {
+      "profiles": [
+        "L3_S1_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "94e8d4893c0fc5babc6deb2c0501d7b68f986472832f72934e1a6e4f2ea0ade6",
+      "variable_domains_sha256": "267c0d734b44ed2fbc8a16f96b948128317c683ef4704b7211a9c1455d1aa1c6",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "811541d84ac986a5000b72a61aaa1381769813cb9297d505f2b34ba96d63d7db"
+    },
+    {
+      "profiles": [
+        "L3_S1_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "848cb113bd015933dae89fae5eeebe1cbbb1ccdf5f7606312252b52ef0164012",
+      "variable_domains_sha256": "9c53dc9f831d9517a61e755a2ad108c914d8090f5ac7f330de050dc50ebc8862",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "dc4db24dfa951c17b59e780e0d40af6e49f4bd23e29ac42e53948d31980bbbb9"
+    },
+    {
+      "profiles": [
+        "L3_S1_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "4ffe7aca92bf9b3e5483822f94612956333fd9e5bc6e496ceda5034cdf506a17",
+      "variable_domains_sha256": "d88f7da4f7c9dfee8549ee030d9bad6333e9c5550d4e8029d315c61f67dd822c",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "64196d6c218681908ed29ed545dfbdf6ca2628b1bee6813ab28359ffd88b7b72"
+    },
+    {
+      "profiles": [
+        "L3_S2_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "0dc4f97e7d7266c6809e065984df4de9ba10c6c7f8b864e86255d90dfce80230",
+      "variable_domains_sha256": "f731e12060d2388bdae27b5b0d1a59d04d03c21b9168a1aa8c6662620679c7bc",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "099b5c6518ac60551f6265169b3632a6e0fe10c66f9e392c9347a90699d1e910"
+    },
+    {
+      "profiles": [
+        "L3_S2_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "1d0a71eadbb22a513e2128f39f2fd30ab0c017e561e0c1c18995f1e96d995d3c",
+      "variable_domains_sha256": "d88c034a797d0be85fd99ca131e3d5061b8af44a09389adb778d0256c5483437",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "b23c069322dd5490265a8a4c838e9f23219f0cd1be3a9cf2b2f1797d76cfa3d7"
+    },
+    {
+      "profiles": [
+        "L3_S2_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "492bf9dec68a1ccbfc1653c29cdb3b4e1d0a1287a279d145f50adc349c80d129",
+      "variable_domains_sha256": "90fd789db5bdb33d6e9d8b9e38e7e1281dbe0e54d50c0dfda1548d3613fa2b8f",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "64a85f04bb9a08c298674e8852218b3ab15403dc8f3afb462b9ab0f2d13b41ac"
+    },
+    {
+      "profiles": [
+        "L3_S3_SHORT_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "a7f588168d2fed9ab4feecfbfc6cf4c209fddd6632cd18878d1cd57997d8c335",
+      "variable_domains_sha256": "a0ecee9e2d73c97324c025b69aa417f69c7d3a6a94862014a8334aea7f5c8a3c",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "42d091d168eb1c1ec6e16c9b91606b92a73e3f1cfdd4f92b1851fbf69f5f8148"
+    },
+    {
+      "profiles": [
+        "L3_S3_MEDIUM_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "de65191a9f1aa81864b279d87d0926c2681aa62cab2fba0b5c529104c663e154",
+      "variable_domains_sha256": "13bdcafaa78d90dc9ca1a45c0d451013fa2351c7e940a4b31ae8afa791177856",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "4daa80580acc143133e434a20bb0c15d542473f5174a49aef0b82b65e3722105"
+    },
+    {
+      "profiles": [
+        "L3_S3_LONG_GRADUAL"
+      ],
+      "variables": 4928,
+      "rows": 2920,
+      "canonical_rows_sha256": "6f5213a7d2a34262b3e325b9fa4c2f5d568fae6b283777460be3bdae3bf5551d",
+      "variable_domains_sha256": "91108daee8db0b9a193a4a0b4abcadc79184cfad18c59ba178cd9d96398489d8",
+      "exact_row_multiset_equal": true,
+      "exact_column_domains_equal": true,
+      "proof": "IDENTITY_AFTER_CANONICAL_ALIASES;SAME_X_STATE_AND_PROFILES;NEW_PREPARATION_OUTSIDE_POST_PROJECTION",
+      "original_solver_crosscheck_pending": true,
+      "normalized_constraint_structure_sha256": "5f06629b4923db9855eaf7b4bc580c0401e19b59ea122825f6261fac809c15cf"
+    }
+  ],
+  "profile_count": 55,
+  "checked_row_instances": 160600,
+  "checked_column_domain_instances": 271040,
+  "distinct_normalized_constraint_structures": 55,
+  "all_coefficient_multisets_equal": true,
+  "all_variable_domains_equal": true,
+  "solver_crosscheck_pending": true,
+  "actual_Gurobi_imports": 0,
+  "optimize_calls": 0
+}

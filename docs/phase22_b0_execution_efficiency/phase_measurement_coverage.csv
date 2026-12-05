@@ -1,0 +1,21 @@
+﻿phase,seconds,scope
+raw_data_load,4.287133399862796,one immutable case load
+input_hashes,180.81098209973425,full historical files verified
+model_specification,1.23801209917292,per supplemental task
+SDK_creation,,NULL: environment/model context overhead not separately timed
+variable_constraint_mapping,0.17435860028490424,includes SDK row and column addition
+integer_scaling,1.0326546002179384,unchanged exact compiler
+solver_runtime,,raw native snapshot Runtime retained per stage
+witness_extraction,0.08689200039952993,same full columns
+exact_matrix,2.3466604007408023,same rational original-row checker
+cost_and_service,0.871452100109309,same independent physical checker
+range_certification,,included per-stage checkers; regression retains all 10 required ranges
+MPS_export,,"NULL: unchanged raw_commit includes MPS/JSON/hash, no separate timer"
+logs,,NULL: same close-copy-hash-delete archive
+JSON_CSV,,NULL: metadata timer partial; replay serialization timed separately
+SHA256,1.3655283963307738,runner hash calls only; startup separate
+resource_monitor,,NULL: same 50ms frozen monitor + 100ms tree observer; sample evidence retained
+checkpoint,,NULL: original atomic write retained; metadata timer is not full checkpoint time
+initializations,,case once; native Env/Model per task intentionally retained
+global_profiler,,disabled; no callback on every Python call
+total_execution,14.041032799053937,"inclusive, not additive with subphases"

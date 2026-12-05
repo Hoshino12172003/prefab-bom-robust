@@ -1,0 +1,4196 @@
+[
+  {
+    "task_id": "OPT_014",
+    "stage": "SETUP",
+    "category": "model_build",
+    "seconds": 76.06567869987339
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "SETUP",
+    "category": "integer_mapping",
+    "seconds": 136.3520533000119
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 1.4989996002987027
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 30.42246469995007
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 88.64632509974763
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0011044000275433064
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.060730400029569864
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 224.9234001999721
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.7684540003538132
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 40.82599169993773
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "independent_witness",
+    "seconds": 93.41170149995014
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0010135001502931118
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.052683900110423565
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 277.38680259976536
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.590761000290513
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 44.9915772001259
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "independent_witness",
+    "seconds": 94.8276350996457
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002848999574780464
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04888210026547313
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 279.5991728999652
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.7078793998807669
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 34.662480500061065
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "independent_witness",
+    "seconds": 111.71764759998769
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0005528000183403492
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05825400026515126
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 285.87637350009754
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.1485126996412873
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 43.397709199693054
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "independent_witness",
+    "seconds": 111.01706159999594
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006197001785039902
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07087119994685054
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 313.52929440001026
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.091438100207597
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 41.52378519997001
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "independent_witness",
+    "seconds": 99.64253169996664
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0009567001834511757
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0819550002925098
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 287.02150879986584
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.794989500194788
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 41.77075869962573
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "independent_witness",
+    "seconds": 104.26457040011883
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0009925998747348785
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06498919986188412
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R0_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 298.41666609980166
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 1.6003473000600934
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 35.545617800205946
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 73.4886552002281
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.000287800095975399
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.062147799879312515
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 230.2172878999263
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.6351238000206649
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.20579220028594
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 67.9243951998651
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0002449997700750828
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0434774998575449
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 195.4680283004418
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.1654093000106514
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 29.10355190001428
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 69.41680070012808
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0004133000038564205
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.056197499856352806
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 199.87352559994906
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.2011171001940966
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.730330599937588
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 68.24370490014553
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0005455999635159969
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.053073900286108255
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 198.7402767003514
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.5535766999237239
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.62156440038234
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 68.36906450008973
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.000386000145226717
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06620999984443188
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 198.92227669991553
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.6154311001300812
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.938897400163114
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 67.85970679996535
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0002713003195822239
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07012340007349849
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 198.79276259988546
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.0097127999179065
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.467852999921888
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 68.57621379988268
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003073001280426979
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05108910007402301
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 196.9363676002249
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.06794450012967
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.649146900046617
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 68.28382899984717
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007569999434053898
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0674161002971232
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 197.36283150035888
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.9843678995966911
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.782844999805093
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 67.82137530017644
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002993997186422348
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05302079999819398
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 196.5363651001826
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.0074601001106203
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.741616200190037
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 67.54442360019311
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0004024999216198921
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.057572999969124794
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 196.68844450032339
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.8530286001041532
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 29.27381750009954
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 68.02559560025111
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.00036109983921051025
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07499419990926981
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 198.0735495002009
+  },
+  {
+    "task_id": "OPT_014",
+    "stage": "SETUP",
+    "category": "task_execution_inclusive",
+    "seconds": 4575.388544800226
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 3.5730735999532044
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 2.6703868000768125
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.033977100159972906
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 0.7428486002609134
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 1.3176561002619565
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0002528997138142586
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.027771899942308664
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 4.118255799636245
+  },
+  {
+    "task_id": "EVAL_166",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 16.53428449993953
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "model_build",
+    "seconds": 3.6965951998718083
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "integer_mapping",
+    "seconds": 2.6121779000386596
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.01691479980945587
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 0.6093701999634504
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 1.2522451002150774
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.00026040012016892433
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.039139699656516314
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 3.7768203001469374
+  },
+  {
+    "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+    "stage": "primary_service",
+    "category": "task_execution_inclusive",
+    "seconds": 14.950640299823135
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "model_build",
+    "seconds": 126.2329551000148
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "integer_mapping",
+    "seconds": 235.80030449992046
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.7755261999554932
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 44.35168599989265
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 95.77827440015972
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.000744200311601162
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.048546900041401386
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 286.39610890019685
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.31235159980133176
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 36.8919885000214
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 95.4013024000451
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.0008557997643947601
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05837120022624731
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 268.1746886000037
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.4704880998469889
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 39.01846279995516
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 111.02507939981297
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0015242001973092556
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.1096577001735568
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 322.6878313999623
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.4515931000933051
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 42.69586900016293
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 110.6966662001796
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0007699998095631599
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06033150013536215
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 315.22841739980504
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.49307959992438555
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 43.07868399983272
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 113.52840919978917
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0008821999654173851
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0700285998173058
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 324.4016685998067
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.5124368001706898
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 41.788769100327045
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 112.363760500215
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.001052099745720625
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.11918739974498749
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 318.65149530023336
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.47024429962038994
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 45.43520539999008
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 111.5127868000418
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007903003133833408
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07153069972991943
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 321.7796090999618
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.4700743001885712
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 40.17506360029802
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 117.0621966002509
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.000876300036907196
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07964489981532097
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 328.8233515997417
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.5075771999545395
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 41.6371736000292
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 108.45955190015957
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0009095999412238598
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.10412199981510639
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 317.767515799962
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.4592415997758508
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 42.9689464000985
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 111.53786189993843
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0007839999161660671
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07879619998857379
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 318.1751963002607
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.4704603999853134
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 46.82301460020244
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 112.68994399998337
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007588998414576054
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07771019963547587
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 325.12786380015314
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.5030712001025677
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 44.60248210001737
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 114.19015499996021
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.0009840000420808792
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.12074899999424815
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 319.6955349002965
+  },
+  {
+    "task_id": "OPT_025",
+    "stage": "primary_service",
+    "category": "task_execution_inclusive",
+    "seconds": 4418.299287400208
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 2.9128596000373363
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 4.164525100030005
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.04666770016774535
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 0.992325599770993
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 1.9577385000884533
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0008692000992596149
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.047627400141209364
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 5.940119700040668
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.02610489958897233
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8625004002824426
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 1.7044730000197887
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.0007207999005913734
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04579309979453683
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 5.260768299922347
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.019132299814373255
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.9163779998198152
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 1.811139099765569
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.00040319981053471565
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04380800016224384
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 5.8780334000475705
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.015409400220960379
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.797051299829036
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 2.091949400026351
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0005287998355925083
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08131870022043586
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 5.9405759000219405
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.02395869977772236
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.018236399628222
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 1.9282876001670957
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0003565000370144844
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0482804998755455
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 5.4008738999255
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.01799760013818741
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0123764998279512
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 1.6605774001218379
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002620997838675976
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.032947799656540155
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 6.029955400153995
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.007711099926382303
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0007456997409463
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 2.3035732000134885
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007115001790225506
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07138200011104345
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 7.1709326999261975
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.02775269979611039
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0301244999282062
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 2.2667740997858346
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003009997308254242
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08997000008821487
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 6.662420699838549
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.03046480007469654
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0386450998485088
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 2.377630100119859
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0364336003549397
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07626889972016215
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 7.041075899731368
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.023216199595481157
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.025209799874574
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 2.3133925003930926
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006455001421272755
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.10060139978304505
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 6.6598757999017835
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.0595337999984622
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.9932396998628974
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 1.5813178000971675
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007263999432325363
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06608260003849864
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 5.805437800008804
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.029166999738663435
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0661611002869904
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 1.714763100259006
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.00031059980392456055
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.09414419997483492
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 5.756792699918151
+  },
+  {
+    "task_id": "OPT_001",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 90.59749450022355
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 2.367388299666345
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 3.7894672001712024
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.03487280011177063
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 0.872448300011456
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 1.9503921996802092
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.00032880017533898354
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.045264100190252066
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 5.7152212001383305
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.025729499757289886
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8582656001672149
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 1.9307021000422537
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.0003296998329460621
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03980830032378435
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 5.950070000253618
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.014462099876254797
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.9935908000916243
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 2.405378299765289
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007845000363886356
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05240399995818734
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 6.277704400010407
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.02605560002848506
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8602669998072088
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 1.9945482998155057
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0007778001017868519
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03766149980947375
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 5.9262924999929965
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.020631799940019846
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.892850199714303
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 2.380550699774176
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0005765999667346478
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.09016030002385378
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 6.275552500039339
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.0247189998626709
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.084075900260359
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 2.6912501002661884
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0007356000132858753
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04635539976879954
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 6.986465999856591
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.020545400213450193
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8064533001743257
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 2.189437299966812
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0005680997855961323
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0793655002489686
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 6.593532199971378
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.012203100137412548
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8888507997617126
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 2.528351599816233
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006292997859418392
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04156270017847419
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 7.015220900066197
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.01432109996676445
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0704922997392714
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 1.5765009000897408
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.00026430003345012665
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.035813499707728624
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 5.332698999904096
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.008045199792832136
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8951230999082327
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 2.427808200009167
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006917999126017094
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08970850007608533
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 6.545968499965966
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.011522300075739622
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.7158429999835789
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 1.498194799758494
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.00045999977737665176
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03348479978740215
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 4.457928500138223
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.01200819993391633
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.6280461996793747
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 2.123872600030154
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.00031720008701086044
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.038697300013154745
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 6.075137699954212
+  },
+  {
+    "task_id": "OPT_002",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 89.91077909991145
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 2.7297994000837207
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 3.888257199898362
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.02080920012667775
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 0.6973749999888241
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 2.044029500335455
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0009126001968979836
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06316909985616803
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 5.882754800375551
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.016281899996101856
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8320937003009021
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 1.9554871995933354
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.00044480012729763985
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0812803995795548
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 5.789761899970472
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.026946700178086758
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.2096000998280942
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 2.445848800241947
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0003057001158595085
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.09249560022726655
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 7.506430299952626
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.0160024999640882
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.088834600057453
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 2.098615000024438
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.00038219988346099854
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04277659999206662
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 6.556183000095189
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.00842080032452941
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.7185198003426194
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 1.927433299832046
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0008270000107586384
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.042980900034308434
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 5.494356699753553
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.05679560033604503
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.7999869999475777
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 1.387974999845028
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.00027030007913708687
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.054732799995690584
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 5.3418773002922535
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.03420530026778579
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.9055356997996569
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 2.0092047001235187
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0003321003168821335
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.051908900029957294
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 6.3586702002212405
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.015127299819141626
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.1052514002658427
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 2.7074217996560037
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0005152001976966858
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05113859986886382
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 6.943193500395864
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.01759140007197857
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.097786400001496
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 2.308685200288892
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007512001320719719
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0999019998125732
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 6.500364200212061
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.053842199966311455
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0704910000786185
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 1.64639630028978
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003055003471672535
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07975840009748936
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 6.4537359001114964
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.015064999926835299
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8993460000492632
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 2.1711810999549925
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007590996101498604
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.10398259991779923
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 6.702132300008088
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.020898499991744757
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.9954631999135017
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 2.573674399871379
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002988995984196663
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08450030023232102
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 6.610730999615043
+  },
+  {
+    "task_id": "OPT_003",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 94.52918269997463
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 3.4377978001721203
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 4.309709599707276
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.03424499975517392
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 1.1552889002487063
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 2.568804300390184
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0003112000413239002
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.024106800090521574
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 7.390561600215733
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.014479800127446651
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 0.7346389000304043
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 2.5268673999235034
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.0005765999667346478
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03096209978684783
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 6.463010100182146
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.013157200068235397
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0803258996456861
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 2.4098767996765673
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.0005505997687578201
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06922129960730672
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 6.350453000050038
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.021098599769175053
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0440617999993265
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 2.2324697002768517
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006154999136924744
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07208709977567196
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 6.012705100234598
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.01686919992789626
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0942393001168966
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 2.1917015998624265
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.00031029991805553436
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.039247999899089336
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 6.5987920998595655
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.05033909995108843
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 0.8135476000607014
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 2.0014800997450948
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003057001158595085
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08719640038907528
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 6.1479956000112
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.017985799815505743
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0540028996765614
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 1.9096691999584436
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0006186999380588531
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.032245800364762545
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 5.653788900002837
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.027946799993515015
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0430386997759342
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 2.298478899989277
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.00034109968692064285
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.04010199988260865
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 6.582872699946165
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.01652539987117052
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0662732999771833
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 2.0523999999277294
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007664002478122711
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.02797310007736087
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 6.502901100087911
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.011258499696850777
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0036618001759052
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 2.282814099919051
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003110002726316452
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.028856400400400162
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 6.478799799922854
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.017891900148242712
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 0.947337600402534
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 2.1081524998880923
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0003027999773621559
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07630670024082065
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 6.283464999869466
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.016596900299191475
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 1.0255241999402642
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 2.382572699803859
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003058002330362797
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05839130003005266
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 6.814586900174618
+  },
+  {
+    "task_id": "OPT_004",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 97.12562309997156
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 121.45761070027947
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 215.75006059976295
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 1.4076124001294374
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 37.34037290001288
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 65.29071399988607
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0006063999608159065
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05099290004000068
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 277.6476225000806
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.6293609002605081
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.91184419998899
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "independent_witness",
+    "seconds": 70.79345249990001
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.001142099965363741
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.32453270023688674
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 208.36420510010794
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.1117027001455426
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.35862059984356
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "independent_witness",
+    "seconds": 66.17955650016665
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.000650700181722641
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.038315999787300825
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 191.12092979997396
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.9437866001389921
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 27.88064350001514
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "independent_witness",
+    "seconds": 65.16392870014533
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.00026529980823397636
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03320159995928407
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 195.41572029981762
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.46788399992510676
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 27.295851099770516
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "independent_witness",
+    "seconds": 66.41480620019138
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0006352998316287994
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.036924599669873714
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 189.84185430034995
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.5380636998452246
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 32.24649839987978
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "independent_witness",
+    "seconds": 68.1044859001413
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0009749000892043114
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06206279993057251
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 203.282959099859
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.2777379001490772
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 33.5591768999584
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "independent_witness",
+    "seconds": 65.98121829982847
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.00028479984030127525
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.05827390030026436
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R0_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 206.4343850002624
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.9707154002971947
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 27.993445599917322
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 67.52968590008095
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.00033299997448921204
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0660648001357913
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 194.33113760035485
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.5918719000183046
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 27.80670710001141
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 66.14633099967614
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.00037530018016695976
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.059265400283038616
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 191.8263678997755
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.9884854000993073
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.94826319999993
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 66.01785210007802
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002814996987581253
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0631828997284174
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 191.6644191001542
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.0123911001719534
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.17497820034623
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 70.00073789991438
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0006530000828206539
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.057101200334727764
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 194.83361640013754
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.5354051999747753
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.365291700232774
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 66.33076579961926
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0002689003013074398
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06075109960511327
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 190.3820977997966
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.5378219997510314
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 29.14290750026703
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 67.90277860034257
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0006431001238524914
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.09433150012046099
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 197.91021850006655
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.1934509999118745
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 28.2669158000499
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 68.17808400001377
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0003772997297346592
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06448470009490848
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 196.92505600024015
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 1.092560799792409
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 28.48152959998697
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 106.88320209970698
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.00046270014718174934
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.0385215999558568
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 249.790093800053
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 1.0049720001406968
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 39.61296449974179
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 82.44817589968443
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0005091000348329544
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06143910018727183
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 258.7194803999737
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.9736395999789238
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 33.40313109988347
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 78.22341770026833
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007356000132858753
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.056426000315696
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 227.4708876996301
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.8271523001603782
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 32.3117215000093
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 75.75502189993858
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.0004643998108804226
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.07601610012352467
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 218.27160430001095
+  },
+  {
+    "task_id": "OPT_006",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 4419.457799199969
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 86.89579360000789
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 154.0245118001476
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.6535937003791332
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 32.69984270026907
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 70.55395200010389
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0005822000093758106
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.042813099920749664
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 210.10354600008577
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "native_optimize_wall",
+    "seconds": 0.2397344997152686
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "stage_raw_export_write",
+    "seconds": 27.844163599889725
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "independent_witness",
+    "seconds": 86.1989151998423
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "bound_certificate",
+    "seconds": 0.00043030036613345146
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.03793059987947345
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "secondary_cost",
+    "category": "stage_inclusive",
+    "seconds": 211.15712329978123
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.3069450999610126
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "stage_raw_export_write",
+    "seconds": 37.64154510013759
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "independent_witness",
+    "seconds": 98.8183462000452
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "bound_certificate",
+    "seconds": 0.00035799993202090263
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06651260005310178
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_min",
+    "category": "stage_inclusive",
+    "seconds": 274.3248124998063
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.3685554997064173
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "stage_raw_export_write",
+    "seconds": 34.41594809992239
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "independent_witness",
+    "seconds": 132.04171149991453
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "bound_certificate",
+    "seconds": 0.0009528999216854572
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08326099999248981
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_C_max",
+    "category": "stage_inclusive",
+    "seconds": 307.6416087998077
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.6171776996925473
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "stage_raw_export_write",
+    "seconds": 72.43349790014327
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "independent_witness",
+    "seconds": 133.89533190010116
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "bound_certificate",
+    "seconds": 0.0009504999034106731
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.11157329985871911
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_min",
+    "category": "stage_inclusive",
+    "seconds": 400.4945378000848
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.46840629959478974
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "stage_raw_export_write",
+    "seconds": 54.37329520005733
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "independent_witness",
+    "seconds": 132.26624039979652
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "bound_certificate",
+    "seconds": 0.0013003000058233738
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.08562360005453229
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_T_max",
+    "category": "stage_inclusive",
+    "seconds": 382.8744754004292
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.3846801999025047
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "stage_raw_export_write",
+    "seconds": 54.682707800064236
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "independent_witness",
+    "seconds": 131.5955183999613
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "bound_certificate",
+    "seconds": 0.0007967003621160984
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06037500035017729
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_min",
+    "category": "stage_inclusive",
+    "seconds": 376.48531039990485
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.40804379992187023
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "stage_raw_export_write",
+    "seconds": 55.357498299796134
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "independent_witness",
+    "seconds": 131.5603654999286
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "bound_certificate",
+    "seconds": 0.0013286997564136982
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.09778099972754717
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_x_O_max",
+    "category": "stage_inclusive",
+    "seconds": 377.41674109967425
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.3735191999003291
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_raw_export_write",
+    "seconds": 57.46328220004216
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "independent_witness",
+    "seconds": 132.45337620005012
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "bound_certificate",
+    "seconds": 0.0010157995857298374
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.14316869992762804
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_min",
+    "category": "stage_inclusive",
+    "seconds": 377.100412200205
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.4560638000257313
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_raw_export_write",
+    "seconds": 56.821735200006515
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "independent_witness",
+    "seconds": 131.71275960002095
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "bound_certificate",
+    "seconds": 0.0009751999750733376
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.10465899994596839
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_N_max",
+    "category": "stage_inclusive",
+    "seconds": 378.97841299977154
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "native_optimize_wall",
+    "seconds": 0.44591559981927276
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_raw_export_write",
+    "seconds": 55.241769399959594
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "independent_witness",
+    "seconds": 132.6620147000067
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "bound_certificate",
+    "seconds": 0.001684499904513359
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.10542690008878708
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_min",
+    "category": "stage_inclusive",
+    "seconds": 379.36089919973165
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "native_optimize_wall",
+    "seconds": 0.40782730001956224
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_raw_export_write",
+    "seconds": 53.81730319978669
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "independent_witness",
+    "seconds": 131.82281889999285
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "bound_certificate",
+    "seconds": 0.0009679999202489853
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.14769679959863424
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "stage_inclusive",
+    "seconds": 377.12329210015014
+  },
+  {
+    "task_id": "OPT_007",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 4534.967558499891
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "model_build",
+    "seconds": 5.4758580001071095
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "integer_mapping",
+    "seconds": 5.011180200148374
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "native_optimize_wall",
+    "seconds": 0.026957900263369083
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "stage_raw_export_write",
+    "seconds": 1.1978653999976814
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "independent_witness",
+    "seconds": 2.3573972997255623
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "bound_certificate",
+    "seconds": 0.0003428002819418907
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "stage_certificate_checkpoint_write",
+    "seconds": 0.06480769999325275
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "primary_service",
+    "category": "stage_inclusive",
+    "seconds": 7.0864446996711195
+  },
+  {
+    "task_id": "EVAL_167",
+    "stage": "R1_AGGREGATE_P_max",
+    "category": "task_execution_inclusive",
+    "seconds": 28.700224800035357
+  }
+]

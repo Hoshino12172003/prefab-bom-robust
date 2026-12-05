@@ -1,0 +1,91 @@
+{
+  "method": "Attempt unchanged L2-optimal production/service witness with substituted L1 releases",
+  "source_raw_sha256": "7a091b56bc01287888c0008c239f96eea90f4077d26dca24ba9d545609ada915",
+  "checks": [
+    {
+      "profile": "L1_S1_SHORT_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 1960
+    },
+    {
+      "profile": "L1_S1_MEDIUM_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 1741
+    },
+    {
+      "profile": "L1_S1_LONG_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 1449
+    },
+    {
+      "profile": "L1_S2_SHORT_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 1209
+    },
+    {
+      "profile": "L1_S2_MEDIUM_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 990
+    },
+    {
+      "profile": "L1_S2_LONG_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 698
+    },
+    {
+      "profile": "L1_S3_SHORT_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 458
+    },
+    {
+      "profile": "L1_S3_MEDIUM_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": 239
+    },
+    {
+      "profile": "L1_S3_LONG_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": -53
+    },
+    {
+      "profile": "L1_S1_SHORT_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 1960
+    },
+    {
+      "profile": "L1_S1_MEDIUM_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 1741
+    },
+    {
+      "profile": "L1_S1_LONG_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 1449
+    },
+    {
+      "profile": "L1_S2_SHORT_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 1209
+    },
+    {
+      "profile": "L1_S2_MEDIUM_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 990
+    },
+    {
+      "profile": "L1_S2_LONG_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 698
+    },
+    {
+      "profile": "L1_S3_SHORT_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 458
+    },
+    {
+      "profile": "L1_S3_MEDIUM_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": 239
+    },
+    {
+      "profile": "L1_S3_LONG_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": -53
+    }
+  ],
+  "status": "NO_GENERAL_L1_TRANSFER_PROOF",
+  "failed_proof_checks": [
+    {
+      "profile": "L1_S3_LONG_ABRUPT",
+      "minimum_release_minus_original_cumulative_processing": -53
+    },
+    {
+      "profile": "L1_S3_LONG_GRADUAL",
+      "minimum_release_minus_original_cumulative_processing": -53
+    }
+  ],
+  "interpretation": "This particular witness is not feasible for two L1 profiles;does not prove their optimalQ below854 and is not a model/solver failure",
+  "new_optimize_calls": 0
+}

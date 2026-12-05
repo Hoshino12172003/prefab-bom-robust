@@ -1,0 +1,100 @@
+{
+  "schema": "b0_automotive_anchor_execution_v0.1",
+  "default_execution_authorized": false,
+  "required_solver_version": [
+    13,
+    0,
+    1
+  ],
+  "gurobi_parameters": {
+    "Threads": 1,
+    "Seed": 0,
+    "TimeLimit": 30,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09
+  },
+  "available_OS_RAM_start_gate_bytes": 8589934592,
+  "available_disk_start_gate_bytes": 2147483648,
+  "single_worker": true,
+  "allowed_output_relative_parent": "experiments/b0_mechanism_anchor_runs",
+  "frozen_file_sha256": {
+    "docs/phase22_b0_mechanism_pilot/sha256_manifest.csv": "90eaa77133759ae1a685175b129f8d43eaaa3fcd422a3c795a0ef006b84637de",
+    "docs/phase22_b0_mechanism_pilot/pilot_task_manifest.csv": "8f44d4544142c76babf470df0be4ccc32d33ff9b751f4eae72fdb7576e42d7ad",
+    "docs/phase22_b0_mechanism_pilot/frozen_pilot_task_specifications.json": "86ca1e2ebe0eb447a432b12c9b782f6cc9ae7c9efa6ad15d5afe48aba39d14a2",
+    "docs/phase22_b0_automotive_execution/protected_input_sha256.csv": "38bcdb6df86b32385f182988426b8af1460311af060540da4aa3740a7b3bd463"
+  },
+  "protected_input_register": "docs/phase22_b0_automotive_execution/protected_input_sha256.csv",
+  "anchor_order": [
+    "XC_L1_NEW",
+    "XC_L1_LEGACY",
+    "XC_L2_NEW",
+    "XC_L2_LEGACY",
+    "XC_L3_NEW",
+    "XC_L3_LEGACY",
+    "OPT_002",
+    "OPT_003"
+  ],
+  "anchor_maximum_optimizer_calls": 30,
+  "context_sha256_by_task": {
+    "XC_L1_NEW": "a9662dd723d63185e0775f3809cf9407c5f6510bb9ec3323f54850cd99fd1575",
+    "XC_L1_LEGACY": "951ab4ef1b7d18d6b83be73d3db6756e174f5aafd829185fab9de8ca3008b441",
+    "XC_L2_NEW": "8b2d1d6349cc3625712045e5af3afd592377a0ca34181ad59b753882938c38ef",
+    "XC_L2_LEGACY": "efad02e125055e57c4d5dfad2cfe28d9350ac7c072f3b7f983b2b49e4e03bbe7",
+    "XC_L3_NEW": "ba312862d532c226d1cb80252a6eb43d566400da1dddc609c9b9257097dca37f",
+    "XC_L3_LEGACY": "aa98924f9e0b0192e119de0a4c94367a6d281d7e4b707d95c9ce800b7855a32f",
+    "OPT_002": "8f63f4d97e8a87a51bd0642a191ce6d1686d438d5864667f46991e0b8f989ce1",
+    "OPT_003": "fafd704181c4b2022aa5bbb373345c36dd26d9cc1f92fedc5f14a2a5bf5c63c9"
+  },
+  "auxiliary_anchor_tasks": {
+    "LEGACY_NR_FIXED_CROSSCHECK": {
+      "task_id": "LEGACY_NR_FIXED_CROSSCHECK",
+      "kind": "LEGACY_FIXED_RECOURSE_CROSSCHECK",
+      "stage": "Stage_M2",
+      "experiments": [
+        "ORIGINAL_VS_NEW_FIXED_POLICY_RECOURSE"
+      ],
+      "model": "LEGACY_FIXED_RECOURSE",
+      "config": {
+        "W": 22,
+        "S": 215,
+        "C": 215,
+        "F": 215,
+        "B": "215",
+        "alpha": "1/4",
+        "beta": "1/10",
+        "h_node": "0",
+        "pipeline_scale": 0,
+        "production_rate": null,
+        "transport_rate": null,
+        "support": "Full"
+      },
+      "scenario_ids": [
+        "NR"
+      ],
+      "risk_set": "ONE_FROZEN_TRAJECTORY",
+      "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+      "first_stage_source": "OPT_014::secondary_cost_witness",
+      "number_of_scenarios": 1,
+      "R1_range_calls": 0,
+      "R0_range_calls": 0,
+      "lexicographic_calls": 0,
+      "R1_aggregate_range_calls": 0,
+      "joint_enumeration_calls": 0,
+      "maximum_optimizer_calls": 1,
+      "execution_authorized": false,
+      "semantic_key": "1838ea991bfb40b533c3fb3acc0937991e32e1f0b14454baf882d0b3df810de7",
+      "comparison_task_id": "EVAL_166"
+    }
+  },
+  "routine_policy": "two lexicographic layers;frozenR0/R1 andN/P ranges;no routine joint box",
+  "joint_candidate_limit": 128,
+  "unknown_optimize_interruption": "STOP_FOR_REVIEW_NO_AUTOMATIC_REOPTIMIZATION",
+  "SDK_memory_scope": "GUROBI_ENVIRONMENT_NOT_WHOLE_PYTHON_PROCESS",
+  "real_case_economic_calibration": "BLOCK",
+  "real_case_operational_calibration": "BLOCK"
+}

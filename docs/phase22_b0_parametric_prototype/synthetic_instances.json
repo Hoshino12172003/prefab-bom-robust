@@ -1,0 +1,1556 @@
+[
+  {
+    "case_id": "V01",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        false,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V02",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 20,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "1",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        false,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V03",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 21,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "2",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        2
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V04",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        1
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V05",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        true,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      },
+      {
+        "name": "L1",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      },
+      {
+        "name": "L2",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      },
+      {
+        "name": "L3",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V06",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        5,
+        4
+      ],
+      "allowed": [
+        true,
+        true,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V07",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 20,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V08",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 21,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V09",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 0,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V10",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 0,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V11",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 20,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        false,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "L1",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V12",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        false,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "L2",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V13",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "3",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "L3",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1/4",
+          "1/4",
+          "1/4"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V15",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "1",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        true,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "0",
+      "beta": "0",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V17",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 1,
+      "transport": 1,
+      "budget": "5",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        false,
+        false,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [
+        {
+          "state": "C",
+          "rate": "0",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "T",
+          "rate": "0",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "O",
+          "rate": "0",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "U",
+          "rate": "1/20",
+          "kind": "TRANSIT_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "WIP",
+          "rate": "1/2",
+          "kind": "WIP_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "V",
+          "rate": "1/2",
+          "kind": "TRANSIT_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        }
+      ],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P2"
+  },
+  {
+    "case_id": "V18",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 0,
+      "transport": 0,
+      "budget": "0",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        true,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V19",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 1,
+      "production": 0,
+      "transport": 0,
+      "budget": "1",
+      "components": [
+        10,
+        6,
+        4
+      ],
+      "allowed": [
+        true,
+        true,
+        true
+      ],
+      "production_rate": null,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "1",
+      "beta": "1",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V20",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 2,
+      "production": 2,
+      "transport": 0,
+      "budget": "2",
+      "components": [
+        20,
+        12,
+        8
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": 1,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "0",
+      "beta": "0",
+      "charges": [],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3,
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P1"
+  },
+  {
+    "case_id": "V21",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "preparation": {
+      "window": 22,
+      "supply": 2,
+      "production": 2,
+      "transport": 0,
+      "budget": "2",
+      "components": [
+        20,
+        12,
+        8
+      ],
+      "allowed": [
+        false,
+        true,
+        false
+      ],
+      "production_rate": 1,
+      "transport_rate": null,
+      "qualified_receipt_at_0": true,
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "costs": {
+      "alpha": "0",
+      "beta": "0",
+      "charges": [
+        {
+          "state": "C",
+          "rate": "0",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "T",
+          "rate": "1",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "O",
+          "rate": "0",
+          "kind": "NODE_HOLDING",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "U",
+          "rate": "0",
+          "kind": "TRANSIT_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "WIP",
+          "rate": "0",
+          "kind": "WIP_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        },
+        {
+          "state": "V",
+          "rate": "0",
+          "kind": "TRANSIT_CAPITAL",
+          "interpretation": "SCENARIO_PROXY_NOT_ACTUAL_PAYMENT_OR_WACC"
+        }
+      ],
+      "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE"
+    },
+    "recourse": {
+      "dues": [
+        3,
+        3
+      ],
+      "production_caps": [
+        1,
+        1,
+        1
+      ],
+      "transport_caps": [
+        1,
+        1,
+        1
+      ],
+      "scope": "SYNTHETIC_VERIFICATION_ONLY"
+    },
+    "profiles": [
+      {
+        "name": "NR",
+        "periods": [
+          1,
+          2,
+          3
+        ],
+        "release": [
+          "1",
+          "1",
+          "1"
+        ],
+        "production": [
+          "1",
+          "1",
+          "1"
+        ],
+        "transport": [
+          "1",
+          "1",
+          "1"
+        ],
+        "identity": "SYNTHETIC_VERIFICATION_ONLY"
+      }
+    ],
+    "mode": "P2"
+  }
+]

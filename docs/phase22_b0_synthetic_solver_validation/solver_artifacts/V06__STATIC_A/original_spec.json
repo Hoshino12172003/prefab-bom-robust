@@ -1,0 +1,1125 @@
+{
+  "metadata": {
+    "formulation": "STATIC_A_RELAXATION",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE",
+    "source_sha256": null,
+    "profile_identities": [
+      "SYNTHETIC_VERIFICATION_ONLY"
+    ],
+    "first_post_period_relative": 1,
+    "original_post_labels": [
+      1,
+      2,
+      3
+    ],
+    "nonanticipativity": "one shared preparation block",
+    "solver_execution_authorized": false,
+    "objective_protocol": "max service;fix certified optimum;min same expenditure;retain ties",
+    "source_comparator_mode": "P1",
+    "scope_of_relaxation": "drop preparation window/quotas/rates;retain support,risk,service,budget,cost account",
+    "node_exposure": "free nonnegative relaxation,not fabricated physical holding"
+  },
+  "variables": {
+    "x_C": {
+      "lb": "0",
+      "ub": "3",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "x_T": {
+      "lb": "0",
+      "ub": "3",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "x_O": {
+      "lb": "0",
+      "ub": "3",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "Z": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "post|NR|I|battery-supplier_inv|BEV|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_inv|BEV|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_inv|BEV|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery1|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery1|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery1|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery2|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery2|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery2|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery3|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery3|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_prod|componment_battery3|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery1|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery1|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery1|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery2|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery2|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery2|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|battery-supplier_trans|componment_battery3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp7|BEV|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp7|BEV|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp7|BEV|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp8|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp8|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|I|zp8|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|zp7|zp8|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|zp7|zp8|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|zp7|zp8|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_inv|zp7|BEV|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_inv|zp7|BEV|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|q|battery-supplier_inv|zp7|BEV|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|y|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|y|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|y|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|K|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|K|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    },
+    "post|NR|K|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:NR"
+    }
+  },
+  "rows": [
+    {
+      "name": "pre_quota_supply",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "1",
+          "x_T": "1"
+        },
+        "constant": "-3"
+      }
+    },
+    {
+      "name": "pre_quota_production",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_O": "1",
+          "x_T": "1"
+        },
+        "constant": "-3"
+      }
+    },
+    {
+      "name": "pre_quota_transport",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_O": "1"
+        },
+        "constant": "-3"
+      }
+    },
+    {
+      "name": "pre_component_quota_0",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "10",
+          "x_O": "10",
+          "x_T": "10"
+        },
+        "constant": "-30"
+      }
+    },
+    {
+      "name": "pre_component_quota_1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "6",
+          "x_O": "6",
+          "x_T": "6"
+        },
+        "constant": "-18"
+      }
+    },
+    {
+      "name": "pre_component_quota_2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "4",
+          "x_O": "4",
+          "x_T": "4"
+        },
+        "constant": "-12"
+      }
+    },
+    {
+      "name": "pre_budget",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "3",
+          "x_T": "2"
+        },
+        "constant": "-3"
+      }
+    },
+    {
+      "name": "post|NR|floor_lo|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|1": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|floor_hi|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|1": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery1|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|1": "1",
+          "post|NR|K|1": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery2|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|1": "1",
+          "post|NR|K|1": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery3|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|1": "1",
+          "post|NR|K|1": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|floor_lo|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|2": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|floor_hi|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|2": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery1|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|2": "1",
+          "post|NR|K|2": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery2|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|2": "1",
+          "post|NR|K|2": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery3|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|2": "1",
+          "post|NR|K|2": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|floor_lo|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|3": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|floor_hi|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|K|3": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery1|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|3": "1",
+          "post|NR|K|3": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery2|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|3": "1",
+          "post|NR|K|3": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|locked_bound|componment_battery3|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|3": "1",
+          "post|NR|K|3": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|NR|capacity|zp7|zp8|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|zp7|zp8|G3|1": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|zp7|zp8|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|zp7|zp8|G3|2": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|zp7|zp8|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|zp7|zp8|G3|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_trans|battery-supplier_prod|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_trans|battery-supplier_prod|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_trans|battery-supplier_prod|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_prod|battery-supplier_inv|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_prod|battery-supplier_inv|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_prod|battery-supplier_inv|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_inv|zp7|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_inv|zp7|BEV|1": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_inv|zp7|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_inv|zp7|BEV|2": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|capacity|battery-supplier_inv|zp7|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|q|battery-supplier_inv|zp7|BEV|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|order_bound|G3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|NR|y|G3|1": "1",
+          "post|NR|y|G3|2": "1",
+          "post|NR|y|G3|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_inv|BEV|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_inv|BEV|1": "1",
+          "post|NR|q|battery-supplier_inv|zp7|BEV|1": "1",
+          "x_T": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_inv|BEV|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_inv|BEV|1": "-1",
+          "post|NR|I|battery-supplier_inv|BEV|2": "1",
+          "post|NR|q|battery-supplier_inv|zp7|BEV|2": "1",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_inv|BEV|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_inv|BEV|2": "-1",
+          "post|NR|I|battery-supplier_inv|BEV|3": "1",
+          "post|NR|q|battery-supplier_inv|zp7|BEV|3": "1",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery1|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|1": "1",
+          "post|NR|K|1": "-10",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery1|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|1": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery1|2": "1",
+          "post|NR|K|1": "10",
+          "post|NR|K|2": "-10",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery1|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery1|2": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery1|3": "1",
+          "post|NR|K|2": "10",
+          "post|NR|K|3": "-10",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery2|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|1": "1",
+          "post|NR|K|1": "-6",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery2|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|1": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery2|2": "1",
+          "post|NR|K|1": "6",
+          "post|NR|K|2": "-6",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery2|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery2|2": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery2|3": "1",
+          "post|NR|K|2": "6",
+          "post|NR|K|3": "-6",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|1": "1",
+          "post|NR|K|1": "-4",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|1": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery3|2": "1",
+          "post|NR|K|1": "4",
+          "post|NR|K|2": "-4",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_prod|componment_battery3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_prod|componment_battery3|2": "-1",
+          "post|NR|I|battery-supplier_prod|componment_battery3|3": "1",
+          "post|NR|K|2": "4",
+          "post|NR|K|3": "-4",
+          "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery1|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery1|1": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery1|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery1|1": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery1|2": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery1|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery1|2": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery1|3": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery2|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery2|1": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery2|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery2|1": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery2|2": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery2|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery2|2": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery2|3": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery3|1": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery3|1": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery3|2": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|battery-supplier_trans|componment_battery3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|battery-supplier_trans|componment_battery3|2": "-1",
+          "post|NR|I|battery-supplier_trans|componment_battery3|3": "1",
+          "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp7|BEV|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp7|BEV|1": "1",
+          "post|NR|q|zp7|zp8|G3|1": "1",
+          "x_O": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp7|BEV|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp7|BEV|1": "-1",
+          "post|NR|I|zp7|BEV|2": "1",
+          "post|NR|q|battery-supplier_inv|zp7|BEV|1": "-1",
+          "post|NR|q|zp7|zp8|G3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp7|BEV|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp7|BEV|2": "-1",
+          "post|NR|I|zp7|BEV|3": "1",
+          "post|NR|q|battery-supplier_inv|zp7|BEV|2": "-1",
+          "post|NR|q|zp7|zp8|G3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp8|G3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp8|G3|1": "1",
+          "post|NR|q|zp7|zp8|G3|1": "-1",
+          "post|NR|y|G3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp8|G3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp8|G3|1": "-1",
+          "post|NR|I|zp8|G3|2": "1",
+          "post|NR|q|zp7|zp8|G3|2": "-1",
+          "post|NR|y|G3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|balance|zp8|G3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|NR|I|zp8|G3|2": "-1",
+          "post|NR|I|zp8|G3|3": "1",
+          "post|NR|q|zp7|zp8|G3|3": "-1",
+          "post|NR|y|G3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|NR|guarantee",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "Z": "1",
+          "post|NR|y|G3|1": "-1",
+          "post|NR|y|G3|2": "-1",
+          "post|NR|y|G3|3": "-1"
+        },
+        "constant": "0"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "sense": "max",
+      "expression": {
+        "terms": {
+          "Z": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "sense": "min",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "3",
+          "x_T": "2"
+        },
+        "constant": "0"
+      }
+    }
+  ],
+  "execution_authorized": false
+}

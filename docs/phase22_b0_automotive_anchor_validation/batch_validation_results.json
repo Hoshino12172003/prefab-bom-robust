@@ -1,0 +1,37 @@
+[
+  {
+    "batch": 1,
+    "task_ids": [
+      "OPT_014",
+      "EVAL_166",
+      "LEGACY_NR_FIXED_CROSSCHECK"
+    ],
+    "status": "PASS",
+    "wall_seconds": 4795.820364700165,
+    "cumulative_actual_optimize_calls": 20
+  },
+  {
+    "batch": 2,
+    "task_ids": [
+      "OPT_025",
+      "OPT_001",
+      "OPT_002",
+      "OPT_003",
+      "OPT_004"
+    ],
+    "status": "PASS",
+    "wall_seconds": 5482.157344500069,
+    "cumulative_actual_optimize_calls": 80
+  },
+  {
+    "batch": 3,
+    "task_ids": [
+      "OPT_006",
+      "OPT_007",
+      "EVAL_167"
+    ],
+    "status": "PASS",
+    "wall_seconds": 9490.198153399862,
+    "cumulative_actual_optimize_calls": 111
+  }
+]

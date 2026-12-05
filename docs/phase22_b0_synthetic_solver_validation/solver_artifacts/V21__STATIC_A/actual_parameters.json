@@ -1,0 +1,16 @@
+{
+  "parameters": {
+    "Threads": 1,
+    "Seed": 0,
+    "TimeLimit": 30,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09
+  },
+  "provenance": "FROZEN_BACKEND_setParam_CALLS_AND_RAW_SOLVER_LOG",
+  "solver_memory_scope": "GUROBI_ENVIRONMENT_NOT_TOTAL_PYTHON_PROCESS"
+}

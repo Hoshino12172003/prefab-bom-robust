@@ -1,0 +1,3 @@
+﻿condition,Full_service,best_single,Delta_joint,Full_cost,best_single_equal_service_cost,strict_service_or_cost_gain,best_single_upper_bound,joint_gain_lower_bound,certificate,scope
+CENTER_C215,172,172,0,215,215,False,,,,
+BATCH1_C108_DERIVED_BOUND,148,,,,,,108,40,Cell-only C quota redundant because p=xT+xO=0; old Cell-only upper104; T/O N<=C108 gives service<=108; certified mixed148,MATCHED_C108_NOT_CENTER;EXACT_SINGLE_OPTIMA_NOT_SOLVED

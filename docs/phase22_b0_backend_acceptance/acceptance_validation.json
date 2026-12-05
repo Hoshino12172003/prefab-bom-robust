@@ -1,0 +1,21 @@
+{
+  "protected_files_verified": 11766,
+  "protected_hash_changes": 0,
+  "required_deliverables": 10,
+  "original_tasks": 19,
+  "protocol_identities_valid": true,
+  "original_tests": 54,
+  "added_tests": 109,
+  "total_tests_passed": 163,
+  "real_Gurobi_imports": 0,
+  "real_Gurobi_API_calls": 0,
+  "real_optimize_calls": 0,
+  "other_solver_calls": 0,
+  "ML_fits": 0,
+  "real_environment_verified": false,
+  "execution_authorized": false,
+  "preexisting_tracked_changes_preserved": true,
+  "real_case_calibration": "BLOCK",
+  "formal_paper_experiments": "BLOCK",
+  "stop_state": "READY_FOR_HUMAN_ACCEPTANCE_AND_SEPARATE_SOLVER_AUTHORIZATION"
+}

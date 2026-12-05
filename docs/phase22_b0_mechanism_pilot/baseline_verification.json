@@ -1,0 +1,25 @@
+{
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "previous_protected_files": 11802,
+  "total_protected_files": 17605,
+  "original_instances": 19,
+  "fixed_trajectories": 2,
+  "model_tasks": 76,
+  "previous_optimizer_calls": 2621,
+  "V15_R1": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "V21_service": 1,
+  "protected_changes": 0,
+  "current_task_gurobi_imports": 0,
+  "current_task_optimize_calls": 0
+}

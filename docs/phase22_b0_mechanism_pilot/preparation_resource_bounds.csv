@@ -1,0 +1,12 @@
+﻿symbol,formula,value,source_class,source_location,limitation
+N_pre,"N=x_C+x_T+x_O≤min(S_pre,min_i floor(S_i/b_i),floor B)",215,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,"K bound conditional on designed dedicated quota,not enterprise actual capacity"
+P_pre,"P=x_T+x_O≤min(N,C_pre);W<21 ⇒P=0",215,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,Q total quotas can concentrate;no fixed production dates
+F_pre,"F=x_O≤min(P,F_pre);W<22⇒F=0",215,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,effective bound depends jointly on production and time
+component_requirements_at_K,"(10,6,4)*215","[2150, 1290, 860]",DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,neither amount is a price nor a lead time
+demand_related_reference,D=3003;one Pack each,3003,ORIGINAL_CASE_DATA,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,D is service ceiling;not an unconditional cap on all service-optimal surplus inventory
+component_storage_sufficient_bound,x_C≤min floor(Imax_i/b_i),9999,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,original available+locked component bounds remain in every scenario;chosenN≤215 is safely inside
+OEM_storage,original zp7/BEV upper bound,99999,ORIGINAL_CASE_DATA,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,T1 SKU upper bound is absent;do not invent a shared warehouse volume
+P_QR_time,"P≤cbar*max(W-20,0)",NULL,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,"necessary bound,not a sufficient joint schedule"
+F_QR_time,"F≤fbar*max(W-21,0)",NULL,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,all periods allowed;pipeline coupling may tighten
+T_minimum_exposure,H_T≥sum(j//cbar for j=0..x_T-1) when pureT and sufficient material/window,NULL,DERIVED_PHYSICAL_BOUND,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,not mandatory dwell;only a throughput-related lower bound
+real_preparation_capacity,total normal capacity minus committed schedules,NULL,DESIGNED_SCENARIO,XLSB+case_adapter facts;Preparation schema;free_timing F07-F15,normal schedules unavailable;never infer spare capacity from post294

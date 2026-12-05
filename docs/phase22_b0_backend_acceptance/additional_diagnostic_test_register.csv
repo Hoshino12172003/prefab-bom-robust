@@ -1,0 +1,27 @@
+﻿test_id,kind,definition,expected,replaces_original
+D01,NEW_SYNTHETIC_DIAGNOSTIC,"V05pre/micro,NRonly;service1,mincost1,C-onlyR1",same-service differentcosts separated,False
+D02,NEW_SYNTHETIC_DIAGNOSTIC,"V15template;beta=1/1000000000,B=2;T1cost1,OEMcost1+1e-9",onlyT1isR1;scaledcosts differby1,False
+D03_W19,NEW_SYNTHETIC_PROJECTION,"W=19,Ncap2,Cpre=Fpre2,B6,postcap2,D2,due3","P0endpointandP1unitpathdomains,V,G,R0,R1equal;JITreconstructable",False
+D03_W20,NEW_SYNTHETIC_PROJECTION,"W=20,Ncap2,Cpre=Fpre2,B6,postcap2,D2,due3","P0endpointandP1unitpathdomains,V,G,R0,R1equal;JITreconstructable",False
+D03_W21,NEW_SYNTHETIC_PROJECTION,"W=21,Ncap2,Cpre=Fpre2,B6,postcap2,D2,due3","P0endpointandP1unitpathdomains,V,G,R0,R1equal;JITreconstructable",False
+D03_W22,NEW_SYNTHETIC_PROJECTION,"W=22,Ncap2,Cpre=Fpre2,B6,postcap2,D2,due3","P0endpointandP1unitpathdomains,V,G,R0,R1equal;JITreconstructable",False
+D03_W23,NEW_SYNTHETIC_PROJECTION,"W=23,Ncap2,Cpre=Fpre2,B6,postcap2,D2,due3","P0endpointandP1unitpathdomains,V,G,R0,R1equal;JITreconstructable",False
+D04_ZERO_V01,NEW_ZERO_EXPOSURE_COST_PAIR,V01template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V02,NEW_ZERO_EXPOSURE_COST_PAIR,V02template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V03,NEW_ZERO_EXPOSURE_COST_PAIR,V03template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V04,NEW_ZERO_EXPOSURE_COST_PAIR,V04template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V05,NEW_ZERO_EXPOSURE_COST_PAIR,V05template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V06,NEW_ZERO_EXPOSURE_COST_PAIR,V06template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V07,NEW_ZERO_EXPOSURE_COST_PAIR,V07template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V08,NEW_ZERO_EXPOSURE_COST_PAIR,V08template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V09,NEW_ZERO_EXPOSURE_COST_PAIR,V09template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V10,NEW_ZERO_EXPOSURE_COST_PAIR,V10template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V11,NEW_ZERO_EXPOSURE_COST_PAIR,V11template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V12,NEW_ZERO_EXPOSURE_COST_PAIR,V12template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V13,NEW_ZERO_EXPOSURE_COST_PAIR,V13template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V15,NEW_ZERO_EXPOSURE_COST_PAIR,V15template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V17,NEW_ZERO_EXPOSURE_COST_PAIR,V17template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V18,NEW_ZERO_EXPOSURE_COST_PAIR,V18template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V19,NEW_ZERO_EXPOSURE_COST_PAIR,V19template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V20,NEW_ZERO_EXPOSURE_COST_PAIR,V20template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False
+D04_ZERO_V21,NEW_ZERO_EXPOSURE_COST_PAIR,V21template;P1base vsP2sixexplicitzerorates,"samefeasiblepolicyprojection,V,G,R0,R1;originalcaseunchanged",False

@@ -1,0 +1,29 @@
+test_01_no_source_period_deleted (__main__.FreeTimingMathTests.test_01_no_source_period_deleted) ... ok
+test_02_given_jit_paths_at_breakpoints (__main__.FreeTimingMathTests.test_02_given_jit_paths_at_breakpoints) ... ok
+test_03_given_path_not_completed_too_early (__main__.FreeTimingMathTests.test_03_given_path_not_completed_too_early) ... ok
+test_04_completed_receipts_only (__main__.FreeTimingMathTests.test_04_completed_receipts_only) ... ok
+test_05_no_cross_revelation_arrival (__main__.FreeTimingMathTests.test_05_no_cross_revelation_arrival) ... ok
+test_06_Q_jit_can_require_more_than_stationary_rate (__main__.FreeTimingMathTests.test_06_Q_jit_can_require_more_than_stationary_rate) ... ok
+test_07_QR_has_quantity_dependent_window (__main__.FreeTimingMathTests.test_07_QR_has_quantity_dependent_window) ... ok
+test_08_two_t1_packs_one_per_period (__main__.FreeTimingMathTests.test_08_two_t1_packs_one_per_period) ... ok
+test_09_two_oem_packs_one_dispatch_per_period (__main__.FreeTimingMathTests.test_09_two_oem_packs_one_dispatch_per_period) ... ok
+test_10_holding_bound_given_five_packs_rate_two (__main__.FreeTimingMathTests.test_10_holding_bound_given_five_packs_rate_two) ... ok
+test_11_rate_zero_not_zero_wait_feasibility (__main__.FreeTimingMathTests.test_11_rate_zero_not_zero_wait_feasibility) ... ok
+test_12_single_pack_can_still_jit (__main__.FreeTimingMathTests.test_12_single_pack_can_still_jit) ... ok
+test_13_quantity_conservation_and_no_repurchase (__main__.FreeTimingMathTests.test_13_quantity_conservation_and_no_repurchase) ... ok
+test_14_pipeline_exposure_not_zero_under_jit (__main__.FreeTimingMathTests.test_14_pipeline_exposure_not_zero_under_jit) ... ok
+test_15_full_material_time_identity (__main__.FreeTimingMathTests.test_15_full_material_time_identity) ... ok
+test_16_site_fees_leave_given_Q_jit_cost_unchanged (__main__.FreeTimingMathTests.test_16_site_fees_leave_given_Q_jit_cost_unchanged) ... ok
+test_17_given_early_t1_has_extra_site_cost (__main__.FreeTimingMathTests.test_17_given_early_t1_has_extra_site_cost) ... ok
+test_18_full_pipeline_cost_matches_effective_P0_ledger (__main__.FreeTimingMathTests.test_18_full_pipeline_cost_matches_effective_P0_ledger) ... ok
+test_19_nonnegative_added_fees_can_exclude_same_given_plan (__main__.FreeTimingMathTests.test_19_nonnegative_added_fees_can_exclude_same_given_plan) ... ok
+test_20_old_budget_bridge_is_algebra_only (__main__.FreeTimingMathTests.test_20_old_budget_bridge_is_algebra_only) ... ok
+test_21_new_position_bounds_and_counts_remain_unknown (__main__.FreeTimingMathTests.test_21_new_position_bounds_and_counts_remain_unknown) ... ok
+test_22_unknown_qualification_not_usable_by_default (__main__.FreeTimingMathTests.test_22_unknown_qualification_not_usable_by_default) ... ok
+test_23_formal_build_still_only_service_objective (__main__.FreeTimingMathTests.test_23_formal_build_still_only_service_objective) ... ok
+test_24_no_gurobi_import (__main__.FreeTimingMathTests.test_24_no_gurobi_import) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.075s
+
+OK

@@ -1,0 +1,1410 @@
+{
+  "results": {
+    "XC_L1_NEW": {
+      "service_scaled": 104,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_NEW_4cc210e0c1904881a0444361195c39a1\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_NEW_4cc210e0c1904881a0444361195c39a1\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L1_NEW",
+      "task_identity": "7063c840010e8e9f624bc5d5da32d185f2b336a350fea369d0db4d33e1a43849",
+      "peak_sampled_process_RSS_bytes": 135950336,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_NEW_4cc210e0c1904881a0444361195c39a1",
+      "model_sha256": "4a4c76a35b1a043a2adbe7afc5863aabf5aa55013cf6d3aca62ebf566847dfcb",
+      "context_sha256": "002095dddf2f601a8d43b869c33d9dc9e3ac9f185758d3ac4483d8be5452ae4d",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "41b91c0f6d93a3c507abab34fcd96b5e25fe9c23c3ec9628ee98493422b93102"
+    },
+    "XC_L1_LEGACY": {
+      "service_scaled": 104,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_LEGACY_b8829e9ae6ac4065ad95e18b260f7a91\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_LEGACY_b8829e9ae6ac4065ad95e18b260f7a91\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L1_LEGACY",
+      "task_identity": "e116fd359f78ad6f045f14893dbf7a3c4292ff39f236701485d0ebc90aa9029b",
+      "peak_sampled_process_RSS_bytes": 136065024,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L1_LEGACY_b8829e9ae6ac4065ad95e18b260f7a91",
+      "model_sha256": "61bfbe6e4e79bec7083dfe905c68ca6df886e18ec20dc235fef5b2f3b16dc43e",
+      "context_sha256": "aac1e9a9cd823d879fb72f516ac734dc12c5d8ff76158552c76c8b75fdcf35c5",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "334c6c5b88f24c9c39d57a7f9fce05ab792a14f702aed5bbc6146496f363ba97"
+    },
+    "XC_L2_NEW": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_NEW_80a9d9cbece843f58088a004a3be53b0\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_NEW_80a9d9cbece843f58088a004a3be53b0\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L2_NEW",
+      "task_identity": "6af3d551a0e5e552362d8203cd92181c9963b9710875c8a01fed7b2544e0114e",
+      "peak_sampled_process_RSS_bytes": 139268096,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_NEW_80a9d9cbece843f58088a004a3be53b0",
+      "model_sha256": "0d902c01c2230a17c1cd89b250c001ac226caaa1430cd012ccc4030401b051af",
+      "context_sha256": "18d23da7fa37c55a44cde60f37e022b2f5bd5ed2fd5ae5253c4742794320d91e",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "f0ca15f777deacb083fae08a7a8928211f296774e36f076ae3e802d9e71e2565"
+    },
+    "XC_L2_LEGACY": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_LEGACY_3f3c36eddc524b15a90f4b296aab3d73\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_LEGACY_3f3c36eddc524b15a90f4b296aab3d73\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L2_LEGACY",
+      "task_identity": "22e7e2d7c279c3082a0b0cb359b04c45516984e29e0c9c8f317dc9bb887b36e0",
+      "peak_sampled_process_RSS_bytes": 139427840,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L2_LEGACY_3f3c36eddc524b15a90f4b296aab3d73",
+      "model_sha256": "fd703c4b9f6f4238a6ee0989ce00c079c750a666c5ac12a6f54dbc06718ee9c4",
+      "context_sha256": "bb97b1ab37e268583b0a370ce00d5904e7faffbbd66ba372bfdd2bfa1a231baf",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "48fdeedbaa65e1687ae7375fe844981d19c0e32457be71668085b696822b6994"
+    },
+    "XC_L3_NEW": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_NEW_1bf991e3bf18467faaa2c1cddf2bf332\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_NEW_1bf991e3bf18467faaa2c1cddf2bf332\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L3_NEW",
+      "task_identity": "67bc8e55da8251af190b583f43e1164618381c29d27ac0b65b50c31f939fddd3",
+      "peak_sampled_process_RSS_bytes": 142557184,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_NEW_1bf991e3bf18467faaa2c1cddf2bf332",
+      "model_sha256": "7ec73ff29175c4f347cf2727c66a9e03b0fc304941ae9f4e8c49713c6f3edc03",
+      "context_sha256": "cafd4e42b99af796eae0a42cdde17ceaeb058875b78d3a6f8c8cff58e3ebe5a5",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "10ec140ab51ce34aa17e0095b98b598a469bd9a5826a7d8407a586c1f8c2b314"
+    },
+    "XC_L3_LEGACY": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_LEGACY_a6d1080f89e247869d9bf4d7efb76a85\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_LEGACY_a6d1080f89e247869d9bf4d7efb76a85\\primary_service.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "full_joint_set_known": false,
+      "task_id": "XC_L3_LEGACY",
+      "task_identity": "52a915a37bdc24948439dc62cc101b2aa2ab607faabf3cb41818f6212fcf1f79",
+      "peak_sampled_process_RSS_bytes": 143507456,
+      "native_optimize_invocations": 1,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\XC_L3_LEGACY_a6d1080f89e247869d9bf4d7efb76a85",
+      "model_sha256": "a423563ff04632d5ca14d384ddc5d1e64361988551d1645590102e0c6d5c9893",
+      "context_sha256": "8dff7df19805a4196ca35f442722c7c3bcead8aa2cd0f4148cbfd03b748e2b4d",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "c8a0b0d272c65de275f91210fd95618ca962d79240a238c635a1fb43cb4e54e4"
+    },
+    "OPT_002": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "cost_scaled": 4300,
+      "cost_scale": 20,
+      "fixed_preparation_source": {
+        "task_id": "OPT_002",
+        "certified": true,
+        "preparation_values": {
+          "x_C": 215,
+          "x_T": 0,
+          "x_O": 0
+        },
+        "selection": "SECONDARY_COST_WITNESS_FROZEN_NOT_RESELECTED_FOR_EVALUATION",
+        "cost_scaled": 4300,
+        "cost_scale": 20,
+        "original_risk_names": [
+          "NR"
+        ],
+        "context_identity": "8f63f4d97e8a87a51bd0642a191ce6d1686d438d5864667f46991e0b8f989ce1",
+        "independent_preparation_certificate": {
+          "policy": [
+            215,
+            0,
+            0
+          ],
+          "exact_cost": "215",
+          "cost_ledger": {
+            "acquisition": "215",
+            "incremental_processing": "0",
+            "incremental_transport": "0",
+            "node_exposure": "0",
+            "pipeline_exposure": "0"
+          },
+          "exposure": {
+            "C": 0,
+            "T": 0,
+            "O": 0,
+            "U": 4300,
+            "WIP": 0,
+            "V": 0
+          },
+          "feasible_service_by_risk": {
+            "NR": 215
+          },
+          "worst_feasible_service": 215,
+          "epigraph": 215,
+          "checked_columns": 4932,
+          "independent_material_time_cost_pass": true,
+          "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+        }
+      },
+      "fixed_preparation_source_sha256": "064cfb19bb7ac6617f62cc74256fc04e33ad7aa26d997d9566a1369c4731686d",
+      "R0_ranges": null,
+      "R1_ranges": {
+        "x_C": [
+          215,
+          215
+        ],
+        "x_T": [
+          0,
+          0
+        ],
+        "x_O": [
+          0,
+          0
+        ]
+      },
+      "R1_aggregate_ranges": {
+        "N": [
+          215,
+          215
+        ],
+        "P": [
+          0,
+          0
+        ]
+      },
+      "full_joint_set_known": true,
+      "full_joint_set_reason": "singleton marginal bounds prove singleton projection",
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\primary_service.certificate.json"
+        },
+        {
+          "stage": "secondary_cost",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\secondary_cost.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\secondary_cost.certificate.json"
+        },
+        {
+          "stage": "R1_x_C_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_C_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_C_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_C_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_C_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_C_max.certificate.json"
+        },
+        {
+          "stage": "R1_x_T_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_T_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_T_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_T_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_T_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_T_max.certificate.json"
+        },
+        {
+          "stage": "R1_x_O_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_O_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_O_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_O_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_O_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_x_O_max.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_N_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_N_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_N_min.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_N_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_N_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_N_max.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_P_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_P_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_P_min.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_P_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_P_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6\\R1_AGGREGATE_P_max.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "task_id": "OPT_002",
+      "task_identity": "2450158a96d5053f1df4f779da9ca0536a0d242141aad5e489cd0137e9415db2",
+      "peak_sampled_process_RSS_bytes": 144244736,
+      "native_optimize_invocations": 12,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_002_cbbc3235ee4c4256b23627f7c937ebb6",
+      "model_sha256": "9030540a28bcdd2fcf0d0f2cf9fee16ff58472065c4788f2fb4bc3b90e05746a",
+      "context_sha256": "8f63f4d97e8a87a51bd0642a191ce6d1686d438d5864667f46991e0b8f989ce1",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "803f45cd253e3023afb8c0cf796cef755fc2d0700676ae462693e229ce358777"
+    },
+    "OPT_003": {
+      "service_scaled": 215,
+      "service_scale": 1,
+      "cost_scaled": 4300,
+      "cost_scale": 20,
+      "fixed_preparation_source": {
+        "task_id": "OPT_003",
+        "certified": true,
+        "preparation_values": {
+          "x_C": 215,
+          "x_T": 0,
+          "x_O": 0,
+          "pre|u|-22": 0,
+          "pre|u|-21": 215,
+          "pre|u|-20": 0,
+          "pre|u|-19": 0,
+          "pre|u|-18": 0,
+          "pre|u|-17": 0,
+          "pre|u|-16": 0,
+          "pre|u|-15": 0,
+          "pre|u|-14": 0,
+          "pre|u|-13": 0,
+          "pre|u|-12": 0,
+          "pre|u|-11": 0,
+          "pre|u|-10": 0,
+          "pre|u|-9": 0,
+          "pre|u|-8": 0,
+          "pre|u|-7": 0,
+          "pre|u|-6": 0,
+          "pre|u|-5": 0,
+          "pre|u|-4": 0,
+          "pre|u|-3": 0,
+          "pre|u|-2": 0,
+          "pre|u|-1": 0,
+          "pre|p|-22": 0,
+          "pre|p|-21": 0,
+          "pre|p|-20": 0,
+          "pre|p|-19": 0,
+          "pre|p|-18": 0,
+          "pre|p|-17": 0,
+          "pre|p|-16": 0,
+          "pre|p|-15": 0,
+          "pre|p|-14": 0,
+          "pre|p|-13": 0,
+          "pre|p|-12": 0,
+          "pre|p|-11": 0,
+          "pre|p|-10": 0,
+          "pre|p|-9": 0,
+          "pre|p|-8": 0,
+          "pre|p|-7": 0,
+          "pre|p|-6": 0,
+          "pre|p|-5": 0,
+          "pre|p|-4": 0,
+          "pre|p|-3": 0,
+          "pre|p|-2": 0,
+          "pre|p|-1": 0,
+          "pre|f|-22": 0,
+          "pre|f|-21": 0,
+          "pre|f|-20": 0,
+          "pre|f|-19": 0,
+          "pre|f|-18": 0,
+          "pre|f|-17": 0,
+          "pre|f|-16": 0,
+          "pre|f|-15": 0,
+          "pre|f|-14": 0,
+          "pre|f|-13": 0,
+          "pre|f|-12": 0,
+          "pre|f|-11": 0,
+          "pre|f|-10": 0,
+          "pre|f|-9": 0,
+          "pre|f|-8": 0,
+          "pre|f|-7": 0,
+          "pre|f|-6": 0,
+          "pre|f|-5": 0,
+          "pre|f|-4": 0,
+          "pre|f|-3": 0,
+          "pre|f|-2": 0,
+          "pre|f|-1": 0,
+          "pre|C|-22": 0,
+          "pre|T|-22": 0,
+          "pre|O|-22": 0,
+          "pre|U|-22": 0,
+          "pre|WIP|-22": 0,
+          "pre|V|-22": 0,
+          "pre_component|componment_battery1|-22": 0,
+          "pre_component|componment_battery2|-22": 0,
+          "pre_component|componment_battery3|-22": 0,
+          "pre|C|-21": 0,
+          "pre|T|-21": 0,
+          "pre|O|-21": 0,
+          "pre|U|-21": 215,
+          "pre|WIP|-21": 0,
+          "pre|V|-21": 0,
+          "pre_component|componment_battery1|-21": 0,
+          "pre_component|componment_battery2|-21": 0,
+          "pre_component|componment_battery3|-21": 0,
+          "pre|C|-20": 0,
+          "pre|T|-20": 0,
+          "pre|O|-20": 0,
+          "pre|U|-20": 215,
+          "pre|WIP|-20": 0,
+          "pre|V|-20": 0,
+          "pre_component|componment_battery1|-20": 0,
+          "pre_component|componment_battery2|-20": 0,
+          "pre_component|componment_battery3|-20": 0,
+          "pre|C|-19": 0,
+          "pre|T|-19": 0,
+          "pre|O|-19": 0,
+          "pre|U|-19": 215,
+          "pre|WIP|-19": 0,
+          "pre|V|-19": 0,
+          "pre_component|componment_battery1|-19": 0,
+          "pre_component|componment_battery2|-19": 0,
+          "pre_component|componment_battery3|-19": 0,
+          "pre|C|-18": 0,
+          "pre|T|-18": 0,
+          "pre|O|-18": 0,
+          "pre|U|-18": 215,
+          "pre|WIP|-18": 0,
+          "pre|V|-18": 0,
+          "pre_component|componment_battery1|-18": 0,
+          "pre_component|componment_battery2|-18": 0,
+          "pre_component|componment_battery3|-18": 0,
+          "pre|C|-17": 0,
+          "pre|T|-17": 0,
+          "pre|O|-17": 0,
+          "pre|U|-17": 215,
+          "pre|WIP|-17": 0,
+          "pre|V|-17": 0,
+          "pre_component|componment_battery1|-17": 0,
+          "pre_component|componment_battery2|-17": 0,
+          "pre_component|componment_battery3|-17": 0,
+          "pre|C|-16": 0,
+          "pre|T|-16": 0,
+          "pre|O|-16": 0,
+          "pre|U|-16": 215,
+          "pre|WIP|-16": 0,
+          "pre|V|-16": 0,
+          "pre_component|componment_battery1|-16": 0,
+          "pre_component|componment_battery2|-16": 0,
+          "pre_component|componment_battery3|-16": 0,
+          "pre|C|-15": 0,
+          "pre|T|-15": 0,
+          "pre|O|-15": 0,
+          "pre|U|-15": 215,
+          "pre|WIP|-15": 0,
+          "pre|V|-15": 0,
+          "pre_component|componment_battery1|-15": 0,
+          "pre_component|componment_battery2|-15": 0,
+          "pre_component|componment_battery3|-15": 0,
+          "pre|C|-14": 0,
+          "pre|T|-14": 0,
+          "pre|O|-14": 0,
+          "pre|U|-14": 215,
+          "pre|WIP|-14": 0,
+          "pre|V|-14": 0,
+          "pre_component|componment_battery1|-14": 0,
+          "pre_component|componment_battery2|-14": 0,
+          "pre_component|componment_battery3|-14": 0,
+          "pre|C|-13": 0,
+          "pre|T|-13": 0,
+          "pre|O|-13": 0,
+          "pre|U|-13": 215,
+          "pre|WIP|-13": 0,
+          "pre|V|-13": 0,
+          "pre_component|componment_battery1|-13": 0,
+          "pre_component|componment_battery2|-13": 0,
+          "pre_component|componment_battery3|-13": 0,
+          "pre|C|-12": 0,
+          "pre|T|-12": 0,
+          "pre|O|-12": 0,
+          "pre|U|-12": 215,
+          "pre|WIP|-12": 0,
+          "pre|V|-12": 0,
+          "pre_component|componment_battery1|-12": 0,
+          "pre_component|componment_battery2|-12": 0,
+          "pre_component|componment_battery3|-12": 0,
+          "pre|C|-11": 0,
+          "pre|T|-11": 0,
+          "pre|O|-11": 0,
+          "pre|U|-11": 215,
+          "pre|WIP|-11": 0,
+          "pre|V|-11": 0,
+          "pre_component|componment_battery1|-11": 0,
+          "pre_component|componment_battery2|-11": 0,
+          "pre_component|componment_battery3|-11": 0,
+          "pre|C|-10": 0,
+          "pre|T|-10": 0,
+          "pre|O|-10": 0,
+          "pre|U|-10": 215,
+          "pre|WIP|-10": 0,
+          "pre|V|-10": 0,
+          "pre_component|componment_battery1|-10": 0,
+          "pre_component|componment_battery2|-10": 0,
+          "pre_component|componment_battery3|-10": 0,
+          "pre|C|-9": 0,
+          "pre|T|-9": 0,
+          "pre|O|-9": 0,
+          "pre|U|-9": 215,
+          "pre|WIP|-9": 0,
+          "pre|V|-9": 0,
+          "pre_component|componment_battery1|-9": 0,
+          "pre_component|componment_battery2|-9": 0,
+          "pre_component|componment_battery3|-9": 0,
+          "pre|C|-8": 0,
+          "pre|T|-8": 0,
+          "pre|O|-8": 0,
+          "pre|U|-8": 215,
+          "pre|WIP|-8": 0,
+          "pre|V|-8": 0,
+          "pre_component|componment_battery1|-8": 0,
+          "pre_component|componment_battery2|-8": 0,
+          "pre_component|componment_battery3|-8": 0,
+          "pre|C|-7": 0,
+          "pre|T|-7": 0,
+          "pre|O|-7": 0,
+          "pre|U|-7": 215,
+          "pre|WIP|-7": 0,
+          "pre|V|-7": 0,
+          "pre_component|componment_battery1|-7": 0,
+          "pre_component|componment_battery2|-7": 0,
+          "pre_component|componment_battery3|-7": 0,
+          "pre|C|-6": 0,
+          "pre|T|-6": 0,
+          "pre|O|-6": 0,
+          "pre|U|-6": 215,
+          "pre|WIP|-6": 0,
+          "pre|V|-6": 0,
+          "pre_component|componment_battery1|-6": 0,
+          "pre_component|componment_battery2|-6": 0,
+          "pre_component|componment_battery3|-6": 0,
+          "pre|C|-5": 0,
+          "pre|T|-5": 0,
+          "pre|O|-5": 0,
+          "pre|U|-5": 215,
+          "pre|WIP|-5": 0,
+          "pre|V|-5": 0,
+          "pre_component|componment_battery1|-5": 0,
+          "pre_component|componment_battery2|-5": 0,
+          "pre_component|componment_battery3|-5": 0,
+          "pre|C|-4": 0,
+          "pre|T|-4": 0,
+          "pre|O|-4": 0,
+          "pre|U|-4": 215,
+          "pre|WIP|-4": 0,
+          "pre|V|-4": 0,
+          "pre_component|componment_battery1|-4": 0,
+          "pre_component|componment_battery2|-4": 0,
+          "pre_component|componment_battery3|-4": 0,
+          "pre|C|-3": 0,
+          "pre|T|-3": 0,
+          "pre|O|-3": 0,
+          "pre|U|-3": 215,
+          "pre|WIP|-3": 0,
+          "pre|V|-3": 0,
+          "pre_component|componment_battery1|-3": 0,
+          "pre_component|componment_battery2|-3": 0,
+          "pre_component|componment_battery3|-3": 0,
+          "pre|C|-2": 0,
+          "pre|T|-2": 0,
+          "pre|O|-2": 0,
+          "pre|U|-2": 215,
+          "pre|WIP|-2": 0,
+          "pre|V|-2": 0,
+          "pre_component|componment_battery1|-2": 0,
+          "pre_component|componment_battery2|-2": 0,
+          "pre_component|componment_battery3|-2": 0,
+          "pre|C|-1": 215,
+          "pre|T|-1": 0,
+          "pre|O|-1": 0,
+          "pre|U|-1": 0,
+          "pre|WIP|-1": 0,
+          "pre|V|-1": 0,
+          "pre_component|componment_battery1|-1": 2150,
+          "pre_component|componment_battery2|-1": 1290,
+          "pre_component|componment_battery3|-1": 860,
+          "pre|C|0": 215,
+          "pre|T|0": 0,
+          "pre|O|0": 0,
+          "pre|U|0": 0,
+          "pre|WIP|0": 0,
+          "pre|V|0": 0,
+          "pre_component|componment_battery1|0": 2150,
+          "pre_component|componment_battery2|0": 1290,
+          "pre_component|componment_battery3|0": 860,
+          "H_C": 215,
+          "H_T": 0,
+          "H_O": 0,
+          "H_U": 4300,
+          "H_WIP": 0,
+          "H_V": 0
+        },
+        "selection": "SECONDARY_COST_WITNESS_FROZEN_NOT_RESELECTED_FOR_EVALUATION",
+        "cost_scaled": 4300,
+        "cost_scale": 20,
+        "original_risk_names": [
+          "NR"
+        ],
+        "context_identity": "fafd704181c4b2022aa5bbb373345c36dd26d9cc1f92fedc5f14a2a5bf5c63c9",
+        "independent_preparation_certificate": {
+          "policy": [
+            215,
+            0,
+            0
+          ],
+          "exact_cost": "215",
+          "cost_ledger": {
+            "acquisition": "215",
+            "incremental_processing": "0",
+            "incremental_transport": "0",
+            "node_exposure": "0",
+            "pipeline_exposure": "0"
+          },
+          "exposure": {
+            "C": 215,
+            "T": 0,
+            "O": 0,
+            "U": 4300,
+            "WIP": 0,
+            "V": 0
+          },
+          "feasible_service_by_risk": {
+            "NR": 215
+          },
+          "worst_feasible_service": 215,
+          "epigraph": 215,
+          "checked_columns": 5211,
+          "independent_material_time_cost_pass": true,
+          "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+        }
+      },
+      "fixed_preparation_source_sha256": "3634c65fa095a447cd33728c33ad58620c8a562ce288d7ed852b0aba6b22fd34",
+      "R0_ranges": null,
+      "R1_ranges": {
+        "x_C": [
+          215,
+          215
+        ],
+        "x_T": [
+          0,
+          0
+        ],
+        "x_O": [
+          0,
+          0
+        ]
+      },
+      "R1_aggregate_ranges": {
+        "N": [
+          215,
+          215
+        ],
+        "P": [
+          0,
+          0
+        ]
+      },
+      "full_joint_set_known": true,
+      "full_joint_set_reason": "singleton marginal bounds prove singleton projection",
+      "records": [
+        {
+          "stage": "primary_service",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\primary_service.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\primary_service.certificate.json"
+        },
+        {
+          "stage": "secondary_cost",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\secondary_cost.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\secondary_cost.certificate.json"
+        },
+        {
+          "stage": "R1_x_C_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_C_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_C_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_C_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_C_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_C_max.certificate.json"
+        },
+        {
+          "stage": "R1_x_T_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_T_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_T_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_T_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_T_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_T_max.certificate.json"
+        },
+        {
+          "stage": "R1_x_O_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_O_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_O_min.certificate.json"
+        },
+        {
+          "stage": "R1_x_O_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_O_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_x_O_max.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_N_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_N_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_N_min.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_N_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_N_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_N_max.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_P_min",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_P_min.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_P_min.certificate.json"
+        },
+        {
+          "stage": "R1_AGGREGATE_P_max",
+          "raw_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_P_max.raw.json.gz",
+          "certificate_file": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386\\R1_AGGREGATE_P_max.certificate.json"
+        }
+      ],
+      "independently_certified": true,
+      "task_id": "OPT_003",
+      "task_identity": "d3932f74ff436f686e7ad7acb2fa942620e803fb907331886d0597664fc88ee0",
+      "peak_sampled_process_RSS_bytes": 145088512,
+      "native_optimize_invocations": 12,
+      "certified": true,
+      "artifact_directory": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034\\attempts\\OPT_003_3ee6d19c2f6e45b7b4bef431df2e8386",
+      "model_sha256": "de946c9610baf0772fe5f19e611402cf43ec66688b3141c4f504f0223cda507d",
+      "context_sha256": "fafd704181c4b2022aa5bbb373345c36dd26d9cc1f92fedc5f14a2a5bf5c63c9",
+      "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+      "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+      "task_specification_sha256": "462bc675b4049c07690ae146cb086a163ded8905fd56c940e092da204d0ff6d0"
+    }
+  },
+  "error": null,
+  "calls": 30,
+  "runroot": "<REPOSITORY_ROOT>\\experiments\\b0_execution_efficiency\\20261202_232034",
+  "stage_root": "D:\\b0_efficiency_logs\\20261202_232034",
+  "samples": [
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 219.88761379988864,
+      "RSS": 125521920,
+      "available": 17202720768
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.01886479975656,
+      "RSS": 126410752,
+      "available": 17199931392
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.13678609998897,
+      "RSS": 126431232,
+      "available": 17199591424
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.26330239977688,
+      "RSS": 134062080,
+      "available": 17199792128
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.39750889968127,
+      "RSS": 134889472,
+      "available": 17195376640
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.52257400006056,
+      "RSS": 135507968,
+      "available": 17194745856
+    },
+    {
+      "task": "XC_L1_NEW",
+      "seconds": 220.64024759968743,
+      "RSS": 135794688,
+      "available": 17194463232
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 220.7811372000724,
+      "RSS": 131440640,
+      "available": 17194336256
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 220.89466489991173,
+      "RSS": 133255168,
+      "available": 17193697280
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 221.01772279990837,
+      "RSS": 133287936,
+      "available": 17193975808
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 221.14302399987355,
+      "RSS": 135421952,
+      "available": 17194029056
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 221.27565479977056,
+      "RSS": 135778304,
+      "available": 17194582016
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 221.44577959971502,
+      "RSS": 135774208,
+      "available": 17194520576
+    },
+    {
+      "task": "XC_L1_LEGACY",
+      "seconds": 221.56755399983376,
+      "RSS": 133259264,
+      "available": 17194676224
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 221.7122506997548,
+      "RSS": 133533696,
+      "available": 17194442752
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 221.8407338000834,
+      "RSS": 135471104,
+      "available": 17193394176
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 221.9621743997559,
+      "RSS": 135544832,
+      "available": 17194180608
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 222.08870329987258,
+      "RSS": 138031104,
+      "available": 17193316352
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 222.22097089979798,
+      "RSS": 138207232,
+      "available": 17193271296
+    },
+    {
+      "task": "XC_L2_NEW",
+      "seconds": 222.34188419999555,
+      "RSS": 138694656,
+      "available": 17192476672
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 222.4631292000413,
+      "RSS": 135782400,
+      "available": 17192505344
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 222.60102309985086,
+      "RSS": 138936320,
+      "available": 17191219200
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 222.7149235000834,
+      "RSS": 137465856,
+      "available": 17191231488
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 222.82600559992716,
+      "RSS": 134856704,
+      "available": 17191268352
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 222.96295449975878,
+      "RSS": 138846208,
+      "available": 17190215680
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 223.07537409989163,
+      "RSS": 138862592,
+      "available": 17190281216
+    },
+    {
+      "task": "XC_L2_LEGACY",
+      "seconds": 223.20093060005456,
+      "RSS": 139456512,
+      "available": 17191403520
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.31819909997284,
+      "RSS": 135208960,
+      "available": 17192599552
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.4524644999765,
+      "RSS": 138870784,
+      "available": 17192140800
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.56354419980198,
+      "RSS": 138346496,
+      "available": 17192280064
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.68225109996274,
+      "RSS": 138362880,
+      "available": 17191870464
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.80939839966595,
+      "RSS": 141352960,
+      "available": 17191854080
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 223.9305104999803,
+      "RSS": 142471168,
+      "available": 17192263680
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 224.08703720010817,
+      "RSS": 142381056,
+      "available": 17192452096
+    },
+    {
+      "task": "XC_L3_NEW",
+      "seconds": 224.2232957999222,
+      "RSS": 139784192,
+      "available": 17192689664
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.35606729984283,
+      "RSS": 138670080,
+      "available": 17192472576
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.47870359988883,
+      "RSS": 141467648,
+      "available": 17191047168
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.58858019998297,
+      "RSS": 141496320,
+      "available": 17179213824
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.7049356997013,
+      "RSS": 142901248,
+      "available": 17145311232
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.8252616999671,
+      "RSS": 144052224,
+      "available": 17137590272
+    },
+    {
+      "task": "XC_L3_LEGACY",
+      "seconds": 224.9366874997504,
+      "RSS": 140214272,
+      "available": 17129254912
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.10099190007895,
+      "RSS": 138379264,
+      "available": 17169338368
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.22007399983704,
+      "RSS": 141922304,
+      "available": 17171369984
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.33331329980865,
+      "RSS": 137904128,
+      "available": 17172770816
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.46608439972624,
+      "RSS": 138784768,
+      "available": 17173368832
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.58988359989598,
+      "RSS": 142278656,
+      "available": 17173626880
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.75853129988536,
+      "RSS": 142299136,
+      "available": 17173614592
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 225.88942439993843,
+      "RSS": 142077952,
+      "available": 17173655552
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.04431909974664,
+      "RSS": 142139392,
+      "available": 17173520384
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.164776599966,
+      "RSS": 142176256,
+      "available": 17173344256
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.2887985999696,
+      "RSS": 142852096,
+      "available": 17173151744
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.44562730006874,
+      "RSS": 142929920,
+      "available": 17157148672
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.5592414997518,
+      "RSS": 142958592,
+      "available": 17159512064
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.69074569968507,
+      "RSS": 143413248,
+      "available": 17162211328
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.80651979986578,
+      "RSS": 143511552,
+      "available": 17162457088
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 226.91663789981976,
+      "RSS": 143015936,
+      "available": 17158713344
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.04273890005425,
+      "RSS": 143302656,
+      "available": 17160933376
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.1671209000051,
+      "RSS": 142487552,
+      "available": 17163124736
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.2836078000255,
+      "RSS": 143126528,
+      "available": 17162547200
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.41855219984427,
+      "RSS": 143699968,
+      "available": 17168199680
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.52926489990205,
+      "RSS": 143228928,
+      "available": 17170026496
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.65551319997758,
+      "RSS": 143331328,
+      "available": 17169891328
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.76739609986544,
+      "RSS": 142819328,
+      "available": 17171099648
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 227.8907131999731,
+      "RSS": 143994880,
+      "available": 17171070976
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.01766159990802,
+      "RSS": 141905920,
+      "available": 17171673088
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.1494044000283,
+      "RSS": 143577088,
+      "available": 17171767296
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.31262069987133,
+      "RSS": 144416768,
+      "available": 17172045824
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.42779069999233,
+      "RSS": 143532032,
+      "available": 17172844544
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.54799260012805,
+      "RSS": 143708160,
+      "available": 17172860928
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.66663100011647,
+      "RSS": 142925824,
+      "available": 17173659648
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.78446989972144,
+      "RSS": 143556608,
+      "available": 17173659648
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 228.9280059998855,
+      "RSS": 143855616,
+      "available": 17173659648
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 229.05240199994296,
+      "RSS": 143085568,
+      "available": 17173094400
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 229.16357619967312,
+      "RSS": 143130624,
+      "available": 17173098496
+    },
+    {
+      "task": "OPT_002",
+      "seconds": 229.3071010997519,
+      "RSS": 144035840,
+      "available": 17173098496
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 229.43991969991475,
+      "RSS": 137932800,
+      "available": 17175867392
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 229.5698053999804,
+      "RSS": 142811136,
+      "available": 17175818240
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 229.68345079990104,
+      "RSS": 141803520,
+      "available": 17176424448
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 229.79525760002434,
+      "RSS": 141844480,
+      "available": 17176424448
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 229.91925940010697,
+      "RSS": 142356480,
+      "available": 17176260608
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.03467809967697,
+      "RSS": 142983168,
+      "available": 17175846912
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.16703590005636,
+      "RSS": 143937536,
+      "available": 17175957504
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.28654519980773,
+      "RSS": 143388672,
+      "available": 17175830528
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.42721130000427,
+      "RSS": 143806464,
+      "available": 17159495680
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.5607332000509,
+      "RSS": 143036416,
+      "available": 17161977856
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.67849850002676,
+      "RSS": 143691776,
+      "available": 17162428416
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.82262230012566,
+      "RSS": 143863808,
+      "available": 17165660160
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 230.94876529974863,
+      "RSS": 143925248,
+      "available": 17160372224
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.10937569988891,
+      "RSS": 144375808,
+      "available": 17165582336
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.22754370002076,
+      "RSS": 144498688,
+      "available": 17165156352
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.34595149988309,
+      "RSS": 144089088,
+      "available": 17170677760
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.4792132000439,
+      "RSS": 144506880,
+      "available": 17171230720
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.5902875997126,
+      "RSS": 144080896,
+      "available": 17172135936
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.72123069968075,
+      "RSS": 144723968,
+      "available": 17171992576
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.8397603998892,
+      "RSS": 144715776,
+      "available": 17172021248
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 231.95308989984915,
+      "RSS": 143876096,
+      "available": 17172566016
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.07832100009546,
+      "RSS": 144547840,
+      "available": 17172393984
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.18958699982613,
+      "RSS": 144691200,
+      "available": 17172926464
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.32135709980503,
+      "RSS": 143990784,
+      "available": 17173172224
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.44163189968094,
+      "RSS": 144420864,
+      "available": 17157873664
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.57280359975994,
+      "RSS": 144084992,
+      "available": 17161490432
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.7014679997228,
+      "RSS": 144711680,
+      "available": 17163497472
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.8256152998656,
+      "RSS": 144076800,
+      "available": 17157873664
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 232.94404539978132,
+      "RSS": 144351232,
+      "available": 17160032256
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.0772279999219,
+      "RSS": 144674816,
+      "available": 17164578816
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.1995334001258,
+      "RSS": 145031168,
+      "available": 17165000704
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.323185400106,
+      "RSS": 144003072,
+      "available": 17166413824
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.45366759970784,
+      "RSS": 144883712,
+      "available": 17171718144
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.58112239977345,
+      "RSS": 144502784,
+      "available": 17174286336
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.72485839994624,
+      "RSS": 144756736,
+      "available": 17174159360
+    },
+    {
+      "task": "OPT_003",
+      "seconds": 233.84586949972436,
+      "RSS": 139378688,
+      "available": 17178312704
+    }
+  ],
+  "wall_seconds": 233.8938969001174
+}

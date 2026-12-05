@@ -1,0 +1,306 @@
+[
+  {
+    "task_id": "XC_L1_NEW",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L1_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "XC_L1_LEGACY",
+    "kind": "LEGACY_FIXED_RECOURSE_CROSSCHECK",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "LEGACY_FIXED_RECOURSE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L1_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "XC_L2_NEW",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L2_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "XC_L2_LEGACY",
+    "kind": "LEGACY_FIXED_RECOURSE_CROSSCHECK",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "LEGACY_FIXED_RECOURSE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L2_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "XC_L3_NEW",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L3_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "XC_L3_LEGACY",
+    "kind": "LEGACY_FIXED_RECOURSE_CROSSCHECK",
+    "stage": "Stage_M2",
+    "experiments": [
+      "M3_CROSS_RISK_MATRIX"
+    ],
+    "model": "LEGACY_FIXED_RECOURSE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "L3_S3_LONG_GRADUAL"
+    ],
+    "risk_set": "ONE_FROZEN_TRAJECTORY",
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "OPT_003::secondary_cost_witness",
+    "number_of_scenarios": 1,
+    "R1_range_calls": 0,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 1,
+    "execution_authorized": false,
+    "semantic_key": "029324bd1fbafb31e5f35d4048f4b001b9dd2c8ec8dbd97764ef9b5ec6ee83da"
+  },
+  {
+    "task_id": "OPT_002",
+    "kind": "OPTIMIZATION",
+    "stage": "Stage_M1",
+    "experiments": [
+      "SDK_CASE_SMOKE"
+    ],
+    "model": "P0",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "risk_set": "NR",
+    "semantic_key": "6beb66fae90dacdcadbc29d725328705fb0e2684617808e3f10681b1884e5963",
+    "number_of_scenarios": 1,
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "EXPLICIT_PARAMETRIC_PREPARATION",
+    "R1_range_calls": 6,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 2,
+    "R1_aggregate_range_calls": 4,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 12,
+    "execution_authorized": false
+  },
+  {
+    "task_id": "OPT_003",
+    "kind": "OPTIMIZATION",
+    "stage": "Stage_M1",
+    "experiments": [
+      "SDK_CASE_SMOKE"
+    ],
+    "model": "P1",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "risk_set": "NR",
+    "semantic_key": "4f82e31f0078b5cd1f6badc55dbcc7de321d32d304c50d39613ba231596f3475",
+    "number_of_scenarios": 1,
+    "scope": "PARAMETRIC_PHASE22_STRUCTURE_PILOT",
+    "first_stage_source": "EXPLICIT_PARAMETRIC_PREPARATION",
+    "R1_range_calls": 6,
+    "R0_range_calls": 0,
+    "lexicographic_calls": 2,
+    "R1_aggregate_range_calls": 4,
+    "joint_enumeration_calls": 0,
+    "maximum_optimizer_calls": 12,
+    "execution_authorized": false
+  }
+]

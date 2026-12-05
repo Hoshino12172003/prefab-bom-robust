@@ -1,0 +1,2135 @@
+[
+  {
+    "task_id": "Cell__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "Cell",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Cell",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Cell",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "T1__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "T1",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "T1__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "T1",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "T1__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "T1",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "OEM__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_028::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "OEM",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "OEM__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_028::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "OEM",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "OEM__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_028::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "OEM",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Full__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_014::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "Full",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Full__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_014::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Full",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Full__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_014::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Full",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Mixed__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 108,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_020::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "Mixed",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Mixed__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 108,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_020::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Mixed",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Mixed__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 108,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_020::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Mixed",
+    "priority": 1,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__U0_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "production",
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "Cell",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__U0_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "transport",
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "Cell",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "T1__U0_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "production",
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "T1",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "T1__U0_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "transport",
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "T1",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "OEM__U0_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_028::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "production",
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "OEM",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "OEM__U0_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_028::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "transport",
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "OEM",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Full__U0_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_014::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "production",
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "Full",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Full__U0_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_014::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "transport",
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "Full",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Mixed__U0_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 108,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_020::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "production",
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "Mixed",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Mixed__U0_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 108,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_020::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "U0",
+      "layer": "transport",
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "Mixed",
+    "priority": 2,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R1",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX",
+      "addition": 2791
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX",
+      "relax": [
+        "production"
+      ]
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX",
+      "relax": [
+        "transport"
+      ]
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R4",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX",
+      "addition": 2791,
+      "relax": [
+        "production",
+        "transport"
+      ]
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R1_L2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX_U0",
+      "addition": 2791,
+      "risk_id": "L2_S3_LONG_GRADUAL"
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__R1_L3",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "RELAX_U0",
+      "addition": 2791,
+      "risk_id": "L3_S3_LONG_GRADUAL"
+    },
+    "policy": "Cell",
+    "priority": 3,
+    "condition": null
+  },
+  {
+    "task_id": "Cell__SEV_1_2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "production",
+      "severity": "1/2",
+      "duration": 14
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__SEV_3_4",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "production",
+      "severity": "3/4",
+      "duration": 14
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__SEV_7_8",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "production",
+      "severity": "7/8",
+      "duration": 14
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__SEV_15_16",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "production",
+      "severity": "15/16",
+      "duration": 14
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__SEV_31_32",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "production",
+      "severity": "31/32",
+      "duration": 14
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__DUR_1",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "production",
+      "severity": "1",
+      "duration": 1
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__DUR_4",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "production",
+      "severity": "1",
+      "duration": 4
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__DUR_7",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "production",
+      "severity": "1",
+      "duration": 7
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__DUR_10",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "production",
+      "severity": "1",
+      "duration": 10
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "Cell__DUR_13",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_026::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "production",
+      "severity": "1",
+      "duration": 13
+    },
+    "policy": "Cell",
+    "priority": 4,
+    "condition": "Cell__FULL_production"
+  },
+  {
+    "task_id": "T1__SEV_1_2",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "transport",
+      "severity": "1/2",
+      "duration": 14
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__SEV_3_4",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "transport",
+      "severity": "3/4",
+      "duration": 14
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__SEV_7_8",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "transport",
+      "severity": "7/8",
+      "duration": 14
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__SEV_15_16",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "transport",
+      "severity": "15/16",
+      "duration": 14
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__SEV_31_32",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "SEVERITY",
+      "layer": "transport",
+      "severity": "31/32",
+      "duration": 14
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__DUR_1",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "transport",
+      "severity": "1",
+      "duration": 1
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__DUR_4",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "transport",
+      "severity": "1",
+      "duration": 4
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__DUR_7",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "transport",
+      "severity": "1",
+      "duration": 7
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__DUR_10",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "transport",
+      "severity": "1",
+      "duration": 10
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "T1__DUR_13",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "OPT_027::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "DURATION",
+      "layer": "transport",
+      "severity": "1",
+      "duration": 13
+    },
+    "policy": "T1",
+    "priority": 4,
+    "condition": "T1__FULL_transport"
+  },
+  {
+    "task_id": "Equal_Cell__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_Cell::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "Equal_Cell",
+    "priority": 5,
+    "condition": null
+  },
+  {
+    "task_id": "Equal_Cell__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_Cell::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Equal_Cell",
+    "priority": 5,
+    "condition": null
+  },
+  {
+    "task_id": "Equal_Cell__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_Cell::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Equal_Cell",
+    "priority": 5,
+    "condition": null
+  },
+  {
+    "task_id": "Equal_T1__NR",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_T1::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "NR"
+    },
+    "policy": "Equal_T1",
+    "priority": 5,
+    "condition": null
+  },
+  {
+    "task_id": "Equal_T1__FULL_production",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_T1::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "production",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Equal_T1",
+    "priority": 5,
+    "condition": null
+  },
+  {
+    "task_id": "Equal_T1__FULL_transport",
+    "kind": "FIXED_PREPARATION_EVALUATION",
+    "model": "P1_FIXED_ALL_PRE",
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Full"
+    },
+    "scenario_ids": [
+      "NR"
+    ],
+    "first_stage_source": "DESIGNED_Equal_T1::fixed_preparation",
+    "maximum_optimizer_calls": 1,
+    "number_of_scenarios": 1,
+    "lexicographic_calls": 0,
+    "R0_range_calls": 0,
+    "R1_range_calls": 0,
+    "R1_aggregate_range_calls": 0,
+    "variant": {
+      "kind": "OUTAGE",
+      "layer": "transport",
+      "duration": 14,
+      "severity": "1"
+    },
+    "policy": "Equal_T1",
+    "priority": 5,
+    "condition": null
+  }
+]

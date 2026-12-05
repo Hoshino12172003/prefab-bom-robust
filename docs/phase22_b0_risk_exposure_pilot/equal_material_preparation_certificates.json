@@ -1,0 +1,24 @@
+[
+  {
+    "policy": "Equal_Cell",
+    "terminal": [
+      159,
+      0,
+      0
+    ],
+    "N": 159,
+    "cost": "159",
+    "feasibility": "EXACT_REPLAY_AND_BUDGET_CHECK;FULL_INDEPENDENT_ON_SOLVE"
+  },
+  {
+    "policy": "Equal_T1",
+    "terminal": [
+      0,
+      159,
+      0
+    ],
+    "N": 159,
+    "cost": "795/4",
+    "feasibility": "EXACT_REPLAY_AND_BUDGET_CHECK;FULL_INDEPENDENT_ON_SOLVE"
+  }
+]

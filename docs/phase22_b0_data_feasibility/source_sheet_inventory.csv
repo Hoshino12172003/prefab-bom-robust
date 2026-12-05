@@ -1,0 +1,13 @@
+﻿source_file,sheet,data_rows,columns,fields,periods,has_financial_cost_field
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,products,28049,3,product_p group_g transportation_size_s,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,nodes,12,1,node_n,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,nodes_inflow,44,2,node_n product_p,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,arcs,11,4,starting_node_i ending_node_j process_lead_time_l_ij group_g,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,capacity_at_arc,154,4,starting_node_i ending_node_j period_t capacity_c_ijt,"[61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74]",False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,max_flow_product_per_arc,365,5,starting_node_i ending_node_j product_p period_t planned_flow,"[61, 62, 63, 64, 65, 66, 67, 68, 69, 70]",False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,max_flow_group_per_arc,20,5,starting_node_i ending_node_j group_g period_t planned_flow,"[61, 62, 63, 64, 65, 66, 67, 68, 69, 70]",False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,operations,15,7,node_n input_product_group_x output_product_group_y input_quantity_in_nxy output_quantity_out_nxy alpha_nxy beta_nxy,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,BOM,87059,3,mother child individual_input_quantity_q_mc,[],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,demands,28000,4,node_n product_p demand_d_npt period_t,"[61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74]",False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,initial_inventories,82,6,node_n product_p initial_inventory_I_np0 safety_stock max_inventory period_t,[60],False
+D:\chatgpt\供给侧BOM\2020_dataset_OfAutomotiveProductionNetwork.xlsb,initial_flows,117,5,starting_node_i ending_node_j product_p period_t initial_flow,"[39, 46, 53, 59, 60]",False

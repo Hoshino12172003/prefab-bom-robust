@@ -1,0 +1,32 @@
+test_01_original_36_ids_and_values_preserved (__main__.CostEvidenceChecks.test_01_original_36_ids_and_values_preserved) ... ok
+test_02_evidence_ids_and_sources_unique (__main__.CostEvidenceChecks.test_02_evidence_ids_and_sources_unique) ... ok
+test_03_required_source_fields_present (__main__.CostEvidenceChecks.test_03_required_source_fields_present) ... ok
+test_04_evidence_grades_use_requested_enum (__main__.CostEvidenceChecks.test_04_evidence_grades_use_requested_enum) ... ok
+test_05_observed_case_rows_are_only_physical_not_costs (__main__.CostEvidenceChecks.test_05_observed_case_rows_are_only_physical_not_costs) ... ok
+test_06_original_workbook_reloaded (__main__.CostEvidenceChecks.test_06_original_workbook_reloaded) ... ok
+test_07_original_pdf_hashes_match_retrieval (__main__.CostEvidenceChecks.test_07_original_pdf_hashes_match_retrieval) ... ok
+test_08_bnef_html_and_figure_provenance (__main__.CostEvidenceChecks.test_08_bnef_html_and_figure_provenance) ... ok
+test_09_same_figure_value_decomposition_not_mixed_bev (__main__.CostEvidenceChecks.test_09_same_figure_value_decomposition_not_mixed_bev) ... ok
+test_10_wedge_not_adopted_as_pure_processing (__main__.CostEvidenceChecks.test_10_wedge_not_adopted_as_pure_processing) ... ok
+test_11_anl24_price_basis_and_wage_scope_read (__main__.CostEvidenceChecks.test_11_anl24_price_basis_and_wage_scope_read) ... ok
+test_12_cpi_conversion_exact (__main__.CostEvidenceChecks.test_12_cpi_conversion_exact) ... ok
+test_13_central_bank_fx_orientation (__main__.CostEvidenceChecks.test_13_central_bank_fx_orientation) ... ok
+test_14_freight_same_vehicle_and_year_not_cross_fleet_range (__main__.CostEvidenceChecks.test_14_freight_same_vehicle_and_year_not_cross_fleet_range) ... ok
+test_15_second_life_quote_conditions_rechecked (__main__.CostEvidenceChecks.test_15_second_life_quote_conditions_rechecked) ... ok
+test_16_financing_same_company_same_year_snapshot (__main__.CostEvidenceChecks.test_16_financing_same_company_same_year_snapshot) ... ok
+test_17_midpoints_explicitly_scenarios_not_observed_medians (__main__.CostEvidenceChecks.test_17_midpoints_explicitly_scenarios_not_observed_medians) ... ok
+test_18_wacc_and_working_capital_not_all_in_holding (__main__.CostEvidenceChecks.test_18_wacc_and_working_capital_not_all_in_holding) ... ok
+test_19_unverified_three_percent_quarantined_not_lost (__main__.CostEvidenceChecks.test_19_unverified_three_percent_quarantined_not_lost) ... ok
+test_20_unknown_units_block_case_fee_conversion (__main__.CostEvidenceChecks.test_20_unknown_units_block_case_fee_conversion) ... ok
+test_21_no_numeric_financial_case_imputation (__main__.CostEvidenceChecks.test_21_no_numeric_financial_case_imputation) ... ok
+test_22_unknown_price_year_not_set_from_publication (__main__.CostEvidenceChecks.test_22_unknown_price_year_not_set_from_publication) ... ok
+test_23_ranges_are_ordered_when_complete (__main__.CostEvidenceChecks.test_23_ranges_are_ordered_when_complete) ... ok
+test_24_budget_design_scenario_and_not_executed (__main__.CostEvidenceChecks.test_24_budget_design_scenario_and_not_executed) ... ok
+test_25_objective_not_reselected_and_block_not_hidden (__main__.CostEvidenceChecks.test_25_objective_not_reselected_and_block_not_hidden) ... ok
+test_26_account_matrix_and_pre_post_separation_present (__main__.CostEvidenceChecks.test_26_account_matrix_and_pre_post_separation_present) ... ok
+test_27_no_optimization_or_ml_code_imports_or_calls (__main__.CostEvidenceChecks.test_27_no_optimization_or_ml_code_imports_or_calls) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.123s
+
+OK

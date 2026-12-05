@@ -1,0 +1,35 @@
+{
+  "execution_authorized": false,
+  "scope": "MECHANISM_PILOT_BATCH1_ONLY",
+  "phase": "EXECUTION",
+  "authorization_source": "USER_ATTACHMENT_2b84c1c0-aaa7-468c-85fa-65cc9b384b07",
+  "maximum_total_optimizer_calls": 210,
+  "configuration_sha256": "162a29066eeb33f15c1225ac666e0c43f85147181dfded35f8761a4f9d193acd",
+  "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+  "network_identity": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+  "risk_catalog_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "task_sha256": {
+    "OPT_005": "7565406f82f2210ff2d1acef7f928c7f784f15c8d59a052f24b57820f9645085",
+    "OPT_008": "b6fc18f7299f6ce5683d50abb53f8f17df21295a43bcaa05a0b8ded3db12e85b",
+    "OPT_009": "5cb1f43a368dd5d2efa78903e5d3c50697c6b5d3309a4bd8c6e5d62fd1991e3d",
+    "OPT_010": "84c3086b210925acfc4257daa417c55067a779f754b3115742fc68732128454d",
+    "OPT_011": "0f033f1bc51dfe673efa8d50a82e3aa32e04366d63a88d98c334c3e6b0619135",
+    "OPT_012": "826f09a4170083f7be0369572192605352042440fc47d16e59af6b83dff936b1",
+    "OPT_013": "66643b4b3301e8849466d712752a9a3545b0ade91d813729f8243febc912adf5",
+    "OPT_015": "421b54fdcb898a76242492ee86e55968e6aa669e811b5c6968b0e337969f3821",
+    "OPT_016": "6856542bce7d052ef5b50b53387225e608c5c6d61e11ac3ca9c117a3dd06a81f",
+    "OPT_017": "2013cddfdc115451517a7156219933e3767a5f5fdb3611d5ce436a3a1e77bc12",
+    "OPT_018": "42adcf25ad1da073e1921f63eb0930258ccfeeaa3225476eefd0d2cf7e7dc170",
+    "OPT_019": "851aa166b18a8f82a9bf1278d7e21f0545347820b00ac91a4987bd509dd22f62",
+    "OPT_020": "58c5746dc67e3d2594b2f9c25e6e21d74c4ef10293185b4a5b606d95e0bef4a2",
+    "OPT_021": "07d7d89413bc1401ceae924f5884f484056c63c1057e4058446abc83b9ad87a4",
+    "OPT_022": "43a27a43bba72732ca72b1df3d2d70656444937d13abb173095b7e604284782f",
+    "OPT_023": "40cb140e353fd7a7b29004d61dfd2648d5bb396261df48b7dc4c8c82d2005e37",
+    "OPT_024": "8901a33855361e3c08fed7d7841482e9e09923d11e0c5081b1ab90d286005433"
+  },
+  "engineering_code": {
+    "docs\\phase22_b0_mechanism_pilot_batch1\\execute_batch1.py": "9fd212aa62a4d4da3b3af909ebd8627f054ea4296c3be37efea66309dc182550",
+    "src/prefab_b0_efficiency/timing.py": "31d784515aa6a065842569ef149c20fa8ed7b721dbfcc5ae1297a84f3c660d86"
+  },
+  "closed_reason": "COMPLETED_OR_STOPPED"
+}

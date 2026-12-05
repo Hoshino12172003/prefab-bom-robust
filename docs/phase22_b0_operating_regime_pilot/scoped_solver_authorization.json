@@ -1,0 +1,41 @@
+{
+  "execution_authorized": false,
+  "scope": "OPERATING_REGIME_AND_BUDGET_COVERAGE_PILOT_ONLY",
+  "authorization_source": "USER_ATTACHMENT_427ad86b-607b-4143-b750-be82ff209d76",
+  "maximum_total_optimizer_calls": 60,
+  "planned_calls": 54,
+  "configuration_sha256": "187ce04fbdb8875e39996a0c5fd1487a1aabfeaa3842aabf0b43868fa4fe2660",
+  "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+  "task_sha256": {
+    "C108_CELL": "ef06a75dbc9f93e30905b8beef9563d4122a2a60f80120be8581e2b749386b05",
+    "C108_T1": "8aa4f0a7c22b964e11441c6946efd4006fbaab5c9773541ef715bc4598a90650",
+    "C108_OEM": "ce1d04994288477c381de31aff831a8eee832b00a38bfa96bd18542ec760a9d0",
+    "DB_CELL__NR": "9fedc9ba6ec351fdca9d2678a12e2d8f85bc8977ade6e1f1b9de17fc99817219",
+    "DB_CELL__L2": "7d6d21f6362bbf7b3f84291cd7206be03ba8b662f1074f5da2bcaf631420f1ad",
+    "DB_CELL__L3": "4282de3a4c6ecce2be5358ed4319434735c1426cd7be8bea682126f20aa2ca3d",
+    "DB_T1__NR": "990fe31ff9df9bda33533ab6185463138ad2e438bb10d88fa04dc28d9be0e05c",
+    "DB_T1__L2": "d9ae5710b838d5107d27dd2e04cb30ed6888a0fb020a84067f9d37b37965ee08",
+    "DB_T1__L3": "efc2a66641614fb6e119c3386debc4a6deefc8dd04bb8c1341cf8fd4af831a39",
+    "DB_OEM__NR": "f2b8d883806bd5ee6930e6c0af7b18b373ec17877480f90180f77787256f7ada",
+    "DB_OEM__L2": "38f86d9db190865cb1f095ac8baff3157ed0cc57eb095959699228075f08c3dd",
+    "DB_OEM__L3": "e06203e22dc9bbf3d1ee0bdfeac15e45203b38eb22ca3f620efac1b10f6dc494",
+    "DBDR_CELL__NR": "296250e58d8849696bf4c8888a2198942c5deabf9d470e15739d1b44349e9d8f",
+    "DBDR_CELL__L2": "244bd261ca8f70a826ccbc7ac3dc0e7176e8b830c399fd028c2cd5f5db297002",
+    "DBDR_CELL__L3": "ebf289f75ba979982a659be7b7f7716aa58caeaddd17554ec95384880ef7392e",
+    "DBDR_T1__NR": "1333825bb37632ca4b343dcd5cd44c06891c874401a5646f2b45af0bc47e9566",
+    "DBDR_T1__L2": "a2cffeb06e4c4673886177a656ad75ff83e2ef76c931871cbe7a5a24a9131ced",
+    "DBDR_T1__L3": "a63391b3289ae9fd1f1c2a72aca5c6f1f807cadef2326841680899ff9a92c54e",
+    "DBDR_OEM__NR": "e57e4bb6317ff3722d4c6f5c0c4430139a2bc6beb77b53b0e01bd42473ef4409",
+    "DBDR_OEM__L2": "1fc74ea12c36bbf2689ded262a2c67b202416f7cf1b9f2161b6548c44a0cfd32",
+    "DBDR_OEM__L3": "31a612bbb6d179fd27d82f1e9a43ff8dbc5c4cee3e174d663bd78efb14b79c91"
+  },
+  "engineering_code": {
+    "scripts\\run_b0_operating_regime_pilot.py": "ca502adf1a07b0af3c1aa16663ba1b0bedf97211b660178227649c9f1a478202",
+    "scripts\\prepare_b0_operating_regime_pilot.py": "f11e424a0a850aab81c30a1dd84a7359286ca58f6bf1ff73e7a9b9e3c159e50c",
+    "tests\\test_b0_operating_regime.py": "d1c1c4dfeda8368ddf16a314a8af6a0e0f878fd98cb0c6123eea4e3605796fe1",
+    "src\\prefab_b0_operating_regime\\__init__.py": "a77dfdd42356d81de4b7c30cf10661906279ac38f684ef5e7b3c80ba58a7e650",
+    "src\\prefab_b0_operating_regime\\design.py": "8d466e0c3c576eb919d1e1201cc389c1118aa10983638c904594bf1855e2dc13",
+    "src\\prefab_b0_efficiency\\timing.py": "31d784515aa6a065842569ef149c20fa8ed7b721dbfcc5ae1297a84f3c660d86"
+  },
+  "closed_reason": "COMPLETED_OR_STOPPED"
+}

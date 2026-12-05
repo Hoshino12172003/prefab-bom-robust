@@ -1,0 +1,99 @@
+{
+  "task": "Phase 2.2 B0 Industry Parameter Evidence Research",
+  "date": "2026-11-30",
+  "baseline": {
+    "branch": "v2.5-phase1-numerical-certification",
+    "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+    "formal_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+    "verified_frozen_entries": 915,
+    "registered_code_hashes_verified": 5,
+    "upstream_manifest_identities_verified": 4,
+    "previous_data_audit_manifest": "PASS",
+    "original_sheets_read": 12,
+    "network_nodes": 12,
+    "network_arcs": 11,
+    "BOM_records": 87059,
+    "battery_recipe": [
+      10,
+      6,
+      4
+    ],
+    "battery_lead_periods": [
+      20,
+      1,
+      1
+    ],
+    "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "original_parameter_registry_rows": 42,
+    "source_orders": 28000,
+    "BEV_orders": 3003,
+    "BEV_groups": 28,
+    "risk_reveal": "tau0; post t=s-60, s61..74",
+    "risk_semantics": "L1 terminal component cumulative release; L2 production capacity; L3 transport capacity; unchanged",
+    "budget": "Original B=r*K, K215/644/1073; unchanged",
+    "cross_version_inputs_used": false,
+    "Gurobi_imports": 0,
+    "Gurobi_calls": 0,
+    "optimize_calls": 0
+  },
+  "decisions": {
+    "PREPARATION_WINDOW_EVIDENCE": "CONTEXT_ONLY; CALIBRATED_W_BLOCKED",
+    "PRODUCTION_CAPACITY_EVIDENCE": "NAMEPLATE_VERIFIED; C_PRE_BLOCKED",
+    "TRANSPORT_CAPACITY_EVIDENCE": "OPERATIONS_VERIFIED; F_PRE_BLOCKED",
+    "PROCESSING_COST_EVIDENCE": "DECOMPOSITION_SUPPORTED; INSTANCE_RANGE_BLOCKED",
+    "TRANSPORT_COST_EVIDENCE": "OTHER_LIFECYCLE_REFERENCE_ONLY",
+    "HOLDING_COST_EVIDENCE": "CAPITAL_AND_CASE_REFERENCES_ONLY; NODE_RATES_BLOCKED",
+    "B0_STRICT_FEASIBILITY": "BLOCK",
+    "B0_PARAMETRIC_FEASIBILITY": "CONDITIONAL_SYMBOLIC_DESIGN; NUMERIC_PROTOCOL_BLOCKED",
+    "PARAMETER_TRANSFERABILITY": "LIMITED_CONTEXT_NOT_OPERATIONAL_CALIBRATION",
+    "RECOMMENDED_B0_DESIGN": "DATA_GATED_AGGREGATE_BUFFER_PREPARATION_QUOTAS",
+    "MODEL_IMPLEMENTATION_READINESS": "BLOCK",
+    "SOLVER_EXECUTION_AUTHORIZED": false
+  },
+  "original_sources": 18,
+  "evidence_records": 23,
+  "evidence_grade_counts": {
+    "A": 7,
+    "B": 15,
+    "C": 1
+  },
+  "cost_records": 12,
+  "parameter_records": 30,
+  "new_b0_target_rows_blocked": 17,
+  "previous_parameters_reviewed": 42,
+  "external_file_bytes_sha256": "NOT_CAPTURED; ORIGINAL_WEB_TEXT_SECTIONS_VERIFIED",
+  "calibrated_current_instance_numeric_ranges": 0,
+  "key_missing": [
+    "Allowed preparation window and calendar",
+    "Committed pre-production quota",
+    "Committed pre-transport quota",
+    "Supply commitments and feasible timing",
+    "Matched incremental cost and node holding accounts",
+    "Comparable preparation budget"
+  ],
+  "limitations": [
+    "Industry data do not identify current-instance spare resources",
+    "No evidence-backed short/medium/long window intervals",
+    "Published nameplates and group utilization are not C_pre",
+    "Foreign lifecycle freight quote is not current Pack transport cost",
+    "WACC, model-period holding and generic carrying costs are not poolable",
+    "Source body verification is not a byte-frozen external dataset"
+  ],
+  "execution": {
+    "gurobi_imports": 0,
+    "gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ml_fits": 0,
+    "formal_model_changes": 0,
+    "formal_code_changes": 0,
+    "formal_data_changes": 0,
+    "bom_changes": 0,
+    "uncertainty_set_changes": 0,
+    "formal_ccg_changes": 0,
+    "formal_experiment_config_changes": 0,
+    "event_calibrations": 0,
+    "pr_merges": 0,
+    "execution_authorized": false
+  },
+  "next_state": "STOPPED_FOR_HUMAN_REVIEW"
+}

@@ -1,0 +1,101 @@
+{
+  "task": "Phase 2.2 B0 Parametric Research Design",
+  "date": "2026-11-30",
+  "baseline": {
+    "branch": "v2.5-phase1-numerical-certification",
+    "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+    "frozen_directory": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+    "frozen_entries_verified": 915,
+    "upstream_manifests_verified": 4,
+    "frozen_code_files_verified": 5,
+    "previous_four_packages_sha256": "PASS",
+    "protected_input_files": 1567,
+    "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "original_sheet_count": 12,
+    "raw_bom_rows": 87059,
+    "nodes": 12,
+    "arcs": 11,
+    "source_order_count": 28000,
+    "bev_vins": 3003,
+    "pack_equivalent_demand": 3003,
+    "bev_order_groups": 28,
+    "battery_bom": [
+      10,
+      6,
+      4
+    ],
+    "battery_leads": [
+      20,
+      1,
+      1
+    ],
+    "risk_profiles": 55,
+    "smallest_positive_L1_release": "1/4",
+    "universal_catalog_component_usefulness_ceiling": 12012,
+    "risk_semantics": "L1 terminal component cumulative release; L2 production; L3 transport; unchanged",
+    "post_periods": "source61..74; relative1..14; reveal0",
+    "cross_version_inputs_used": false,
+    "gurobi_imports": 0,
+    "optimize_calls": 0
+  },
+  "statuses": {
+    "PARAMETRIC_W_FEASIBILITY": "CONDITIONAL_STRUCTURAL_BREAKPOINTS_20_21_22; EMPIRICAL_W_UNKNOWN",
+    "PARAMETRIC_C_PRE_FEASIBILITY": "CONDITIONAL_DEMAND_NORMALIZED_ALLOCATED_QUOTA; NOT_ACTUAL_SPARE",
+    "PARAMETRIC_F_PRE_FEASIBILITY": "CONDITIONAL_DEMAND_AND_FORMABLE_PACK_NORMALIZATION",
+    "RELATIVE_COST_IDENTIFIABILITY": "CONDITIONAL_AFFINE_THRESHOLDS; P0_NODE_HOLDING_UNIDENTIFIABLE",
+    "BUFFER_FORM_POSITION_IDENTIFIABILITY": "CONDITIONAL_NETWORK_CONFOUNDED_AND_SET_VALUED",
+    "MULTIPLE_OPTIMA_HANDLING": "PASS_DESIGN_ONLY; ORIGINAL_IMPLEMENTATION_ISSUE_OPEN",
+    "CCG_REUSABILITY": "CONDITIONAL_MATHEMATICAL_BLOCK_GENERATION; NO_RUNNER_REUSE",
+    "RECOMMENDED_RESEARCH_ROUTE": "B0_PARAMETRIC_P0_THEORY_PLUS_DATA_GATED_P1; STATIC_A_COMPARATOR",
+    "MODEL_IMPLEMENTATION_READINESS": "BLOCK_PENDING_ACCOUNT_CALENDAR_DOMAIN_AND_HUMAN_REVIEW",
+    "SOLVER_EXECUTION_AUTHORIZED": false
+  },
+  "B0_OPERATIONAL": "BLOCK_CURRENT_INSTANCE_DATA_MISSING",
+  "B0_PARAMETRIC": "SYMBOLIC_CONDITIONAL; NUMERIC_PROTOCOL_BLOCKED",
+  "numerical_protocol_frozen": false,
+  "new_formal_model_version_created": false,
+  "theoretical_specs": [
+    "P0 concentrated total quota with explicit nonbinding prep storage",
+    "P1 dated quota and cumulative material reachability; calendar values NULL"
+  ],
+  "important_findings": [
+    "W breakpoints20/21/22 are derived, not empirical warning windows",
+    "Total pre-production/transport quotas have useful domain0..D, not utilization bounds",
+    "L1 can require C>D; conservative catalog cap12012 exceeds old certification domain",
+    "P0 JIT makes node pre-holding exposure zero and W>=22 a plateau",
+    "Form and position are partly confounded by the existing physical state graph",
+    "A pairwise affine fee crossing is not proof of a global optimal-policy switch",
+    "No complete-recourse assumption made for expanded endpoint domain"
+  ],
+  "unknowns_kept_null": [
+    "operational W",
+    "committed quota values/calendar",
+    "dedicated supply and storage",
+    "a and monetary B_pre",
+    "finite incremental fee bounds",
+    "P1 holding exposures"
+  ],
+  "no_claims": [
+    "real enterprise calibration",
+    "holding fee value in P0",
+    "unique optimal location",
+    "algorithm innovation",
+    "new numerical experiment outcomes"
+  ],
+  "execution": {
+    "gurobi_imports": 0,
+    "gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ml_fits": 0,
+    "formal_experiments": 0,
+    "formal_model_modifications": 0,
+    "formal_data_modifications": 0,
+    "bom_modifications": 0,
+    "uncertainty_modifications": 0,
+    "formal_ccg_modifications": 0,
+    "original_audit_modifications": 0,
+    "pr_merges": 0,
+    "solver_execution_authorized": false
+  },
+  "next_state": "STOPPED_FOR_HUMAN_REVIEW"
+}

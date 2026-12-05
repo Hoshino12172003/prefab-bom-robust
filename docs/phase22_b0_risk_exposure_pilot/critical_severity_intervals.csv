@@ -1,0 +1,3 @@
+﻿policy,layer,normal_Q,largest_tested_no_loss,smallest_tested_loss,critical_interval,status,onset,duration,recovery,grid_results,scope
+Cell,production,212,15/16,31/32,"['15/16', '31/32']",CERTIFIED_THRESHOLD_INTERVAL,61,14,NONE_WITHIN_HORIZON,"[('0', '212'), ('1/2', '212'), ('3/4', '212'), ('7/8', '212'), ('15/16', '212'), ('31/32', '108'), ('1', '0')]",U1;not a continuous exact threshold;not transferable to U0 different recovery
+T1,transport,172,15/16,31/32,"['15/16', '31/32']",CERTIFIED_THRESHOLD_INTERVAL,61,14,NONE_WITHIN_HORIZON,"[('0', '172'), ('1/2', '172'), ('3/4', '172'), ('7/8', '172'), ('15/16', '172'), ('31/32', '117'), ('1', '0')]",U1;not a continuous exact threshold;not transferable to U0 different recovery

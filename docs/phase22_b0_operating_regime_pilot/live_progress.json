@@ -1,0 +1,31 @@
+{
+  "completed": [
+    "C108_CELL",
+    "C108_T1",
+    "C108_OEM",
+    "DB_CELL__NR",
+    "DB_CELL__L2",
+    "DB_CELL__L3",
+    "DB_T1__NR",
+    "DB_T1__L2",
+    "DB_T1__L3",
+    "DB_OEM__NR",
+    "DB_OEM__L2",
+    "DB_OEM__L3",
+    "DBDR_CELL__NR",
+    "DBDR_CELL__L2",
+    "DBDR_CELL__L3",
+    "DBDR_T1__NR",
+    "DBDR_T1__L2",
+    "DBDR_T1__L3",
+    "DBDR_OEM__NR",
+    "DBDR_OEM__L2",
+    "DBDR_OEM__L3"
+  ],
+  "current_query": "DBDR_OEM__L3",
+  "calls": 54,
+  "cap": 60,
+  "planned_calls": 54,
+  "pending": 0,
+  "wall_seconds": 683.7321023000404
+}

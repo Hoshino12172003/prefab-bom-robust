@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "required_files": 66,
+  "required_decision_fields": 59,
+  "protected_register_entries_verified": 19456,
+  "current_run_certified_checkpoints": 59,
+  "checkpoint_stage_records": 92,
+  "delivery_sha256_entries_verified": 892,
+  "batch2_new_optimize_calls": 36,
+  "risk_exposure_new_optimize_calls": 56,
+  "diagnostic_unused_call_allowance": 4,
+  "both_grants_closed": true,
+  "staging_directories_empty": true,
+  "verifier_solver_calls": 0
+}

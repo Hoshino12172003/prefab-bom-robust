@@ -1,0 +1,24 @@
+﻿prior_evidence_id,prior_source_id,original_url,previous_grade,calendar_relevance,actual_calendar_values_imported
+E01,S01,https://assets.bosch.com/media/global/bosch_group/purchasing_and_logistics/information_for_business_partners/downloads/logistics_docs/supplier-manual.pdf,A,Release commitments not date-specific start slots,False
+E02,S02,https://deepblue.lib.umich.edu/bitstream/handle/2027.42/151487/ecesanci_1.pdf?isAllowed=y&sequence=1,B,Reservation mechanism without dated plant slots,False
+E03,S03,https://ctl.mit.edu/sites/default/files/Preparing%20for%20Disruptions%20Through%20Early%20Detection.pdf,B,Warning time is not opportunity calendar,False
+E04,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E05,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E06,S05,https://www.volkswagen-group.com/en/press-releases/powerful-battery-systems-from-braunschweig-volkswagen-group-components-fires-up-the-next-production-stage-17138,A,Annual nameplate no slot list,False
+E07,S06,https://newsroom.bmwgroup.com/global/production-launch-of-the-mini-countryman-electric-at-bmw-group-plant-leipzig,A,Annual nameplate no reserved start dates,False
+E08,S07,https://www.catl.com/uploads/1/file/public/202503/20250317094543_6ig9e0mwng.pdf,A,Group utilization no dedicated capacity calendar,False
+E09,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E10,S08,https://newsroom.bmwgroup.com/global/lower-emissions-transport-electric-trucks-for-electric-components,A,Battery-component shuttle pattern; lane mismatch,False
+E11,S09,https://www.deutschebahn.com/resource/blob/7264920/3de1116f7ac2f51458f41222ecb34291/220207_factsheet_ALC_Bremen-data.pdf,A,Handling/storage not dispatch calendar,False
+E12,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E13,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E14,S14,https://publications.anl.gov/anlpubs/2024/01/187177.pdf,B,No source-case calendar dates,False
+E15,S15,https://static.nhtsa.gov/nhtsa/downloads/CAFE/2023-NPRM-LD-2b3-2027-2035/Argonne-Databases/Documentation/BatPaC%205_2022_Summary%20of%20Updates%20%26%20Changes.pdf,B,No source-case calendar dates,False
+E16,S16,https://static.nhtsa.gov/nhtsa/downloads/CAFE/2021-NPRM-LD-2024-2026/Argonne%20Databases/Documentations/Summary%20of%20Updates%20and%20Changes%20in%20BatPaC%204%20(Oct%202020).pdf,B,No source-case calendar dates,False
+E17,S10,https://www.mdpi.com/2313-0105/10/5/162,B,Freight estimate not departure availability,False
+E18,S12,https://www.bmwgroup.com/en/report/2024/downloads/BMW-Group-Report-2024-en.pdf?page=314,A,No source-case calendar dates,False
+E19,S11,https://www.tandfonline.com/doi/pdf/10.1080/01605682.2025.2497855,B,No source-case calendar dates,False
+E20,S13,https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2022/2022-01/the-monthly-metric-inventory-carrying-cost/,C,No source-case calendar dates,False
+E21,S04,https://publications.anl.gov/anlpubs/2022/07/176234.pdf,B,Engineering shift assumption not operations,False
+E22,S17,https://par.nsf.gov/servlets/purl/10522396,B,No source-case calendar dates,False
+E23,S18,https://vdma.eu/documents/34570/35405938/Production%2BProcess%2Bof%2BBattery%2BModules%2Band%2BBattery%2BPacks%2B%282026-03%29.pdf/c0b5ed59-8713-074d-5db2-fab4fee69410?filename=Production+Process+of+Battery+Modules+and+Battery+Packs+%282026-03%29.pdf,B,No source-case calendar dates,False

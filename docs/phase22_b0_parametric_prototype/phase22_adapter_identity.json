@@ -1,0 +1,28 @@
+{
+  "source_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "demand": 3003,
+  "groups": 28,
+  "arcs": 11,
+  "profiles": 55,
+  "periods": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "catalog_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "ordinary_battery_credit": 0,
+  "case_model_rows_built": 0,
+  "case_optimization_calls": 0,
+  "calendar_map": "pre relative tau0=raw60;post raw61..74 maps to relative1..14;no60periodgap"
+}

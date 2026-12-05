@@ -1,0 +1,146 @@
+{
+  "DB_CELL": {
+    "policy": [
+      215,
+      0,
+      0
+    ],
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "215",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "environment_id": "DB_CELL",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "BOUNDARY_QUANTITY_215_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  },
+  "DB_T1": {
+    "policy": [
+      0,
+      215,
+      0
+    ],
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "1075/4",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "environment_id": "DB_T1",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "BOUNDARY_QUANTITY_215_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  },
+  "DB_OEM": {
+    "policy": [
+      0,
+      0,
+      215
+    ],
+    "config": {
+      "W": 22,
+      "S": 215,
+      "C": 215,
+      "F": 215,
+      "B": "1161/4",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "environment_id": "DB_OEM",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "BOUNDARY_QUANTITY_215_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  },
+  "DBDR_CELL": {
+    "policy": [
+      3003,
+      0,
+      0
+    ],
+    "config": {
+      "W": 22,
+      "S": 3003,
+      "C": 3003,
+      "F": 3003,
+      "B": "81081/20",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "Cell_only"
+    },
+    "environment_id": "DB_DR_COMMON_DEMAND_ENVELOPE",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "COMMON_DEMAND_CEILING_3003_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  },
+  "DBDR_T1": {
+    "policy": [
+      0,
+      3003,
+      0
+    ],
+    "config": {
+      "W": 22,
+      "S": 3003,
+      "C": 3003,
+      "F": 3003,
+      "B": "81081/20",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "T1_only"
+    },
+    "environment_id": "DB_DR_COMMON_DEMAND_ENVELOPE",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "COMMON_DEMAND_CEILING_3003_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  },
+  "DBDR_OEM": {
+    "policy": [
+      0,
+      0,
+      3003
+    ],
+    "config": {
+      "W": 22,
+      "S": 3003,
+      "C": 3003,
+      "F": 3003,
+      "B": "81081/20",
+      "alpha": "1/4",
+      "beta": "1/10",
+      "h_node": "0",
+      "pipeline_scale": 0,
+      "production_rate": null,
+      "transport_rate": null,
+      "support": "OEM_only"
+    },
+    "environment_id": "DB_DR_COMMON_DEMAND_ENVELOPE",
+    "source_category": "DESIGNED_EXPERIMENTAL_FACTOR",
+    "selection": "COMMON_DEMAND_CEILING_3003_CANONICAL_JIT_BEFORE_RISK_RESULTS"
+  }
+}

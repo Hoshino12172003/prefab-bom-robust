@@ -1,0 +1,197 @@
+[
+  {
+    "task_id": "No_buffer__NR",
+    "Q_exact": 0,
+    "certificate": "EXACT_ZERO_BATTERY_MATERIAL_CUT_PLUS_EXACT_PRIMAL",
+    "physical_certificate": {
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "exact_cost": "0",
+      "cost_ledger": {
+        "acquisition": "0",
+        "incremental_processing": "0",
+        "incremental_transport": "0",
+        "node_exposure": "0",
+        "pipeline_exposure": "0"
+      },
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 0,
+        "WIP": 0,
+        "V": 0
+      },
+      "feasible_service_by_risk": {
+        "NR": 0
+      },
+      "worst_feasible_service": 0,
+      "epigraph": 0,
+      "checked_columns": 5211,
+      "independent_material_time_cost_pass": true,
+      "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+    },
+    "solver_calls": 0,
+    "source_raw_sha256": "f91f04b7f479e501df635647b900880f8476b748bafba64add122b2ea7c9ade5",
+    "scope": "NOT_A_NEW_NATIVE_OPTIMAL_RESULT"
+  },
+  {
+    "task_id": "No_buffer__FULL_production",
+    "Q_exact": 0,
+    "certificate": "EXACT_ZERO_BATTERY_MATERIAL_CUT_PLUS_EXACT_PRIMAL",
+    "physical_certificate": {
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "exact_cost": "0",
+      "cost_ledger": {
+        "acquisition": "0",
+        "incremental_processing": "0",
+        "incremental_transport": "0",
+        "node_exposure": "0",
+        "pipeline_exposure": "0"
+      },
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 0,
+        "WIP": 0,
+        "V": 0
+      },
+      "feasible_service_by_risk": {
+        "No_buffer__FULL_production": 0
+      },
+      "worst_feasible_service": 0,
+      "epigraph": 0,
+      "checked_columns": 5211,
+      "independent_material_time_cost_pass": true,
+      "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+    },
+    "solver_calls": 0,
+    "source_raw_sha256": "f91f04b7f479e501df635647b900880f8476b748bafba64add122b2ea7c9ade5",
+    "scope": "NOT_A_NEW_NATIVE_OPTIMAL_RESULT"
+  },
+  {
+    "task_id": "No_buffer__FULL_transport",
+    "Q_exact": 0,
+    "certificate": "EXACT_ZERO_BATTERY_MATERIAL_CUT_PLUS_EXACT_PRIMAL",
+    "physical_certificate": {
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "exact_cost": "0",
+      "cost_ledger": {
+        "acquisition": "0",
+        "incremental_processing": "0",
+        "incremental_transport": "0",
+        "node_exposure": "0",
+        "pipeline_exposure": "0"
+      },
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 0,
+        "WIP": 0,
+        "V": 0
+      },
+      "feasible_service_by_risk": {
+        "No_buffer__FULL_transport": 0
+      },
+      "worst_feasible_service": 0,
+      "epigraph": 0,
+      "checked_columns": 5211,
+      "independent_material_time_cost_pass": true,
+      "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+    },
+    "solver_calls": 0,
+    "source_raw_sha256": "f91f04b7f479e501df635647b900880f8476b748bafba64add122b2ea7c9ade5",
+    "scope": "NOT_A_NEW_NATIVE_OPTIMAL_RESULT"
+  },
+  {
+    "task_id": "No_buffer__U0_L2",
+    "Q_exact": 0,
+    "certificate": "EXACT_ZERO_BATTERY_MATERIAL_CUT_PLUS_EXACT_PRIMAL",
+    "physical_certificate": {
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "exact_cost": "0",
+      "cost_ledger": {
+        "acquisition": "0",
+        "incremental_processing": "0",
+        "incremental_transport": "0",
+        "node_exposure": "0",
+        "pipeline_exposure": "0"
+      },
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 0,
+        "WIP": 0,
+        "V": 0
+      },
+      "feasible_service_by_risk": {
+        "L2_S3_LONG_GRADUAL": 0
+      },
+      "worst_feasible_service": 0,
+      "epigraph": 0,
+      "checked_columns": 5211,
+      "independent_material_time_cost_pass": true,
+      "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+    },
+    "solver_calls": 0,
+    "source_raw_sha256": "f91f04b7f479e501df635647b900880f8476b748bafba64add122b2ea7c9ade5",
+    "scope": "NOT_A_NEW_NATIVE_OPTIMAL_RESULT"
+  },
+  {
+    "task_id": "No_buffer__U0_L3",
+    "Q_exact": 0,
+    "certificate": "EXACT_ZERO_BATTERY_MATERIAL_CUT_PLUS_EXACT_PRIMAL",
+    "physical_certificate": {
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "exact_cost": "0",
+      "cost_ledger": {
+        "acquisition": "0",
+        "incremental_processing": "0",
+        "incremental_transport": "0",
+        "node_exposure": "0",
+        "pipeline_exposure": "0"
+      },
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 0,
+        "WIP": 0,
+        "V": 0
+      },
+      "feasible_service_by_risk": {
+        "L3_S3_LONG_GRADUAL": 0
+      },
+      "worst_feasible_service": 0,
+      "epigraph": 0,
+      "checked_columns": 5211,
+      "independent_material_time_cost_pass": true,
+      "certification_scope": "FEASIBLE_WITNESS_NOT_AN_INDEPENDENT_GLOBAL_OPTIMALITY_PROOF"
+    },
+    "solver_calls": 0,
+    "source_raw_sha256": "f91f04b7f479e501df635647b900880f8476b748bafba64add122b2ea7c9ade5",
+    "scope": "NOT_A_NEW_NATIVE_OPTIMAL_RESULT"
+  }
+]

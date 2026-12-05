@@ -1,0 +1,22 @@
+{
+  "actual_optimize_calls": 111,
+  "completed_tasks_at_batch_boundaries": [
+    "OPT_014",
+    "EVAL_166",
+    "LEGACY_NR_FIXED_CROSSCHECK",
+    "OPT_025",
+    "OPT_001",
+    "OPT_002",
+    "OPT_003",
+    "OPT_004",
+    "OPT_006",
+    "OPT_007",
+    "EVAL_167"
+  ],
+  "events": 699,
+  "resource_samples": 111055,
+  "sampling_interval_seconds": 0.1,
+  "peak_sampled_process_tree_RSS_bytes": 1236791296,
+  "minimum_sampled_available_memory_bytes": 10191503360,
+  "profile_scope": "read-only Python call observation;timings include observer overhead;write timers cover named stage writers"
+}
