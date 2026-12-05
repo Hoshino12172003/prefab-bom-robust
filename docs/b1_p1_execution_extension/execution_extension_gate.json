@@ -1,0 +1,20 @@
+{
+  "CORE_MODEL_UNCHANGED": true,
+  "FROZEN_EXPECTATIONS_UNCHANGED": true,
+  "ORIGINAL_PROTOCOL_UNCHANGED": true,
+  "GATE1_HISTORY_UNCHANGED": true,
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "GATE2_ENTRYPOINT_VALID": true,
+  "T3_ENTRYPOINT_VALID": true,
+  "AUTHORIZATION_CONTROL_VALID": true,
+  "EXECUTION_LEDGER_VALID": true,
+  "STAGE_STOP_CONTROL_VALID": true,
+  "STATIC_TESTS_ALL_PASSED": true,
+  "independent_static_acceptance": "PASS",
+  "core_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "executor_sha256": "232e407c5d69c0b8c08f63dd5825c26a892fccecf3b8bcc087ee68121a845740",
+  "original_tests_passed": 208,
+  "new_tests_passed": 29,
+  "independent_probes_passed": 14,
+  "ML_FITS": 0
+}

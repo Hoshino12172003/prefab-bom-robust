@@ -1,0 +1,9 @@
+{
+  "historical_continuous_resource_cannot_be_reallocated": "PASS",
+  "old_starts_only_throughput_post_use": "STRUCTURAL_ZERO_WHEN_KERNEL_HAS_ONLY_START_USE",
+  "physical_capacity_across_order_labels": "PASS",
+  "normal_stock_label_partition": "EXOGENOUS_PARTITION_NOT_DUPLICATION",
+  "Gurobi_initializations": 0,
+  "optimize_calls": 0,
+  "scope": "SYNTHETIC_CLOSURE_BOOKKEEPING_ONLY"
+}

@@ -1,0 +1,83 @@
+{
+  "status": "SCOPED_PHYSICAL_CORE_FROZEN",
+  "date": "2026-12-05",
+  "core_code_identity": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "math_spec_sha256": "0f7466bf05476ab6b227480f3dc99f4f757b9c2c1a6ffa483da6a52621f2877d",
+  "core_files": [
+    {
+      "path": "src/prefab_b1_p1/__init__.py",
+      "sha256": "1b4f52b408a11a7ba50fab1b74ab2e5f4f92ee5c66a57439d7fa615aa2423771",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/__init__.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/automotive.py",
+      "sha256": "53fa3fa8f22e51194ee5c57011badde050ac17acf22443a750cc7dc1700b88cd",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/automotive.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/cli.py",
+      "sha256": "f6fad8d7a187e312f2807461eddada1391916aa833ecad3998ee3eefe216b61d",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/cli.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/direct.py",
+      "sha256": "48602fd24b8146866158b2c4a009fbc370f26b197bb7dcd755a73226eb94a793",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/direct.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/exact_q.py",
+      "sha256": "6c4a9e98a4124a837b5324ef541e36b2f9e6265f4a7c6ac5bd8fe6634dd129cf",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/exact_q.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/execution.py",
+      "sha256": "a8ec9dffed300bcb584039a40ce00b1141763745728c1e94239f4d0cea3e0d5c",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/execution.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/gate1.py",
+      "sha256": "01ca769c71e8063e038a6736be4704ce2737c80f7189693ad12305361dcee16e",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/gate1.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/ledger.py",
+      "sha256": "34f6fcc2c142c15c649181b80d6ab47e769bd2162e44852b8eff0c0d8e6f644b",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/ledger.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/linear.py",
+      "sha256": "a8e3c7b922633a4e11848bad4b94abb027b67a4bdacd19d15309290fdcea6d07",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/linear.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/replay.py",
+      "sha256": "177e875bf11ea540616be6ea559d6383e130c49870deb5674b28a2b7ffcc592f",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/replay.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/risk.py",
+      "sha256": "33ae2a076bd1656ff138318043d9b5422f7c6ad2509afd512f5e97ddfda5f495",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/risk.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/schema.py",
+      "sha256": "a1b0fdbfedc90913539b86b9a32068437016572aee29b216b08b1574ffeb49b5",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/schema.py"
+    },
+    {
+      "path": "src/prefab_b1_p1/synthetic.py",
+      "sha256": "02a5bfb26c62ef883a815c9356bbbcff9b24a5b6a4ad2a09ac296d55dd13a33b",
+      "snapshot": "docs/b1_r_integrated_research_audit/frozen_core_snapshot/synthetic.py"
+    }
+  ],
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "freeze_type": "CONTENT_ADDRESSED_WORKTREE_SNAPSHOT_NOT_GIT_RELEASE",
+  "certified_scope": "finite bounded integer BTO/fixed daily subevents; dedicated preparation quotas; one positive PRE resource kernel offset",
+  "MTS_supported": false,
+  "general_PRE_multiday_kernel_supported": false,
+  "real_case_certified": false,
+  "final_paper_model_frozen": false,
+  "execution_authorized": false,
+  "source_spec_more_general_than_implemented_scope": true
+}

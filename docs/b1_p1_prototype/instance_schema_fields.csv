@@ -1,0 +1,67 @@
+﻿field,dtype,unit,semantics,source_rule
+schema_version,string,ID,B1-P1-0.1; no automatic version migration,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+id,string,ID,"instance identity, not model feature",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+scope,string,category,RAW_CASE vs synthetic scope,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+W,integer>=0,day,elapsed preparation window; W+1 date labels,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+H,integer>=1,day,post-reveal horizon,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+budget,rational>=0,declared monetary or normalized unit,same account as secondary objective,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+order_mode,enum,category,BTO only; MTS rejected,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+plan_mode,enum,category,FIXED or UPPER globally before uncertainty,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+cost_accounting,enum,category,FLOW_INCREMENTAL_NO_TERMINAL_VALUE,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+qualification_source,string,source locator,fixed physical and batch qualification,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+zero_event_order,"map<phase,list<activity>>",ex-ante ordered subevent IDs,explicit full zero-day topological order; no implicit intraday schedule completion,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+parameter_evidence.*,object,source/category/unit,all active numeric groups have traceable evidence; UNKNOWN blocked,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+nodes[].id,string,ID,legal physical node,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+nodes[].pre_capacity,rational>=0,storage-volume unit,dedicated protective preparation allowance,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+nodes[].capacity,rational>=0,storage-volume unit,common reveal/post capacity includes N+X or F+L,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].id,string,ID,qualified physical/batch label,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].node,string,node ID,fixed physical location,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].material,string,SKU ID,physical grouping across labels,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].unit,string,material unit,explicit unit required,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].volume,rational>=0,volume/material unit,common volume coefficient across physical labels,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].initial,integer>=0,material unit,already qualified normal stock; not borrowed in prep,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].terminal,boolean,qualification,protective endpoint allowed or X=0,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].locked,boolean,qualification,fixed protected cohort class; never chosen by optimizer,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].bound,integer>=0,material unit,finite bound at least independent gross supply proof,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].pre_capacity,integer>=0,material unit,physical SKU dedicated preparation capacity,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].capacity,integer>=0,material unit,physical SKU common storage across all labels,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+states[].holding_cost,rational>=0,cost/(material unit day),"node-only carrying/opportunity charge, no pipeline duplication",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].id,string,ID,fixed qualified activity,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].phase,enum,category,PRE or POST,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].kind,enum,category,PURCHASE PRODUCTION TRANSPORT ASSEMBLY,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].inputs,"map<string,positive integer>",material unit/batch,all inputs consumed together at start,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].outputs,"map<string,positive integer>",material unit/batch,all outputs received together at completion,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].lead,integer>=0,day,fixed start-to-completion lag; zero still has ordered subevents,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].max_batch,integer>=0,batch/start slot,finite qualified activity bound,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].cost,rational>=0,cost/batch,purchase value OR incremental process/transport expenditure by kind,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].pipeline_cost,rational>=0,cost/(batch day),pipeline opportunity charge only,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].resources,"map<resource,map<offset,rational>>",resource quantity/batch,fixed daily convolution; S at completion; D at departure,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+activities[].order,order ID or NULL,ID,"only POST final assembly, one car batch",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].id,string,ID,shared resource row,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].unit,string,declared resource unit,daily available amount in one resource day,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].interface,enum,category,"S supply completion, P production/occupancy, D transport departure",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].pre,"map<day,rational>=0",resource quantity/day slot,exact -W..0 support,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].total_pre,rational>=0,resource quantity/window,dedicated total preparation quota; not true spare capacity,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].post,"map<day,rational>=0",resource quantity/day slot,gross post and complete occupation tail support,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+resources[].past_occupation,"map<day,rational>=0",resource quantity/day slot,known OTHER past jobs; unique history occupation derived separately,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].id,string,ID,BTO order class; full VIN list in raw compilation,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].state,state ID,ID,unique completed car state; no cross-order withdrawal,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].demand,integer>=1,complete vehicles,upper bound; partial class means whole vehicles,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].release,integer>=1,post day,assembly and delivery eligibility,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].due,integer>=release,post day,on-time service cutoff,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+orders[].weight,positive integer,weighted service/vehicle,explicit common service unit,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].id,string,ID,unique remaining historical lot,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].state,state ID,ID,qualified destination state,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].quantity,positive integer,material unit,"fixed quantity, unchanged by delay",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].dispatch,integer<=0,relative day,past start,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].arrival,integer>=1,relative day,nominal remaining lot arrival,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].in_initial,false,identity constraint,reject double counting,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+history[].occupation,"map<resource,rational>=0",resource quantity/material unit,optional fixed continuous occupation,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+plans[].day,integer in1..H,post day,sum all same-day subevents,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+plans[].amount,integer>=0,plan unit,"fixed or upper amount, independent model interpretation",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+plans[].activities,"map<activity,positive integer>",plan unit/batch,"output flow metering, no repeated output allocation",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+scenarios[].id,string,ID,finite nonempty catalog identity,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+scenarios[].capacity,"map<resource,map<day,rational>>",resource quantity/day slot,complete capacity profile including tail,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+scenarios[].history_delay,"map<lot,integer>=0",day,explicit delay; departure outage alone never creates it,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+scenarios[].release,"map<locked state,map<day,rational in[0,1]>>",cumulative fraction,nondecreasing at0..H; floor times protected X,Exact input plus parameter_evidence group and qualification_source; no missing-value imputation
+fixed_terminal,"optional complete map<state,integer>=0",material unit,"fixed-policy diagnostic, not scenario-specific policy",Exact input plus parameter_evidence group and qualification_source; no missing-value imputation

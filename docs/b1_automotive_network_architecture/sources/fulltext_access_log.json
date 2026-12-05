@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Q21_FULL",
+    "status": 401,
+    "bytes": 133,
+    "type": "text/xml;charset=UTF-8",
+    "path": null,
+    "preview": "<service-error><status><statusCode>AUTHENTICATION_ERROR</statusCode><statusText>Invalid API Key</statusText></status></service-error>"
+  },
+  {
+    "id": "Q21_PDF",
+    "status": 401,
+    "bytes": 133,
+    "type": "text/xml",
+    "path": null,
+    "preview": "<service-error><status><statusCode>AUTHENTICATION_ERROR</statusCode><statusText>Invalid API Key</statusText></status></service-error>"
+  },
+  {
+    "id": "POM21_SIGNPOST",
+    "status": 200,
+    "bytes": 979,
+    "type": "application/linkset+json;charset=UTF-8",
+    "path": null,
+    "preview": "{\"linkset\":[{\"type\":[{\"href\":\"https://schema.org/AboutPage\"},{\"href\":\"https://schema.org/CreativeWork\"}],\"linkset\":[{\"href\":\"https://infoscience.epfl.ch/signposting/linksets/1601ca88-56ba-4e9f-a8e0-d65524233a9c\",\"type\":\"application/linkset\"},{\"href\":\"https://infoscience.epfl.ch/signposting/linksets/1601ca88-56ba-4e9f-a8e0-d65524233a9c/json\",\"type\":\"application/linkset+json\"}],\"describedby\":[{\"href"
+  },
+  {
+    "id": "FORD22_SUPPLEMENT",
+    "status": 200,
+    "bytes": 713453,
+    "type": "application/pdf",
+    "path": "docs\\b1_automotive_network_architecture\\sources\\FORD22_SUPPLEMENT.pdf",
+    "preview": null
+  }
+]

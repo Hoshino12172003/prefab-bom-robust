@@ -1,0 +1,533 @@
+{
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "T3_third_cap",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 0,
+    "H": 1,
+    "budget": 3,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Synthetic explicit state/activity qualification table",
+    "zero_event_order": {
+      "PRE": [
+        "purchase",
+        "preA",
+        "preB"
+      ],
+      "POST": [
+        "postA",
+        "postB",
+        "finalA",
+        "finalB"
+      ]
+    },
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "item"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "batch/day or dedicated batch quota"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "normalized reference kit cost"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "dimensionless cumulative fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:T3_third_cap",
+        "unit": "complete vehicle"
+      }
+    },
+    "nodes": [
+      {
+        "id": "N",
+        "pre_capacity": 100000,
+        "capacity": 100000
+      }
+    ],
+    "states": [
+      {
+        "id": "C",
+        "node": "N",
+        "material": "C",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "A",
+        "node": "N",
+        "material": "A",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "B",
+        "node": "N",
+        "material": "B",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "carA",
+        "node": "N",
+        "material": "carA",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "carB",
+        "node": "N",
+        "material": "carB",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "C": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A": 1
+        },
+        "outputs": {
+          "carA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishA": {
+            "0": 1
+          },
+          "third": {
+            "0": 1
+          }
+        },
+        "order": "a",
+        "max_batch": 2
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B": 1
+        },
+        "outputs": {
+          "carB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishB": {
+            "0": 1
+          },
+          "third": {
+            "0": 1
+          }
+        },
+        "order": "b",
+        "max_batch": 2
+      }
+    ],
+    "orders": [
+      {
+        "id": "a",
+        "state": "carA",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "state": "carB",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "resources": [
+      {
+        "id": "pre_process",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 6
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "third",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      }
+    ],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "R1",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 0
+          },
+          "convB": {
+            "1": 1
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          },
+          "third": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "R2",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 1
+          },
+          "convB": {
+            "1": 0
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          },
+          "third": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ],
+    "fixed_terminal": {
+      "C": 1,
+      "A": 0,
+      "B": 2,
+      "carA": 0,
+      "carB": 0
+    }
+  },
+  "expected": {
+    "feasible": true,
+    "service": 2,
+    "cost": 3,
+    "reference_method": "HAND_CALCULATION",
+    "derivation": "T3 independent two remaining-conversion formula, fixed cohort policy",
+    "scenario_Q": [
+      2,
+      2
+    ],
+    "optimal_policies": [
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "policy_coordinates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "terminal_policies": [
+      {
+        "C": 1,
+        "A": 0,
+        "B": 2
+      }
+    ],
+    "terminal_ranges": {
+      "C": [
+        1,
+        1
+      ],
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        2,
+        2
+      ]
+    },
+    "range_justification": "Independent endpoint enumeration for T1; fixed terminal constraints for T3; otherwise positive incremental cost, source bounds and hand resource/demand proof in derivation. Timing schedules are not claimed unique."
+  }
+}

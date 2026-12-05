@@ -1,0 +1,50 @@
+{
+  "fixed_terminal_entry_mismatch": {
+    "frozen_input_unchanged": true,
+    "requested_policy": {
+      "C": 1,
+      "A": 0,
+      "B": 2,
+      "carA": 0,
+      "carB": 0
+    },
+    "public_build_direct_policy": {
+      "C": 1,
+      "A": 1,
+      "B": 1,
+      "carA": 0,
+      "carB": 0
+    },
+    "public_build_direct_service": 3,
+    "wrapper_rejects_on_rows": [
+      "fixed_policy|A",
+      "fixed_policy|B"
+    ],
+    "public_builder_includes_fixed_policy_rows": false,
+    "wrapper_includes_fixed_policy_rows": true,
+    "exact_unwrapped_matrix_residuals": [],
+    "scope": "INTERFACE_MISMATCH_FROZEN_CLI_WRAPPER_UNAFFECTED"
+  },
+  "nonworst_recourse_slack": {
+    "record_type": "STATIC_EXACT_FEASIBLE_WITNESS_PLUS_MOCK_NO_REAL_SOLVER_RESULT",
+    "scalar_robust_optimum": 2,
+    "minimum_cost": 3,
+    "achieved_scenario_services": [
+      2,
+      2
+    ],
+    "independent_fixed_policy_optimal_scenario_Q": [
+      2,
+      3
+    ],
+    "matrix_residuals": [],
+    "existing_layer_certifier_accepts_mock": true,
+    "T3_scenario_Q_not_checked_by_existing_execute_layers": true,
+    "actual_Gurobi_initializations": 0,
+    "actual_optimize_calls": 0
+  },
+  "frozen_inputs_changed": 0,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0
+}

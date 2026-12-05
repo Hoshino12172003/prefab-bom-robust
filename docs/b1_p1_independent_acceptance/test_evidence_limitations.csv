@@ -1,0 +1,9 @@
+﻿test,code,limitation,classification
+test_T1_star_no_duplication_of_shared_input,tests/test_b1_p1.py:288,deficits>=1 plus one matrix witness does not prove full star optimum; new independent exhaustive audit supplies it,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_multiple_optima_kept,tests/test_b1_p1.py:298,len(expected policies)>1 reads frozen target; not a solver/independent discovery of the set,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_new_scenario_changes_recourse_not_X,tests/test_b1_p1.py:260,checks one hand witness service pair; does not perturb a risk or independently derive recourse optimum,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_policy_ranges_not_misrepresented_as_joint_set,tests/test_b1_p1.py:427,empty terminal-policy case tests only singleton{}; no rejected joint member,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_terminal_policy_ranges_and_joint_membership_protocol,tests/test_b1_p1.py:418,mock returns singleton range1; no true multiopt or infeasible candidate session,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_secondary_requires_primary_exact_certification,tests/test_b1_p1.py:393,"mock fix is pass; tests control flow/certifier, not actual SDK equality insertion",REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_actual_case_compile_file_preserves_normal_resources,tests/test_b1_p1.py:455,reads stored JSON; independent raw XLSB comparison now separately performed,REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST
+test_risk_ranking_flip_mask_and_third_cap,tests/test_b1_p1.py:264,"one supplied feasible witness, not SDK-maximized scenario Q",REAL_EXECUTED_TEST_BUT_NARROWER_EVIDENCE; NOT_A_FABRICATED_TEST

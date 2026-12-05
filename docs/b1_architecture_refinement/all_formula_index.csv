@@ -1,0 +1,134 @@
+﻿formula,file,line,expression
+B1R.01,02_refined_complete_model.md,21,"\theta_{\kappa(a,e)}=\theta_e+\ell_a,\quad \kappa(a,e)>e;\quad
+\ell_a=0\Rightarrow \operatorname{rank}(\mathrm{consume}(a,e))<\operatorname{rank}(\mathrm{produce}(a,e)).\tag{B1R.01}"
+B1R.02,02_refined_complete_model.md,26,"\mathcal Q^- =\{(a,e):a\in A^-,\ -W\le\theta_e,\ \theta_{\kappa(a,e)}\le0\},\qquad
+\mathcal Q^+ =\{(a,e):a\in A^+,\ 1\le\theta_e\le H\}.\tag{B1R.02}"
+B1R.03,02_refined_complete_model.md,33,"J_{l,e^-_0}=0.\tag{B1R.03}"
+B1R.04,02_refined_complete_model.md,35,"J_{le}=J_{l,e-1}+\sum_{(a,j)\in\mathcal Q^-:\kappa(a,j)=e}b^+_{la}q^-_{aj}
+-\sum_{a:(a,e)\in\mathcal Q^-}b^-_{la}q^-_{ae}.\tag{B1R.04}"
+B1R.05,02_refined_complete_model.md,38,"J_{le}\ge0,\quad X_l=J_{l,0^-};\qquad X_l=0\quad(l\notin\mathcal L_B).\tag{B1R.05}"
+B1R.06,02_refined_complete_model.md,44,"\sum_{d\in\mathcal D^-}\sum_{e\in E_d^-}\sum_{a:(a,e)\in\mathcal Q^-}
+k^-_{ha,t-d}q^-_{ae}\le C^-_{ht}\qquad\forall h,t.\tag{B1R.06}"
+B1R.07,02_refined_complete_model.md,47,"\sum_{(a,e)\in\mathcal Q^-}\bar k^-_{ha}q^-_{ae}\le\bar C^-_h.\tag{B1R.07}"
+B1R.08,02_refined_complete_model.md,51,"\sum_{l:s(l)=s}J_{le}\le U^-_{se},\qquad
+\sum_{l:n(s(l))=n}v_{s(l)}J_{le}\le V^-_{ne}.\tag{B1R.08}"
+B1R.09,02_refined_complete_model.md,54,H_l=\sum_{e\in\mathcal E^-\setminus\{0^-\}}J_{le}(\theta_{e+1}-\theta_e).\tag{B1R.09}
+B1R.10,02_refined_complete_model.md,56,"Z^-_{ae}=q^-_{ae}(\theta_{\kappa(a,e)}-\theta_e),\quad
+P^\pm_{a,e}=\sum_{j\le e<\kappa(a,j)}q^\pm_{aj},\quad P^-_{a,0^-}=0.\tag{B1R.10}"
+B1R.11,02_refined_complete_model.md,61,"C_{\rm prep}=\sum_{(a,e)\in\mathcal Q^-}
+(c^u_a+c^p_a+c^f_a)q^-_{ae}+\sum_l h_lH_l+\sum_{(a,e)\in\mathcal Q^-}g_aZ^-_{ae}.\tag{B1R.11}"
+B1R.12,02_refined_complete_model.md,66,C_{\rm prep}\le B.\tag{B1R.12}
+B1R.13,02_refined_complete_model.md,72,"X_l^L=\zeta_l X_l,\quad X_l^F=(1-\zeta_l)X_l,\quad
+K_{lt}(X_l,\omega)=\lfloor\rho_{lt}(\omega)X_l^L\rfloor.\tag{B1R.13}"
+B1R.14,02_refined_complete_model.md,77,"R_{le\omega}=K_{l,e,\omega}-K_{l,e-1,\omega}\ge0,\quad
+L_{le\omega}=X_l^L-K_{l,e,\omega},\quad 0\le K_{le\omega}\le X_l^L.\tag{B1R.14}"
+B1R.15,02_refined_complete_model.md,82,"F_{s,0,\omega}=N_s+\sum_{l:s(l)=s}(X_l^F+K_{l0\omega}),\quad
+\sum_{s\in c}\left(N_s+\sum_{l:s(l)=s}X_l\right)\le U_{c0}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(N_s+\sum_{l:s(l)=s}X_l\right)\le V_{n0}.\tag{B1R.15}"
+B1R.16,02_refined_complete_model.md,92,"F_{se\omega}=F_{s,e-1,\omega}+H^N_{se}(\omega)+\sum_{l:s(l)=s}R_{le\omega}
++\sum_{(a,j)\in\mathcal Q^+:\kappa(a,j)=e}b^+_{sa}q^+_{aj\omega}
+-\sum_{a:(a,e)\in\mathcal Q^+}b^-_{sa}q^+_{ae\omega}-\sum_o\chi_{so}y_{oe\omega}.\tag{B1R.16}"
+B1R.17,02_refined_complete_model.md,98,F_{se\omega}\ge0.\tag{B1R.17}
+B1R.18,02_refined_complete_model.md,100,"O^N_{ht}(\omega)+\sum_{d\in\mathcal D^+}\sum_{e\in E_d^+}\sum_{a:(a,e)\in\mathcal Q^+}
+k^+_{ha,t-d}q^+_{ae\omega}\le C^+_{ht}(\omega)\qquad\forall h,t.\tag{B1R.18}"
+B1R.19,02_refined_complete_model.md,105,"q^+_{ae\omega}=0\quad((a,e)\notin\mathcal Q^+_{\rm qualified});\quad
+b^\pm\text{、资格及数量单位在各风险中保持同一物理定义}.\tag{B1R.19}"
+B1R.20,02_refined_complete_model.md,108,"\sum_{s\in c}\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le U_{ce}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le V_{ne},\quad e\in\{0\}\cup\mathcal E^+.\tag{B1R.20}"
+B1R.21,02_refined_complete_model.md,113,"\sum_e y_{oe\omega}\le D_o,\quad y_{oe\omega}=0\ (\theta_e<r_o),\quad y_{oe\omega}\in\mathbb Z_+.\tag{B1R.21}"
+B1R.22,02_refined_complete_model.md,117,"u_{aoe\omega}=0\quad\text{若 }(a,o)\notin\mathcal C\text{ 或 }\theta_e<r_o;\quad
+b^+_{s_o,a^o}=1,\quad \chi_{s_o,o}=1,\quad
+\chi_{s_o,o'}=0\ (o'\ne o),\quad\sum_{a,e}u_{aoe\omega}\le D_o.\tag{B1R.22}"
+B1R.23,02_refined_complete_model.md,123,S_\omega=\sum_o w_o\sum_{e:r_o\le\theta_e\le d_o}y_{oe\omega}.\tag{B1R.23}
+B1R.24,02_refined_complete_model.md,125,B_{ot\omega}=D_o-\sum_{e:\theta_e\le t}y_{oe\omega}\ge0\quad(t\ge r_o).\tag{B1R.24}
+B1R.25,02_refined_complete_model.md,127,"\operatorname{Late}_{o\omega}=\sum_{e:\theta_e>d_o}y_{oe\omega},\quad
+\operatorname{Unmet}_{o\omega}=D_o-\sum_e y_{oe\omega}.\tag{B1R.25}"
+B1R.26,02_refined_complete_model.md,136,"\sum_{e\in E_t}\sum_a\mu_{ja}q^+_{ae\omega}
+\begin{cases}=\bar f_{jt},&\mathsf{PLAN}=\mathsf{FIXED},\\\le\bar f_{jt},&\mathsf{PLAN}=\mathsf{UPPER}.\end{cases}\tag{B1R.26}"
+B1R.27,02_refined_complete_model.md,141,"\tilde t_\ell(\omega)=t^0_\ell+\ell_{a(\ell)}+\Delta_\ell(\omega),\quad
+H^N_{se}(\omega)=\sum_{\ell:s_\ell=s}v_\ell\,1\{e=\operatorname{arrival}(\tilde t_\ell(\omega))\}.\tag{B1R.27}"
+B1R.28,02_refined_complete_model.md,148,"q^-_{ae\omega}=q^-_{ae},\quad J_{le\omega}=J_{le},\quad X_{l\omega}=X_l;\quad
+\xi=(X_l)_{l\in\mathcal L}\text{ 为批次充分状态候选}.\tag{B1R.28}"
+B1R.29,02_refined_complete_model.md,153,"Q(\xi,\omega)=\begin{cases}\max_{y,q^+,F\in\mathcal Y(\xi,\omega)}S_\omega,&\mathcal Y(\xi,\omega)\ne\varnothing,\\-\infty,&\mathcal Y(\xi,\omega)=\varnothing.\end{cases}\tag{B1R.29}"
+B1R.30,02_refined_complete_model.md,155,"\mathcal P_R=\{p\in\mathcal P^-:\mathcal Y(\xi(p),\omega)\ne\varnothing\ \forall\omega\in\Omega\},\quad
+V^*=\max_{p\in\mathcal P_R}\min_{\omega\in\Omega}Q(\xi(p),\omega).\tag{B1R.30}"
+B1R.31,02_refined_complete_model.md,160,"\max\eta:\ p\in\mathcal P^-,\quad
+y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega),\quad\eta\le S_\omega\quad\forall\omega\in\Omega.\tag{B1R.31}"
+B1R.32,02_refined_complete_model.md,163,"C^*=\min C_{\rm prep}(p):\ p\in\mathcal P_R,\quad
+\exists y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega): S_\omega\ge V^*\quad\forall\omega.\tag{B1R.32}"
+B1R.33,02_refined_complete_model.md,166,"\mathcal P^*=\{p\in\mathcal P_R:\min_\omega Q(\xi(p),\omega)=V^*,\ C_{\rm prep}(p)=C^*\}.\tag{B1R.33}"
+B1R.34,02_refined_complete_model.md,168,"\underline X_s=\min_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l,\quad
+\overline X_s=\max_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l.\tag{B1R.34}"
+B1R.35,02_refined_complete_model.md,175,"z_\nu\in\{0,1\},\quad\sum_{\nu\in\mathcal R_k}z_\nu\le1,\quad Az\le b,\quad
+\sum_\nu\varpi_\nu z_\nu\le\Gamma\quad\text{仅启用预算模式时}.\tag{B1R.35}"
+B1R.36,02_refined_complete_model.md,178,"\omega=\Phi(z)=\bigl(C^{\rm supply}(z),C^{\rm prod}(z),C^{\rm depart}(z),
+(\tilde t_\ell(z))_\ell,(\rho_{lt}(z))_{l,t},(O^N_{ht}(z))_{h,t},\mathcal Q^+_{qualified}\bigr).\tag{B1R.36}"
+B1R.37,02_refined_complete_model.md,183,"\Omega_F=\{\Phi(z):z\in\mathcal Z\}/\sim,\quad
+\omega\sim\omega'\iff\mathcal Y(\xi,\omega)=\mathcal Y(\xi,\omega')\ \forall\xi\in\operatorname{proj}\mathcal P^- .\tag{B1R.37}"
+B1R.38,02_refined_complete_model.md,190,"\sum_{o,e:\theta_e\le d_o}\gamma_{oe}y_{oe\omega}\le A_\pi(\xi,\omega).\tag{B1R.38}"
+B1R.39,02_refined_complete_model.md,194,"y_{ge\omega}=\sum_{o\in g}y_{oe\omega}\in\mathbb Z_+\quad
+\text{仅当完整BOM、物理与订单资格、release/due、风险、费用和身份限制均同质}.\tag{B1R.39}"
+T1.01,04_T1_inventory_resource_thresholds.md,9,"Q_1=\min(a,D_A),\quad Q_2=\min\{b+\min(x,H),D_B\},\quad
+C=c_Aa+c_Bb+c_Cx,\quad a+b\le K.\tag{T1.01}"
+T1.02,04_T1_inventory_resource_thresholds.md,22,"0\le v\le\min(D_A,D_B),\qquad K\ge v+(v-H)_+.\tag{T1.02}"
+T1.03,04_T1_inventory_resource_thresholds.md,26,"C_{min}(v)=c_Av+c_C\min(v,H)+c_B(v-H)_+.\tag{T1.03}"
+T1.04,04_T1_inventory_resource_thresholds.md,30,"a=v,\quad x=u,\quad b=v-u,\quad
+\max(0,2v-K)\le u\le\min(v,H).\tag{T1.04}"
+T1.05,04_T1_inventory_resource_thresholds.md,39,"C_{min}(v)=\begin{cases}(c_A+c_C)v,&v\le H,\\
+(c_A+c_B)v-(c_B-c_C)H,&v>H.\end{cases}\tag{T1.05}"
+T1.06,04_T1_inventory_resource_thresholds.md,44,"v_K=\min\{K,\lfloor(K+H)/2\rfloor\},\qquad
+v_B=\begin{cases}\lfloor B/(c_A+c_C)\rfloor,&B\le(c_A+c_C)H,\\
+\lfloor[B+(c_B-c_C)H]/(c_A+c_B)\rfloor,&B>(c_A+c_C)H.
+\end{cases}\tag{T1.06}"
+T1.07,04_T1_inventory_resource_thresholds.md,51,"v^*(B,K,H)=\min\{D_A,D_B,v_K,v_B\}.\tag{T1.07}"
+T1.08,04_T1_inventory_resource_thresholds.md,61,"r_{ja}a+r_{jb}b+r_{jx}x\le R_j,\quad r_{j\cdot}\ge0,\qquad
+a\le\bar A,\ b\le\bar B,\ x\le\bar X.\tag{T1.08}"
+T1.09,04_T1_inventory_resource_thresholds.md,66,"L(v)=\max\left\{0,2v-K,v-\bar B,
+\max_{j:\delta_j<0}\left\lceil\frac{\alpha_jv-R_j}{-\delta_j}\right\rceil\right\},\tag{T1.09}"
+T1.10,04_T1_inventory_resource_thresholds.md,69,"U(v)=\min\left\{v,H,\bar X,
+\min_{j:\delta_j>0}\left\lfloor\frac{R_j-\alpha_jv}{\delta_j}\right\rfloor\right\}.\tag{T1.10}"
+T1.11,04_T1_inventory_resource_thresholds.md,74,"C_{min}^{R}(v)=(c_A+c_B)v+(c_C-c_B)u^*,\quad
+u^*=\begin{cases}U(v),&c_C<c_B,\\
+\text{任意 }u\in[L(v),U(v)]\cap\mathbb Z,&c_C=c_B,\\
+L(v),&c_C>c_B.\end{cases}\tag{T1.11}"
+T1.12,04_T1_inventory_resource_thresholds.md,95,"Q_j=\min\{a_j+\min(x,H_j),D_j\},\quad
+\sum_ja_j\le K,\quad C=c_Cx+\sum_jc_ja_j.\tag{T1.12}"
+T1.13,04_T1_inventory_resource_thresholds.md,100,"a_j(x)=[v-\min(x,H_j)]_+,\quad
+G_v(x)=c_Cx+\sum_jc_j[v-\min(x,H_j)]_+.\tag{T1.13}"
+T1.14,04_T1_inventory_resource_thresholds.md,105,"G_v(x+1)-G_v(x)=c_C-\sum_{j:x<\min(v,H_j)}c_j,\quad x=0,\ldots,v-1.\tag{T1.14}"
+T2.01,05_T2_BOM_spatiotemporal_bounds.md,11,"\sum_{v\in out(a)}b^+_{va}\pi_v\le\sum_{v\in in(a)}b^-_{va}\pi_v,\qquad
+\pi_{s,e+1}\le\pi_{s,e}.\tag{T2.01}"
+T2.02,05_T2_BOM_spatiotemporal_bounds.md,16,"\sum_{o,e}\gamma_{oe}y_{oe\omega}\le A_\pi(\xi,\omega).\tag{T2.02}"
+T2.03,05_T2_BOM_spatiotemporal_bounds.md,20,"\begin{aligned}
+A_\pi={}&\sum_s\pi_{s0}\left(N_s+\sum_{l:s(l)=s}X_l^F\right)
++\sum_{l,e}\pi_{s(l),e}\,R_{le}(\xi,\omega)\\
+&+\sum_{\ell:\tilde e_\ell\le H}\pi_{s_\ell,\tilde e_\ell}v_\ell
++\overline A^{new}_\pi(\omega).
+\end{aligned}\tag{T2.03}"
+T2.04,05_T2_BOM_spatiotemporal_bounds.md,41,"\pi_{se}=r_{m,m(s)}\mathcal R(s,e),\qquad
+\gamma_{oe}=r_{m,p(o)}\,1\{e\text{为目标按期交付}\}.\tag{T2.04}"
+T2.05,05_T2_BOM_spatiotemporal_bounds.md,61,\sum_i\bar a_i y_i\le\lfloor A/g\rfloor.\tag{T2.05}
+T2.06,05_T2_BOM_spatiotemporal_bounds.md,69,"y_A+y_B\le1,\quad y_B+y_C\le1,\quad y_A+y_C\le1.\tag{T2.06}"
+T2.07,05_T2_BOM_spatiotemporal_bounds.md,73,y_A+y_B+y_C\le1.\tag{T2.07}
+T2.08,05_T2_BOM_spatiotemporal_bounds.md,85,"\sum_{j\in T\setminus U}X_j\le c(\delta^+(U))\quad
+\text{对每个含 }\sigma\text{、不含 }\nu\text{的原网络节点集 }U.\tag{T2.08}"
+T3.01,06_T3_risk_criticality_migration.md,13,"Q_A=a+b+\min(x,H_B,D_B-b),\quad
+Q_B=a+b+\min(x,H_A,D_A-a).\tag{T3.01}"
+T3.02,06_T3_risk_criticality_migration.md,22,"H_B\ge r_B,\qquad r_B<\min(x,H_A,r_A),\tag{T3.02}"
+T3.03,06_T3_risk_criticality_migration.md,42,"\widehat Q_A=\min(g,Q_A),\qquad\widehat Q_B=\min(g,Q_B).\tag{T3.03}"
+UR.01,07_complete_uncertainty_interface.md,13,"\lambda^I_{ht}(z)=\min\bigl(\{1\}\cup
+\{1-M_{h,k(\nu)}\delta_\nu(t):z_\nu\iota^I_\nu=1\}\bigr).\tag{UR.01}"
+UR.02,07_complete_uncertainty_interface.md,26,C^S_{ht}(z)=\lfloor\bar A_{ht}\lambda^S_{ht}(z)\rfloor.\tag{UR.02}
+UR.03,07_complete_uncertainty_interface.md,32,C^P_{ht}(z)=\lfloor\bar C^P_{ht}\lambda^P_{ht}(z)\rfloor.\tag{UR.03}
+UR.04,07_complete_uncertainty_interface.md,38,C^D_{ht}(z)=\lfloor\bar C^D_{ht}\lambda^D_{ht}(z)\rfloor.\tag{UR.04}
+UR.05,07_complete_uncertainty_interface.md,46,"D^H_{\ell\nu}=\left\lceil L^H_{\ell\nu}M_{h(\ell),k(\nu)}
+\max_{t\in\mathcal T_\ell^N}\delta_\nu(t)\right\rceil\iota^H_\nu,\quad
+\Delta_\ell(z)=\max(\{0\}\cup\{D^H_{\ell\nu}:z_\nu=1\}).\tag{UR.05}"
+UR.06,07_complete_uncertainty_interface.md,52,"t_\ell(z)=t_\ell^N+\Delta_\ell(z),\quad
+H^N_{se}(z)=\sum_{\ell:s_\ell=s}v_\ell1\{e=arrival(t_\ell(z))\}.\tag{UR.06}"
+UR.07,07_complete_uncertainty_interface.md,65,"r_{lj}(z)=\max_{i\le j}\left(i+\max(\{0\}\cup\{D^L_{li\nu}:z_\nu\iota^L_\nu=1\})\right),\quad
+\psi_l(t,z)=\max\{j:r_{lj}(z)\le t\}.\tag{UR.07}"
+UR.08,07_complete_uncertainty_interface.md,70,"\rho_{lt}(z)=\rho^0_l(\psi_l(t,z)),\quad
+K_{lt}(X_l,z)=\lfloor\rho_{lt}(z)\zeta_lX_l\rfloor.\tag{UR.08}"
+UR.09,07_complete_uncertainty_interface.md,83,"\mathcal Z=\{z\in\{0,1\}^{|\mathcal R|}:\sum_{\nu\in\mathcal R_k}z_\nu\le1,\ Az\le b,
+\ \varpi^Tz\le\Gamma\text{（可选）}\},\quad \Omega_F=\Phi(\mathcal Z)/\sim.\tag{UR.09}"

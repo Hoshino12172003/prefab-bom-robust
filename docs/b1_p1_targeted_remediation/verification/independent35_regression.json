@@ -1,0 +1,142 @@
+[
+  {
+    "instance_id": "no_risk",
+    "unchanged": true
+  },
+  {
+    "instance_id": "multilevel",
+    "unchanged": true
+  },
+  {
+    "instance_id": "shared_component",
+    "unchanged": true
+  },
+  {
+    "instance_id": "multi_input_output",
+    "unchanged": true
+  },
+  {
+    "instance_id": "window_0",
+    "unchanged": true
+  },
+  {
+    "instance_id": "window_1",
+    "unchanged": true
+  },
+  {
+    "instance_id": "window_2",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_base",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_piecewise",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_equal_cost_multiopt",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_budget_only",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_capacity_only",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_joint_resources",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_general_resource_interval",
+    "unchanged": true
+  },
+  {
+    "instance_id": "BTO_release",
+    "unchanged": true
+  },
+  {
+    "instance_id": "history",
+    "unchanged": true
+  },
+  {
+    "instance_id": "locked_release",
+    "unchanged": true
+  },
+  {
+    "instance_id": "hard_storage_infeasible",
+    "unchanged": true
+  },
+  {
+    "instance_id": "plan_FIXED",
+    "unchanged": true
+  },
+  {
+    "instance_id": "plan_UPPER",
+    "unchanged": true
+  },
+  {
+    "instance_id": "legal_JIT",
+    "unchanged": true
+  },
+  {
+    "instance_id": "nonzero_exposure",
+    "unchanged": true
+  },
+  {
+    "instance_id": "pipeline_cost",
+    "unchanged": true
+  },
+  {
+    "instance_id": "zero_budget",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T1_star",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T2_integer_triangle",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T3_flip_left",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T3_flip_right",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T3_shared_mask",
+    "unchanged": true
+  },
+  {
+    "instance_id": "T3_third_cap",
+    "unchanged": true
+  },
+  {
+    "instance_id": "B0_map_Cell",
+    "unchanged": true
+  },
+  {
+    "instance_id": "B0_map_T1",
+    "unchanged": true
+  },
+  {
+    "instance_id": "B0_map_OEM",
+    "unchanged": true
+  },
+  {
+    "instance_id": "L3_T1",
+    "unchanged": true
+  },
+  {
+    "instance_id": "L3_OEM",
+    "unchanged": true
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "tests_verified_from_original_XML_and_log": 208,
+  "tests_rerun_this_stage": 0,
+  "test_nodes_unique": true,
+  "test_skips": 0,
+  "test_failures": 0,
+  "independent35_recomputed": true,
+  "original_manifest193_checked": true,
+  "remediation_manifest71_checked": true,
+  "Gate1_manifest254_checked": true,
+  "tasks": [
+    {
+      "instance_id": "no_risk",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    },
+    {
+      "instance_id": "multilevel",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    },
+    {
+      "instance_id": "shared_component",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    },
+    {
+      "instance_id": "multi_input_output",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    },
+    {
+      "instance_id": "window_0",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 5
+    },
+    {
+      "instance_id": "window_1",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 5
+    },
+    {
+      "instance_id": "T1_base",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 9
+    },
+    {
+      "instance_id": "BTO_release",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    },
+    {
+      "instance_id": "locked_release",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 5
+    },
+    {
+      "instance_id": "hard_storage_infeasible",
+      "result_status": "ROBUST_INFEASIBLE",
+      "independent_answer_match": true,
+      "call_count": 1
+    },
+    {
+      "instance_id": "plan_FIXED",
+      "result_status": "ROBUST_INFEASIBLE",
+      "independent_answer_match": true,
+      "call_count": 1
+    },
+    {
+      "instance_id": "plan_UPPER",
+      "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+      "independent_answer_match": true,
+      "call_count": 3
+    }
+  ],
+  "call_status_counts": {
+    "OPTIMAL": 42,
+    "INFEASIBLE": 2
+  },
+  "calls": 44,
+  "logs_optimize_blocks": 44,
+  "exact_Q_claims": false,
+  "information_structure_scope": "shared PRE; scenario POST; terminal membership fixed; full PRE Q excluded",
+  "original213_calls": 213,
+  "remaining_original_calls": 169,
+  "remaining_instances": 23,
+  "Gate1_authorization_closed": true,
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "protocol_sha256": "adffa8d393783ae72880ec55306fb260c3027b73e02f54395e154ba182aa1dbd",
+  "GUROBI_INITIALIZATIONS_ADDED": 0,
+  "OPTIMIZE_CALLS_ADDED": 0,
+  "ML_FITS": 0
+}

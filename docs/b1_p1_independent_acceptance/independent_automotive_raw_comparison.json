@@ -1,0 +1,23 @@
+{
+  "status": "PASS_INDEPENDENT_RAW_COMPARISON",
+  "source_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "sheets": 12,
+  "nodes": 12,
+  "arcs": 11,
+  "nonVIN_materials": 49,
+  "VIN_orders": 28000,
+  "conditional_groups": 1286,
+  "recipe_checks": 1377,
+  "normal_inventory_rows": 82,
+  "historical_rows": 117,
+  "capacity_rows": 154,
+  "raw_BOM_rows": 87059,
+  "shared_bottom_inputs_feeding_multiple_nonVIN_assemblies": 0,
+  "structural_BOM_DAG": true,
+  "max_BOM_depth_edges": 2,
+  "BTO_release_missing": true,
+  "plan_interpretation_unresolved": true,
+  "complete_solvable_automotive_instance": false,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0
+}

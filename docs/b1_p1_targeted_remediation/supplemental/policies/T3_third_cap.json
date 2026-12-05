@@ -1,0 +1,27 @@
+{
+  "contract": "B1-P1-R1-FULL-PRE",
+  "source_instance_sha256": "3b7ceccd777f1c1a958aed37755eae1af871baed360436c7202a9f1260dfe273",
+  "first_stage_formulation_sha256": "3aab9f32d8ae7cecd73bea2aa1d03a7ee846e906c6c939e69a057cb67bebf4ee",
+  "decisions": {
+    "q|PRE||purchase|0": 3,
+    "q|PRE||preA|0": 0,
+    "q|PRE||preB|0": 2,
+    "J|C|2": 3,
+    "J|C|3": 3,
+    "J|A|4": 0,
+    "J|C|5": 1,
+    "J|B|6": 2,
+    "X|C": 1,
+    "X|A": 0,
+    "X|B": 2,
+    "X|carA": 0,
+    "X|carB": 0
+  },
+  "source_identity": {
+    "type": "FROZEN_HAND_VERIFIED_PRE_TRACE_NOT_SOLVER_LABEL",
+    "path": "docs/b1_p1_prototype/witnesses/T3_third_cap.json",
+    "sha256": "0a4e9339cdb30697ad218654d38a315292ae4f9d40155d759b37f7f9e5f03b24"
+  },
+  "policy_is_not_a_Q_certificate": true,
+  "policy_id": "da2ff2aadc1bac1a7999b3aae6bb272f55fdb191a3521b39165e631d9d15f1f8"
+}

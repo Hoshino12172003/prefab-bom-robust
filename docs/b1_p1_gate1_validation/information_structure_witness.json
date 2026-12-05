@@ -1,0 +1,36 @@
+{
+  "instance_id": "T1_base",
+  "PRE": {
+    "q|PRE||purchase|0": 2,
+    "q|PRE||preA|0": 1,
+    "q|PRE||preB|0": 0,
+    "J|C|2": 2,
+    "J|C|3": 1,
+    "J|A|4": 1,
+    "J|C|5": 1,
+    "J|B|6": 0,
+    "X|C": 1,
+    "X|A": 1,
+    "X|B": 0,
+    "X|carA": 0,
+    "X|carB": 0
+  },
+  "POST_positive_flows": {
+    "q|POST|R1|finalA|1": 1,
+    "q|POST|R2|postB|1": 1,
+    "q|POST|R2|finalB|1": 1
+  },
+  "scenario_achieved_services": {
+    "R1": {
+      "value": "1",
+      "value_source": "ROBUST_SOLUTION_ACHIEVED_SERVICE_NOT_EXACT_Q"
+    },
+    "R2": {
+      "value": "1",
+      "value_source": "ROBUST_SOLUTION_ACHIEVED_SERVICE_NOT_EXACT_Q"
+    }
+  },
+  "value_source": "ACHIEVED_NOT_EXACT_Q",
+  "fixed_terminal_input_Gate1_instances": 0,
+  "fixed_full_PRE_Q_queries_executed": 0
+}

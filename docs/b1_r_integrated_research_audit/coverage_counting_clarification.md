@@ -1,0 +1,7 @@
+# 来源与校准计数补充审查
+
+139是定义族数，172,819是原文件非ID数值单元（含日期），不是同一分母。55/139是逐定义族具有本地原件SHA链的来源覆盖，52/139为已有值/派生族填充，两者不能称为已校准比例。
+
+C分支JSON的case_numeric_assignment_families=0和complete_case_calibration_coverage=0按其报告表示尚未形成完整、可运行且参数口径闭合的真实B1实例。它们没有提供139个族逐一判为CALIBRATED的认证分子。因此综合判定将PARAMETER_CALIBRATION_COVERAGE保留NULL，并说明尚未测得该比例；不把整例未完成伪装为有意义的逐参数0%。原始订单、网络、BOM等可用字段仍按来源证据保留。
+
+这项计数澄清不改变原始数据、139行来源表、C线关键缺口或BLOCK结论。

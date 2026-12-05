@@ -1,0 +1,18 @@
+{
+  "execution_authorized": false,
+  "authorization_issued": false,
+  "stage": "GATE_2_CORE",
+  "status": "NOT_ACTIVATED_FROZEN_EXECUTOR_UNSUPPORTED",
+  "user_conditional_permission_received": true,
+  "Gate1_independent_acceptance_passed": true,
+  "max_new_optimize_calls": 169,
+  "planned_instances": 23,
+  "actual_optimize_calls": 0,
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "original_call_manifest_sha256": "fe75e4d7af506d543e343bad4bcb1df0e83c3c5c0814b573ae507b84e73c94c7",
+  "remaining_task_manifest_sha256": "28c6d494f26fe1c67cbadb2d323284b3dbc7604a3626392221848e8d93be57d9",
+  "executable_stage_protocol_sha256": null,
+  "reason": "No existing authorized execution entry accepts Gate2 without changing/bypassing frozen code",
+  "Gate1_authorization_reopened": false,
+  "permission_transferred_to_T3": false
+}

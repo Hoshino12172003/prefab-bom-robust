@@ -1,0 +1,19 @@
+{
+  "status": "PASS_STATIC_DEVELOPMENT_DELIVERY",
+  "no_solver_tests": 170,
+  "small_models": 35,
+  "model_identity_and_scaling": "PASS",
+  "history_protection": {
+    "checked": 20884,
+    "changed": [],
+    "passed": true
+  },
+  "authorization": false,
+  "Gurobi_initializations": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0,
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "committed_snapshot": false,
+  "code_sha256": "d1a7d6bdf89a35d6cf92cedb1b23a73f72e429273e9245c0856d594fd13d0278"
+}

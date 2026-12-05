@@ -1,0 +1,35 @@
+{
+  "orders": {
+    "L3": {
+      "o": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 0,
+        "backlog": {
+          "1": 0,
+          "2": 0
+        }
+      }
+    }
+  },
+  "pre_pipeline_batches": {
+    "prepare": {
+      "-1": 0,
+      "0": 0
+    },
+    "pretransport": {
+      "-1": 1,
+      "0": 0
+    }
+  },
+  "post_terminal_pipeline": {
+    "L3": {
+      "new_batches_by_activity": {
+        "transport": 0,
+        "final": 0
+      },
+      "historical_lot_ids": []
+    }
+  }
+}

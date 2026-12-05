@@ -1,0 +1,36 @@
+﻿instance_id,service,cost,status,independent_match,terminal_ranges,terminal_optimal_policy_count,whole_PRE_trajectory_uniqueness
+no_risk,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+multilevel,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+shared_component,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+multi_input_output,2,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+window_0,0,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [0, 0]}",1,
+window_1,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,
+T1_base,1,4,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [1, 1], ""B"": [0, 0], ""C"": [1, 1]}",1,
+BTO_release,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+locked_release,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,
+hard_storage_infeasible,,,ROBUST_INFEASIBLE,True,null,,
+plan_FIXED,,,ROBUST_INFEASIBLE,True,null,,
+plan_UPPER,0,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,
+window_2,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,NOT_ASSERTED
+T1_piecewise,3,8,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [3, 3], ""B"": [2, 2], ""C"": [1, 1]}",1,NOT_ASSERTED
+T1_equal_cost_multiopt,2,8,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [2, 2], ""B"": [0, 2], ""C"": [0, 2]}",3,NOT_ASSERTED
+T1_budget_only,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [1, 1], ""B"": [0, 0], ""C"": [1, 1]}",1,NOT_ASSERTED
+T1_capacity_only,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [1, 1], ""B"": [0, 0], ""C"": [1, 1]}",1,NOT_ASSERTED
+T1_joint_resources,2,5,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [2, 2], ""B"": [1, 1], ""C"": [1, 1]}",1,NOT_ASSERTED
+T1_general_resource_interval,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [1, 1], ""B"": [0, 0], ""C"": [1, 1]}",1,NOT_ASSERTED
+history,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,NOT_ASSERTED
+legal_JIT,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,NOT_ASSERTED
+nonzero_exposure,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,NOT_ASSERTED
+pipeline_cost,1,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [1, 1]}",1,NOT_ASSERTED
+zero_budget,0,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""raw"": [0, 0]}",1,NOT_ASSERTED
+T1_star,1,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [1, 1], ""B"": [0, 0], ""C"": [1, 1], ""D"": [0, 0]}",1,NOT_ASSERTED
+T2_integer_triangle,1,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,{},1,NOT_ASSERTED
+T3_flip_left,2,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [0, 0], ""B"": [2, 2], ""C"": [1, 1]}",1,NOT_ASSERTED
+T3_flip_right,2,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [2, 2], ""B"": [0, 0], ""C"": [1, 1]}",1,NOT_ASSERTED
+T3_shared_mask,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [0, 0], ""B"": [0, 0], ""C"": [1, 1]}",1,NOT_ASSERTED
+T3_third_cap,2,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""A"": [0, 0], ""B"": [2, 2], ""C"": [1, 1]}",1,NOT_ASSERTED
+B0_map_Cell,1,1,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""c1"": [10, 10], ""c2"": [6, 6], ""c3"": [4, 4]}",1,NOT_ASSERTED
+B0_map_T1,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""T"": [1, 1]}",1,NOT_ASSERTED
+B0_map_OEM,1,3,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""O"": [1, 1]}",1,NOT_ASSERTED
+L3_T1,0,0,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""T"": [0, 0]}",1,NOT_ASSERTED
+L3_OEM,1,2,LEXICOGRAPHIC_OPTIMAL_CERTIFIED,True,"{""O"": [1, 1]}",1,NOT_ASSERTED

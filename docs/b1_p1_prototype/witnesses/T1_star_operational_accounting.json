@@ -1,0 +1,140 @@
+{
+  "orders": {
+    "only_A": {
+      "A": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      },
+      "B": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      },
+      "D": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      }
+    },
+    "only_B": {
+      "A": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      },
+      "B": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      },
+      "D": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      }
+    },
+    "only_D": {
+      "A": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      },
+      "B": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 2,
+        "backlog": {
+          "1": 2
+        }
+      },
+      "D": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      }
+    }
+  },
+  "pre_pipeline_batches": {
+    "purchase": {
+      "0": 0
+    },
+    "preA": {
+      "0": 0
+    },
+    "preB": {
+      "0": 0
+    },
+    "preD": {
+      "0": 0
+    }
+  },
+  "post_terminal_pipeline": {
+    "only_A": {
+      "new_batches_by_activity": {
+        "postA": 0,
+        "finalA": 0,
+        "postB": 0,
+        "finalB": 0,
+        "postD": 0,
+        "finalD": 0
+      },
+      "historical_lot_ids": []
+    },
+    "only_B": {
+      "new_batches_by_activity": {
+        "postA": 0,
+        "finalA": 0,
+        "postB": 0,
+        "finalB": 0,
+        "postD": 0,
+        "finalD": 0
+      },
+      "historical_lot_ids": []
+    },
+    "only_D": {
+      "new_batches_by_activity": {
+        "postA": 0,
+        "finalA": 0,
+        "postB": 0,
+        "finalB": 0,
+        "postD": 0,
+        "finalD": 0
+      },
+      "historical_lot_ids": []
+    }
+  }
+}

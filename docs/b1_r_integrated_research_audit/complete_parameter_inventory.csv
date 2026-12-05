@@ -1,0 +1,140 @@
+﻿parameter_id,name,category,grade,has_numeric_case_value,definition_source
+RAW_products_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_products_group_g,group_g,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_products_transportation_size_s,transportation_size_s,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_nodes_node_n,node_n,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_nodes_inflow_node_n,node_n,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_nodes_inflow_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_arcs_starting_node_i,starting_node_i,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_arcs_ending_node_j,ending_node_j,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_arcs_process_lead_time_l_ij,process_lead_time_l_ij,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_arcs_group_g,group_g,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_capacity_at_arc_starting_node_i,starting_node_i,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_capacity_at_arc_ending_node_j,ending_node_j,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_capacity_at_arc_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_capacity_at_arc_capacity_c_ijt,capacity_c_ijt,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_product_per_arc_starting_node_i,starting_node_i,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_product_per_arc_ending_node_j,ending_node_j,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_product_per_arc_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_product_per_arc_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_product_per_arc_planned_flow,planned_flow,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_group_per_arc_starting_node_i,starting_node_i,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_group_per_arc_ending_node_j,ending_node_j,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_group_per_arc_group_g,group_g,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_group_per_arc_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_max_flow_group_per_arc_planned_flow,planned_flow,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_node_n,node_n,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_input_product_group_x,input_product_group_x,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_output_product_group_y,output_product_group_y,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_input_quantity_in_nxy,input_quantity_in_nxy,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_output_quantity_out_nxy,output_quantity_out_nxy,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_alpha_nxy,alpha_nxy,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_operations_beta_nxy,beta_nxy,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_BOM_mother,mother,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_BOM_child,child,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_BOM_individual_input_quantity_q_mc,individual_input_quantity_q_mc,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_demands_node_n,node_n,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_demands_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_demands_demand_d_npt,demand_d_npt,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_demands_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_node_n,node_n,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_initial_inventory_I_np0,initial_inventory_I_np0,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_safety_stock,safety_stock,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_max_inventory,max_inventory,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_inventories_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_flows_starting_node_i,starting_node_i,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_flows_ending_node_j,ending_node_j,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_flows_product_p,product_p,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_flows_period_t,period_t,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+RAW_initial_flows_initial_flow,initial_flow,PHYSICAL_SOURCE_FIELD,A,True,src/prefab_b1_p1/schema.py
+MODEL_d_schema_version,d.schema_version,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_id,d.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_scope,d.scope,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_W,d.W,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_H,d.H,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_budget,d.budget,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_order_mode,d.order_mode,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_plan_mode,d.plan_mode,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_cost_accounting,d.cost_accounting,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_qualification_source,d.qualification_source,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_parameter_evidence,d.parameter_evidence,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_zero_event_order,d.zero_event_order,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_nodes,d.nodes,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_states,d.states,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_activities,d.activities,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_orders,d.orders,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_resources,d.resources,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_plans,d.plans,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_history,d.history,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_d_scenarios,d.scenarios,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:67
+MODEL_n_id,n.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:85
+MODEL_n_pre_capacity,n.pre_capacity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:85
+MODEL_n_capacity,n.capacity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:85
+MODEL_s_id,s.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_node,s.node,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_material,s.material,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_unit,s.unit,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_volume,s.volume,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_initial,s.initial,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_terminal,s.terminal,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_locked,s.locked,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_holding_cost,s.holding_cost,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_bound,s.bound,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_pre_capacity,s.pre_capacity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_s_capacity,s.capacity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:89
+MODEL_r_id,r.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_unit,r.unit,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_interface,r.interface,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_pre,r.pre,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_total_pre,r.total_pre,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_post,r.post,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_r_past_occupation,r.past_occupation,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:104
+MODEL_a_id,a.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_phase,a.phase,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_kind,a.kind,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_inputs,a.inputs,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_outputs,a.outputs,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_lead,a.lead,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_cost,a.cost,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_pipeline_cost,a.pipeline_cost,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_resources,a.resources,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_order,a.order,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_a_max_batch,a.max_batch,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:119
+MODEL_o_id,o.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_o_state,o.state,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_o_demand,o.demand,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_o_release,o.release,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_o_due,o.due,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_o_weight,o.weight,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:177
+MODEL_lot_id,lot.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_state,lot.state,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_quantity,lot.quantity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_dispatch,lot.dispatch,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_arrival,lot.arrival,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_in_initial,lot.in_initial,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_lot_occupation,lot.occupation,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:189
+MODEL_omega_id,omega.id,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:208
+MODEL_omega_capacity,omega.capacity,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:208
+MODEL_omega_history_delay,omega.history_delay,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:208
+MODEL_omega_release,omega.release,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:208
+MODEL_p_day,p.day,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:229
+MODEL_p_amount,p.amount,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:229
+MODEL_p_activities,p.activities,MODEL_INPUT_SCHEMA,BLOCK,False,src/prefab_b1_p1/schema.py:229
+KIT,complete_battery_kit_BOM,PHYSICAL_DERIVED,D,True,src/prefab_b1_p1/schema.py
+BEV_DEMAND,BEV demand,PHYSICAL_DERIVED,D,True,src/prefab_b1_p1/schema.py
+BEV_GROUPS,conditional BEV aggregation,PHYSICAL_DERIVED,D,True,src/prefab_b1_p1/schema.py
+LABOR23,BatPaC labor assumption,ECONOMIC_PROXY,C,False,src/prefab_b1_p1/schema.py
+HOLD_RATE,inventory holding rate,ECONOMIC,BLOCK,False,src/prefab_b1_p1/schema.py
+W,preparation window,DESIGN,E,False,src/prefab_b1_p1/schema.py
+C_PRE,dedicated preparation production quota,DESIGN,E,False,src/prefab_b1_p1/schema.py
+F_PRE,dedicated preparation transport quota,DESIGN,E,False,src/prefab_b1_p1/schema.py
+ALPHA,incremental processing ratio,ECONOMIC_DESIGN,E,False,src/prefab_b1_p1/schema.py
+BETA,incremental transport ratio,ECONOMIC_DESIGN,E,False,src/prefab_b1_p1/schema.py
+BUDGET,preparation monetary budget,ECONOMIC,BLOCK,False,src/prefab_b1_p1/schema.py
+GAMMA,risk combination budget,RISK_DESIGN,E,False,src/prefab_b1_p1/schema.py
+DELTA,service relaxation,PREFERENCE,E,False,src/prefab_b1_p1/schema.py
+EPSILON,cost relaxation,PREFERENCE,E,False,src/prefab_b1_p1/schema.py
+L1,supply shortfall severity,RISK,BLOCK,False,src/prefab_b1_p1/schema.py
+L2,plant closure stress anchor,RISK_PROXY,B,False,src/prefab_b1_p1/schema.py
+L3,ocean capacity estimate stress anchor,RISK_PROXY,B,False,src/prefab_b1_p1/schema.py

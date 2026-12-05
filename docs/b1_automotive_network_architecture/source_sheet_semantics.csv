@@ -1,0 +1,6 @@
+﻿sheet,rows,headers,interpretation
+initial_inventories,82,"['node_n', 'product_p', 'initial_inventory_I_np0', 'safety_stock', 'max_inventory', 'period_t']",RAW_RECORDS;eligibility is not an available supply volume
+initial_flows,117,"['starting_node_i', 'ending_node_j', 'product_p', 'period_t', 'initial_flow']",RAW_RECORDS;eligibility is not an available supply volume
+max_flow_product_per_arc,365,"['starting_node_i', 'ending_node_j', 'product_p', 'period_t', 'planned_flow']",OBSERVED_DATA;planned_flow semantic reconciliation with paperEq17 required
+max_flow_group_per_arc,20,"['starting_node_i', 'ending_node_j', 'group_g', 'period_t', 'planned_flow']",OBSERVED_DATA;planned_flow semantic reconciliation with paperEq17 required
+nodes_inflow,44,"['node_n', 'product_p']",RAW_RECORDS;eligibility is not an available supply volume

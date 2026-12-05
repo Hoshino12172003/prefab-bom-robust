@@ -1,0 +1,28 @@
+{
+  "orders": {
+    "NR": {
+      "o": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      }
+    }
+  },
+  "pre_pipeline_batches": {
+    "purchase": {
+      "0": 0
+    }
+  },
+  "post_terminal_pipeline": {
+    "NR": {
+      "new_batches_by_activity": {
+        "assemble": 0
+      },
+      "historical_lot_ids": []
+    }
+  }
+}

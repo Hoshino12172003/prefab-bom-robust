@@ -1,0 +1,25 @@
+{
+  "test_count": 30,
+  "failures": 0,
+  "errors": 0,
+  "finite_checks": {
+    "T1_base_target_checks": 10080,
+    "T1_budget_inverse_checks": 69888,
+    "T1_general_resource_target_checks": 25200,
+    "T1_star_target_checks": 3024,
+    "T3_network_policy_capacity_checks": 6400
+  },
+  "scope": "SYNTHETIC_PROOF_VERIFICATION_ONLY_NOT_FORMAL_EXPERIMENT",
+  "proof_status": "FINITE_CHECKS_DO_NOT_REPLACE_DOCUMENTED_PROOFS",
+  "new_Gurobi_initializations": 0,
+  "new_optimize_calls": 0,
+  "formal_solver_implemented": false,
+  "ML_fits": 0,
+  "old_formula_groups": 39,
+  "refined_formula_groups": 39,
+  "math_delimiters": "PASS",
+  "protected_files": 20839,
+  "changed_existing_files": 0,
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "seconds": 267.922
+}

@@ -1,0 +1,143 @@
+{
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "hard_storage_infeasible",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 0,
+    "H": 1,
+    "budget": 20,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Synthetic explicit state/activity qualification table",
+    "zero_event_order": {
+      "PRE": [],
+      "POST": [
+        "assemble"
+      ]
+    },
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "item"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "batch/day or dedicated batch quota"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "normalized reference kit cost"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "dimensionless cumulative fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:hard_storage_infeasible",
+        "unit": "complete vehicle"
+      }
+    },
+    "nodes": [
+      {
+        "id": "N",
+        "pre_capacity": 100000,
+        "capacity": 100000
+      }
+    ],
+    "states": [
+      {
+        "id": "raw",
+        "node": "N",
+        "material": "raw",
+        "unit": "item",
+        "volume": 1,
+        "initial": 1,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 0
+      },
+      {
+        "id": "car",
+        "node": "N",
+        "material": "car",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      }
+    ],
+    "activities": [
+      {
+        "id": "assemble",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "raw": 1
+        },
+        "outputs": {
+          "car": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "o",
+        "max_batch": 1
+      }
+    ],
+    "orders": [
+      {
+        "id": "o",
+        "state": "car",
+        "demand": 1,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "resources": [],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "NR",
+        "capacity": {},
+        "history_delay": {},
+        "release": {}
+      }
+    ]
+  },
+  "expected": {
+    "feasible": false,
+    "service": null,
+    "cost": null,
+    "reference_method": "HAND_CONTRADICTION",
+    "derivation": "reveal stock1 exceeds capacity0 before any recourse action",
+    "terminal_policies": null,
+    "terminal_ranges": null
+  }
+}

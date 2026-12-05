@@ -1,0 +1,1305 @@
+{
+  "variables": {
+    "q|PRE||purchase|0": {
+      "lb": 0,
+      "ub": "6",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "q|PRE||preA|0": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "q|PRE||preB|0": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "J|C|2": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "J|C|3": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "J|A|4": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "J|C|5": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "J|B|6": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "X|C": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "X|A": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "X|B": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "X|carA": {
+      "lb": 0,
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "X|carB": {
+      "lb": 0,
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "eta": {
+      "lb": 0,
+      "ub": "4",
+      "integer": true,
+      "stage": "MASTER"
+    },
+    "q|POST|R2|postA|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "POST"
+    },
+    "q|POST|R2|postB|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "POST"
+    },
+    "q|POST|R2|finalA|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "POST"
+    },
+    "q|POST|R2|finalB|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "POST"
+    },
+    "F|R2|C|1": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|A|2": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|C|3": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|B|4": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|A|5": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|carA|6": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|B|7": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|carB|8": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "y|R2|a|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|carA|9": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    },
+    "y|R2|b|1": {
+      "lb": 0,
+      "ub": "2",
+      "integer": true,
+      "stage": "R2"
+    },
+    "F|R2|carB|10": {
+      "lb": 0,
+      "ub": "10000",
+      "integer": true,
+      "stage": "R2"
+    }
+  },
+  "rows": [
+    {
+      "name": "resource|PRE||pre_process|0",
+      "expression": {
+        "terms": {
+          "q|PRE||preA|0": "1",
+          "q|PRE||preB|0": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|pre_process",
+      "expression": {
+        "terms": {
+          "q|PRE||preA|0": "1",
+          "q|PRE||preB|0": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||source|0",
+      "expression": {
+        "terms": {
+          "q|PRE||purchase|0": "1"
+        },
+        "constant": "-6"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|source",
+      "expression": {
+        "terms": {
+          "q|PRE||purchase|0": "1"
+        },
+        "constant": "-6"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||convA|0",
+      "expression": {
+        "terms": {},
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|convA",
+      "expression": {
+        "terms": {},
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||convB|0",
+      "expression": {
+        "terms": {},
+        "constant": "-1"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|convB",
+      "expression": {
+        "terms": {},
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||finishA|0",
+      "expression": {
+        "terms": {},
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|finishA",
+      "expression": {
+        "terms": {},
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||finishB|0",
+      "expression": {
+        "terms": {},
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|finishB",
+      "expression": {
+        "terms": {},
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|PRE||third|0",
+      "expression": {
+        "terms": {},
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "quota|third",
+      "expression": {
+        "terms": {},
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "pre_balance|C|2",
+      "expression": {
+        "terms": {
+          "J|C|2": "1",
+          "q|PRE||purchase|0": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|PRE||2|('N', 'C')",
+      "expression": {
+        "terms": {
+          "J|C|2": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|PRE||2|N",
+      "expression": {
+        "terms": {
+          "J|C|2": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "pre_balance|C|3",
+      "expression": {
+        "terms": {
+          "J|C|3": "1",
+          "J|C|2": "-1",
+          "q|PRE||preA|0": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|PRE||3|('N', 'C')",
+      "expression": {
+        "terms": {
+          "J|C|3": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|PRE||3|N",
+      "expression": {
+        "terms": {
+          "J|C|3": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "pre_balance|A|4",
+      "expression": {
+        "terms": {
+          "J|A|4": "1",
+          "q|PRE||preA|0": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|PRE||4|('N', 'A')",
+      "expression": {
+        "terms": {
+          "J|A|4": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|PRE||4|N",
+      "expression": {
+        "terms": {
+          "J|C|3": "1",
+          "J|A|4": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "pre_balance|C|5",
+      "expression": {
+        "terms": {
+          "J|C|5": "1",
+          "J|C|3": "-1",
+          "q|PRE||preB|0": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|PRE||5|('N', 'C')",
+      "expression": {
+        "terms": {
+          "J|C|5": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|PRE||5|N",
+      "expression": {
+        "terms": {
+          "J|C|5": "1",
+          "J|A|4": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "pre_balance|B|6",
+      "expression": {
+        "terms": {
+          "J|B|6": "1",
+          "q|PRE||preB|0": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|PRE||6|('N', 'B')",
+      "expression": {
+        "terms": {
+          "J|B|6": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|PRE||6|N",
+      "expression": {
+        "terms": {
+          "J|C|5": "1",
+          "J|A|4": "1",
+          "J|B|6": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "terminal|C",
+      "expression": {
+        "terms": {
+          "X|C": "1",
+          "J|C|5": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "terminal|A",
+      "expression": {
+        "terms": {
+          "X|A": "1",
+          "J|A|4": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "terminal|B",
+      "expression": {
+        "terms": {
+          "X|B": "1",
+          "J|B|6": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "terminal|carA",
+      "expression": {
+        "terms": {
+          "X|carA": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "terminal|carB",
+      "expression": {
+        "terms": {
+          "X|carB": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "budget",
+      "expression": {
+        "terms": {
+          "q|PRE||purchase|0": "1"
+        },
+        "constant": "-3"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|pre_process|1",
+      "expression": {
+        "terms": {},
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|source|1",
+      "expression": {
+        "terms": {},
+        "constant": "-6"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|convA|1",
+      "expression": {
+        "terms": {
+          "q|POST|R2|postA|1": "1"
+        },
+        "constant": "-1"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|convB|1",
+      "expression": {
+        "terms": {
+          "q|POST|R2|postB|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|finishA|1",
+      "expression": {
+        "terms": {
+          "q|POST|R2|finalA|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|finishB|1",
+      "expression": {
+        "terms": {
+          "q|POST|R2|finalB|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "resource|POST|R2|third|1",
+      "expression": {
+        "terms": {
+          "q|POST|R2|finalA|1": "1",
+          "q|POST|R2|finalB|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "stockcap|POST|R2|REVEAL|('N', 'C')",
+      "expression": {
+        "terms": {
+          "X|C": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "stockcap|POST|R2|REVEAL|('N', 'A')",
+      "expression": {
+        "terms": {
+          "X|A": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "stockcap|POST|R2|REVEAL|('N', 'B')",
+      "expression": {
+        "terms": {
+          "X|B": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "stockcap|POST|R2|REVEAL|('N', 'carA')",
+      "expression": {
+        "terms": {
+          "X|carA": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "stockcap|POST|R2|REVEAL|('N', 'carB')",
+      "expression": {
+        "terms": {
+          "X|carB": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|REVEAL|N",
+      "expression": {
+        "terms": {
+          "X|C": "1",
+          "X|A": "1",
+          "X|B": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|C|1",
+      "expression": {
+        "terms": {
+          "F|R2|C|1": "1",
+          "X|C": "-1",
+          "q|POST|R2|postA|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|1|('N', 'C')",
+      "expression": {
+        "terms": {
+          "F|R2|C|1": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|1|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|1": "1",
+          "X|A": "1",
+          "X|B": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|A|2",
+      "expression": {
+        "terms": {
+          "F|R2|A|2": "1",
+          "X|A": "-1",
+          "q|POST|R2|postA|1": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|2|('N', 'A')",
+      "expression": {
+        "terms": {
+          "F|R2|A|2": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|2|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|1": "1",
+          "F|R2|A|2": "1",
+          "X|B": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|C|3",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|C|1": "-1",
+          "q|POST|R2|postB|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|3|('N', 'C')",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|3|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|2": "1",
+          "X|B": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|B|4",
+      "expression": {
+        "terms": {
+          "F|R2|B|4": "1",
+          "X|B": "-1",
+          "q|POST|R2|postB|1": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|4|('N', 'B')",
+      "expression": {
+        "terms": {
+          "F|R2|B|4": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|4|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|2": "1",
+          "F|R2|B|4": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|A|5",
+      "expression": {
+        "terms": {
+          "F|R2|A|5": "1",
+          "F|R2|A|2": "-1",
+          "q|POST|R2|finalA|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|5|('N', 'A')",
+      "expression": {
+        "terms": {
+          "F|R2|A|5": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|5|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|4": "1",
+          "X|carA": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|carA|6",
+      "expression": {
+        "terms": {
+          "F|R2|carA|6": "1",
+          "X|carA": "-1",
+          "q|POST|R2|finalA|1": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|6|('N', 'carA')",
+      "expression": {
+        "terms": {
+          "F|R2|carA|6": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|6|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|4": "1",
+          "F|R2|carA|6": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|B|7",
+      "expression": {
+        "terms": {
+          "F|R2|B|7": "1",
+          "F|R2|B|4": "-1",
+          "q|POST|R2|finalB|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|7|('N', 'B')",
+      "expression": {
+        "terms": {
+          "F|R2|B|7": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|7|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|7": "1",
+          "F|R2|carA|6": "1",
+          "X|carB": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|carB|8",
+      "expression": {
+        "terms": {
+          "F|R2|carB|8": "1",
+          "X|carB": "-1",
+          "q|POST|R2|finalB|1": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|8|('N', 'carB')",
+      "expression": {
+        "terms": {
+          "F|R2|carB|8": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|8|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|7": "1",
+          "F|R2|carA|6": "1",
+          "F|R2|carB|8": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|carA|9",
+      "expression": {
+        "terms": {
+          "F|R2|carA|9": "1",
+          "F|R2|carA|6": "-1",
+          "y|R2|a|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|9|('N', 'carA')",
+      "expression": {
+        "terms": {
+          "F|R2|carA|9": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|9|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|7": "1",
+          "F|R2|carA|9": "1",
+          "F|R2|carB|8": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "post_balance|R2|carB|10",
+      "expression": {
+        "terms": {
+          "F|R2|carB|10": "1",
+          "F|R2|carB|8": "-1",
+          "y|R2|b|1": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "stockcap|POST|R2|10|('N', 'carB')",
+      "expression": {
+        "terms": {
+          "F|R2|carB|10": "1"
+        },
+        "constant": "-10000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "nodecap|POST|R2|10|N",
+      "expression": {
+        "terms": {
+          "F|R2|C|3": "1",
+          "F|R2|A|5": "1",
+          "F|R2|B|7": "1",
+          "F|R2|carA|9": "1",
+          "F|R2|carB|10": "1"
+        },
+        "constant": "-100000"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "demand|R2|a",
+      "expression": {
+        "terms": {
+          "y|R2|a|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "assembly_count|R2|a",
+      "expression": {
+        "terms": {
+          "q|POST|R2|finalA|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "demand|R2|b",
+      "expression": {
+        "terms": {
+          "y|R2|b|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "assembly_count|R2|b",
+      "expression": {
+        "terms": {
+          "q|POST|R2|finalB|1": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "worst_service|R2",
+      "expression": {
+        "terms": {
+          "eta": "1",
+          "y|R2|a|1": "-1",
+          "y|R2|b|1": "-1"
+        },
+        "constant": "0"
+      },
+      "sense": "<="
+    },
+    {
+      "name": "fixed_policy|C",
+      "expression": {
+        "terms": {
+          "X|C": "1"
+        },
+        "constant": "-1"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_policy|A",
+      "expression": {
+        "terms": {
+          "X|A": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_policy|B",
+      "expression": {
+        "terms": {
+          "X|B": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_policy|carA",
+      "expression": {
+        "terms": {
+          "X|carA": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_policy|carB",
+      "expression": {
+        "terms": {
+          "X|carB": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|q|PRE||purchase|0",
+      "expression": {
+        "terms": {
+          "q|PRE||purchase|0": "1"
+        },
+        "constant": "-3"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|q|PRE||preA|0",
+      "expression": {
+        "terms": {
+          "q|PRE||preA|0": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|q|PRE||preB|0",
+      "expression": {
+        "terms": {
+          "q|PRE||preB|0": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|J|C|2",
+      "expression": {
+        "terms": {
+          "J|C|2": "1"
+        },
+        "constant": "-3"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|J|C|3",
+      "expression": {
+        "terms": {
+          "J|C|3": "1"
+        },
+        "constant": "-3"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|J|A|4",
+      "expression": {
+        "terms": {
+          "J|A|4": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|J|C|5",
+      "expression": {
+        "terms": {
+          "J|C|5": "1"
+        },
+        "constant": "-1"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|J|B|6",
+      "expression": {
+        "terms": {
+          "J|B|6": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|X|C",
+      "expression": {
+        "terms": {
+          "X|C": "1"
+        },
+        "constant": "-1"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|X|A",
+      "expression": {
+        "terms": {
+          "X|A": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|X|B",
+      "expression": {
+        "terms": {
+          "X|B": "1"
+        },
+        "constant": "-2"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|X|carA",
+      "expression": {
+        "terms": {
+          "X|carA": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    },
+    {
+      "name": "fixed_pre|X|carB",
+      "expression": {
+        "terms": {
+          "X|carB": "1"
+        },
+        "constant": "0"
+      },
+      "sense": "="
+    }
+  ],
+  "objectives": [
+    {
+      "sense": "max",
+      "expression": {
+        "terms": {
+          "y|R2|a|1": "1",
+          "y|R2|b|1": "1"
+        },
+        "constant": "0"
+      }
+    }
+  ],
+  "metadata": {
+    "schema_version": "B1-P1-0.1",
+    "instance_id": "T3_third_cap",
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "execution_authorized": false,
+    "model": "FINITE_SCENARIO_DIRECT",
+    "statistics": {
+      "integer_variables": 30,
+      "constraints": 101,
+      "nonzeros": 172,
+      "first_stage_variables": 13
+    },
+    "terminal_columns": {
+      "C": "X|C",
+      "A": "X|A",
+      "B": "X|B",
+      "carA": "X|carA",
+      "carB": "X|carB"
+    },
+    "pre_events": 8,
+    "post_events": 12,
+    "finite_state_bound_proof": "GROSS_SUPPLY",
+    "primary_then_certified_secondary": true,
+    "fixed_policy": {
+      "C": 1,
+      "A": 0,
+      "B": 2,
+      "carA": 0,
+      "carB": 0
+    },
+    "purpose": "EXACT_Q_FIXED_FULL_PRE_SINGLE_SCENARIO",
+    "source_instance_sha256": "3b7ceccd777f1c1a958aed37755eae1af871baed360436c7202a9f1260dfe273",
+    "fixed_policy_id": "da2ff2aadc1bac1a7999b3aae6bb272f55fdb191a3521b39165e631d9d15f1f8",
+    "scenario_id": "R2",
+    "scenario_sha256": "575b202cebf616315964fdb0df3612be6a4f1602a174a37387fef8c7daf2c85e",
+    "service_value_source": "UNSOLVED_EXACT_Q_SPECIFICATION"
+  }
+}

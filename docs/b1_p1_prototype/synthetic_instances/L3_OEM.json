@@ -1,0 +1,251 @@
+{
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "L3_OEM",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 1,
+    "H": 2,
+    "budget": 20,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Synthetic explicit state/activity qualification table",
+    "zero_event_order": {
+      "PRE": [
+        "prepare"
+      ],
+      "POST": [
+        "final"
+      ]
+    },
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "item"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "batch/day or dedicated batch quota"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "normalized reference kit cost"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "dimensionless cumulative fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:L3_OEM",
+        "unit": "complete vehicle"
+      }
+    },
+    "nodes": [
+      {
+        "id": "OEM",
+        "pre_capacity": 100000,
+        "capacity": 100000
+      },
+      {
+        "id": "T1",
+        "pre_capacity": 100000,
+        "capacity": 100000
+      }
+    ],
+    "states": [
+      {
+        "id": "T",
+        "node": "T1",
+        "material": "Pack",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "O",
+        "node": "OEM",
+        "material": "Pack",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "car",
+        "node": "OEM",
+        "material": "car",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      }
+    ],
+    "activities": [
+      {
+        "id": "prepare",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "T": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "pretransport",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "T": 1
+        },
+        "outputs": {
+          "O": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "transport",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "T": 1
+        },
+        "outputs": {
+          "O": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "transport": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "final",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "O": 1
+        },
+        "outputs": {
+          "car": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "o",
+        "max_batch": 1
+      }
+    ],
+    "orders": [
+      {
+        "id": "o",
+        "state": "car",
+        "demand": 1,
+        "release": 1,
+        "due": 2,
+        "weight": 1
+      }
+    ],
+    "resources": [
+      {
+        "id": "transport",
+        "unit": "batch/day",
+        "interface": "D",
+        "pre": {
+          "-1": 1,
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1,
+          "2": 1
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0
+        }
+      }
+    ],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "L3",
+        "capacity": {
+          "transport": {
+            "1": 0,
+            "2": 0
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ]
+  },
+  "expected": {
+    "feasible": true,
+    "service": 1,
+    "cost": 2,
+    "reference_method": "HAND_CALCULATION",
+    "derivation": "synthetic qualified Pack purchase at T1; OEM stock requires one-day pretransport; post departure capacity0",
+    "terminal_policies": [
+      {
+        "O": 1
+      }
+    ],
+    "terminal_ranges": {
+      "O": [
+        1,
+        1
+      ]
+    },
+    "range_justification": "Independent endpoint enumeration for T1; fixed terminal constraints for T3; otherwise positive incremental cost, source bounds and hand resource/demand proof in derivation. Timing schedules are not claimed unique."
+  }
+}

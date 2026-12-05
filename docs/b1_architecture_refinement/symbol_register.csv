@@ -1,0 +1,50 @@
+﻿scope,symbol,meaning,domain_units,conditions
+B1R_AND_UR,"N,M",物理节点、物料,有限集合,原网络、products
+B1R_AND_UR,"S,n(s),m(s),C_phys",资格状态及物理节点/SKU映射、同物理组集合,有限集合/映射,BTO可带订单标签；物理上界跨标签共享
+B1R_AND_UR,"G,L,l=(s,g)",保护批次属性及合法状态-批次对,有限集合,事前资格/归属数据
+B1R_AND_UR,L_B,允许终端保护的状态-批次集合,L的子集,未许可X=0
+B1R_AND_UR,zeta_l,保护批次锁定资格,0或1，固定参数,不允许优化器任意拆分
+B1R_AND_UR,"A-,A+",准备/追索合格活动a,有限集合,完整BOM生产、运输、采购；最终活动可带订单标记
+B1R_AND_UR,"b-_{la},b+_{la}",准备活动投入/产出,物料单位/批，非负整数,固定类转换；无免费重标签
+B1R_AND_UR,"b-_{sa},b+_{sa}",追索活动投入/产出,物料单位/批，非负整数,自由库存资格完整
+B1R_AND_UR,ell_a,固定到合格产出提前期,非负整数日,零lead使用子事件DAG
+B1R_AND_UR,"D-,D+,W,H,t,d",准备/追索日集合、准备窗口、追索期末及日索引,整数日,tau位于两个资源期之间，post从1开始
+B1R_AND_UR,"E-,E+,E_t,e,j",阶段事件、同日子事件及启动事件索引,有限有序集合,e为物料流事件，不是风险事件nu
+B1R_AND_UR,"theta_e,kappa(a,e),rank",事件时钟、完成事件及拓扑次序,日、事件索引,完成不早于开始；固定lead取等号
+B1R_AND_UR,"Q-,Q+",合法活动-启动事件对,有限索引集合,pre全部完成；post可有期末管道
+B1R_AND_UR,"h,k^{-/+}_{ha,j}",资源及时间占用核,资源单位/批,支持外为0，所有同日事件统一求和
+B1R_AND_UR,"C-_{ht},C+_{ht}(omega),O^N_{ht}(omega)",准备/追索逐日毛能力、已启动正常任务固定占用,资源单位/日,新作业可用C+减O；输入若已净扣不得再扣
+B1R_AND_UR,"bar k-_{ha},bar C-_h",总配额用量系数及资源总量,资源单位/批；资源单位,与逐日能力独立声明
+B1R_AND_UR,"U^-_{se},V^-_{ne}",准备物料上界、共同净/专用库容,物料单位；体积等统一库容单位,缺失数值不补0或无穷
+B1R_AND_UR,"U_{c0},V_{n0},U_{ce},V_{ne}",tau及追索物理SKU组/共同库容,同上,可用与锁定、不同订单标签总量共同计入
+B1R_AND_UR,v_s,物料共享库容换算,库容单位/物料单位,source运输size=0不能替代
+B1R_AND_UR,"q^-_{ae},J_{le},X_l",准备活动量、节点批次库存、终端库存,非负整数；批/物料单位,第一阶段一份
+B1R_AND_UR,"X_l^L,X_l^F",固定锁定/自由归属数量,物料单位，派生整数,由zeta和X决定
+B1R_AND_UR,"H_l,Z^-_{ae},P^{-/+}_{a,e}",节点暴露、管道暴露、未完成批次,物料单位日；批日；批,P+还带omega索引；无双重节点计量
+B1R_AND_UR,"c^u_a,c^p_a,c^f_a",取得、加工增量、运输单位费用,货币或标准化费用/批,未知与不适用结构零分开
+B1R_AND_UR,"h_l,g_a",节点持有率、管道机会费用率,费用/(物料单位日)；费用/(批日),成本本金不得再付一次
+B1R_AND_UR,"C_prep,B",同口径准备费用及预算,货币/标准化费用,不自动等于企业预算
+B1R_AND_UR,"rho_{lt}(omega),K_{lt},R_{le},L_{le}",累计合格比例、已释放、增量释放、未释放,比例；物料单位,后三者还带omega/X依赖
+B1R_AND_UR,"N_s,H^N_{se}(omega)",tau已合格正常库存、历史到达,物料单位,正常账与准备账不重复
+B1R_AND_UR,"q+_{ae omega},F_{se omega}",风险后活动与可用库存,非负整数，批/物料单位,管道与锁定不在F中
+B1R_AND_UR,"O,o,D_o,r_o,d_o,w_o",订单类、数量、release、due、服务权重,有限集合；辆；日；无量纲,默认w=1
+B1R_AND_UR,"C（calligraphic）,a^o,s_o,u_{aoe omega}",最终配方-订单兼容、带类活动/成车状态/批次,合格集合；活动；状态；非负整数,BTO开工release约束；每批一辆
+B1R_AND_UR,"chi_{so},y_{oe omega}",成车提取系数与交付,物料单位/辆；整数辆,不再扣第二次组件BOM
+B1R_AND_UR,"S_omega,B_{ot omega},Late,Unmet",按期服务、积压、迟交、期末未交,辆或加权辆；整数辆,B_ot非经济预算B
+B1R_AND_UR,"mu_{ja},bar f_{jt},PLAN",计划行计量、给定流量和固定/上界模式,流量单位/批；流量单位；枚举,j在此为计划行索引，局部作用域
+B1R_AND_UR,"ell（script）,v_ell,t^0_ell,s_ell",唯一历史批次、数量、发运日、到达状态,ID；物料单位；日；状态,不与提前期ell_a混淆
+B1R_AND_UR,"Delta_ell,t_tilde_ell",历史批次延迟和实际到达日,非负整数日；日,只选tau时在途批次
+B1R_AND_UR,"p,P-,P_R,xi",完整准备轨迹、其可行域、鲁棒可行域、批次终端向量,轨迹；集合；集合；整数向量,xi不含丢失的管道/未来资源；必要时须增广
+B1R_AND_UR,"Y(xi,omega),Q(xi,omega)",完整追索可行域及最大服务,集合；服务量或负无穷,空域不是0服务
+B1R_AND_UR,"eta,V*,C*,P*,X_lower,X_upper",服务变量、一级值、二级费用、最优轨迹集、物理库存范围,服务；服务；费用；集合；物料单位,先认证一级，再二级，无epsilon
+B1R_AND_UR,phi(xi),形成xi的最低准备费用,费用或正无穷,终端代替轨迹需保留该函数
+B1R_AND_UR,"nu,R,R_k,k(nu),z_nu",风险事件、选项集、源事件子集、源、激活变量,有限集合；0/1,nu区别于物料事件e
+B1R_AND_UR,"M_{hk},iota^I_nu",共同源-资源关联、接口开关,"[0,1]；固定0/1",I=S/P/D/H/L；原数值矩阵尚未冻结
+B1R_AND_UR,"a_nu,d_nu,s_nu,u_nu,delta_nu(t)",风险onset、duration、severity、recovery、损害,"日；日；[0,1]",全部为事前输入，不从Q反选
+B1R_AND_UR,"A z<=b,varpi,Gamma,Z",事件相容行、权重、可选组合预算、事件集,相容约束；声明单位,不是概率，不修改B0 Gamma
+B1R_AND_UR,"lambda^I_{ht},C^S,C^P,C^D",各接口可用比例与供给/生产/发运能力,"[0,1]；资源单位/日",同源同z；max损害规则
+B1R_AND_UR,"L^H_{ell nu},D^H_{ell nu},T^N_ell,vartheta_{h ell},O^{N,other}",历史lag幅度/lag/名义暴露、持续资源系数、其它固定占用,日；日；日集合；资源/物料单位；资源单位,仅声明持续占用时适用；吞吐型历史启动不重扣
+B1R_AND_UR,"L^L_{lj nu},D^L_{lj nu},r_{lj}(z),psi_l(t,z),rho_l^0",合格lag幅度、合格lag、单调完成日、已到释放索引、名义累计,日；日；日；索引；比例,固定M与事件损害决定lag；先后约束防已释放重锁
+B1R_AND_UR,"Phi,Omega_F,sim",完整物理参数映射、有效目录、全域等价,函数；有限集合；等价关系,包含硬可行性与库存依赖floor
+B1R_AND_UR,"pi_v,gamma_{oe},A_pi",时间物料势、交付势权及外部源上界,一致资源势单位,普通LP守恒证书
+B1R_AND_UR,"r_{mp},R(v),lambda_{ht}",叶物料嵌入量、时空可达标记、资源乘子,叶单位/物料单位；0/1；势/资源单位,联产/替代必须另证势合法

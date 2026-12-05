@@ -1,0 +1,11 @@
+# 执行扩展与剩余认证交付索引
+
+本目录docs/b1_p1_execution_extension/包含要求11项：baseline_identity.json、core_and_execution_layer_boundary.md、allowed_file_change_register.csv、execution_entrypoint_extension_report.md、gate2_entrypoint_contract.md、t3_exact_q_entrypoint_contract.md、static_regression_test_report.md、independent_execution_extension_review.md、execution_extension_gate.json、sha256_manifest.csv及本索引。
+
+验收主入口：full_small_instance_validation_report.md、final_acceptance_gate.json、physical_model_freeze_readiness.md。独立证据：reviewer_gate.json、gate2_independent_result_gate.json及对应审阅报告，verification/下测试及独立探针/结果复查脚本；原208记录和new_tests.xml实际29项。
+
+results/GATE2/：本轮独立授权发出快照/已关闭活动记录、169调用实际账本、23实例结果、观察残差/MPS记录及执行状态。results/all35_certification.csv只读合并历史Gate1和Gate2。results/T3/：独立8次授权/账本/精确Q结果及risk_ranking_certificate.md。原始日志/MPS/模型/完整赋值/结果/哈希链在experiments/b1_p1/execution_v2/GATE2和T3下，均未覆盖旧目录。
+
+decision_interface_evidence.md、theory_evidence_register.csv和b0_conditional_regression.md限定研究结论。protected_snapshot.json保存531项原身份，historical_integrity_review.json及after复核保存20,884项证据。历史原208/35实例/213协议以及Gate1路径保持。
+
+全部true授权仅作发出证据快照；活动授权已false，额度耗尽。不得使用本目录重发权限、重复运行或自动扩大阶段。SHA清单不包含自身，所有路径相对仓库根。

@@ -1,0 +1,129 @@
+{
+  "source_workbook": "D:\\chatgpt\\供给侧BOM\\2020_dataset_OfAutomotiveProductionNetwork.xlsb",
+  "source_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "sheet_rows": {
+    "products": 28049,
+    "nodes": 12,
+    "nodes_inflow": 44,
+    "arcs": 11,
+    "capacity_at_arc": 154,
+    "max_flow_product_per_arc": 365,
+    "max_flow_group_per_arc": 20,
+    "operations": 15,
+    "BOM": 87059,
+    "demands": 28000,
+    "initial_inventories": 82,
+    "initial_flows": 117
+  },
+  "nodes": 12,
+  "arcs": 11,
+  "raw_products": 28049,
+  "nonVIN_materials": 49,
+  "item_groups": {
+    "car": 28000,
+    "engine": 29,
+    "gear": 8,
+    "battery": 1,
+    "seat": 4,
+    "seat_componment": 4,
+    "battery_componment": 3
+  },
+  "orders": 28000,
+  "order_groups": 1286,
+  "unique_VIN_BOM_configurations": 104,
+  "raw_BOM_rows": 87059,
+  "identity_BOM_rows": 49,
+  "structural_BOM_edges": 87010,
+  "BOM_DAG": true,
+  "max_BOM_depth_edges": 2,
+  "max_BOM_levels": 3,
+  "depth_distribution": {
+    "0": 44,
+    "1": 5,
+    "2": 28000
+  },
+  "nonVIN_to_nonVIN_edges": 7,
+  "shared_leaf_inputs_across_multiple_nonVIN_assemblies": 0,
+  "shared_inputs_across_multiple_nonVIN_assemblies": 0,
+  "nonVINs_serving_multiple_orders": 49,
+  "dedicated_inputs_for_one_nonVIN_conversion": 7,
+  "compiled_recipes_legacy": 1377,
+  "compiled_recipe_inputs_legacy": 3979,
+  "recipes_with_configuration_pooling": 195,
+  "state_keys_legacy": 1421,
+  "nonVIN_state_keys": 135,
+  "external_eligibility_pairs": 44,
+  "history_rows": 117,
+  "initial_rows": 82,
+  "all_transportation_sizes_zero": true,
+  "zero_lead_arcs": [
+    [
+      "zp7",
+      "zp8"
+    ],
+    [
+      "seat-supplier_inv",
+      "zp7"
+    ],
+    [
+      "seat-supplier_prod",
+      "seat-supplier_inv"
+    ]
+  ],
+  "nonVIN_BOM_relations": [
+    {
+      "mother": "Q2J",
+      "child": "componment_seat1",
+      "quantity": 1
+    },
+    {
+      "mother": "Q4H",
+      "child": "componment_seat2",
+      "quantity": 1
+    },
+    {
+      "mother": "Q4P",
+      "child": "componment_seat3",
+      "quantity": 1
+    },
+    {
+      "mother": "Q1A",
+      "child": "componment_seat4",
+      "quantity": 1
+    },
+    {
+      "mother": "BEV",
+      "child": "componment_battery1",
+      "quantity": 10
+    },
+    {
+      "mother": "BEV",
+      "child": "componment_battery2",
+      "quantity": 6
+    },
+    {
+      "mother": "BEV",
+      "child": "componment_battery3",
+      "quantity": 4
+    }
+  ],
+  "periods": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "source_release_dates": null,
+  "normal_plan_fields_semantics": "REQUIRES_PAPER_VS_WORKBOOK_RECONCILIATION",
+  "Gurobi_optimize_calls": 0
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "instance_id": "window_2",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "1",
+    "calls": 5
+  },
+  {
+    "instance_id": "T1_piecewise",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "3",
+    "cost": "8",
+    "calls": 9
+  },
+  {
+    "instance_id": "T1_equal_cost_multiopt",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "2",
+    "cost": "8",
+    "calls": 17
+  },
+  {
+    "instance_id": "T1_budget_only",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 9
+  },
+  {
+    "instance_id": "T1_capacity_only",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 9
+  },
+  {
+    "instance_id": "T1_joint_resources",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "2",
+    "cost": "5",
+    "calls": 9
+  },
+  {
+    "instance_id": "T1_general_resource_interval",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 9
+  },
+  {
+    "instance_id": "history",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "0",
+    "calls": 3
+  },
+  {
+    "instance_id": "legal_JIT",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "1",
+    "calls": 5
+  },
+  {
+    "instance_id": "nonzero_exposure",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 5
+  },
+  {
+    "instance_id": "pipeline_cost",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "3",
+    "calls": 5
+  },
+  {
+    "instance_id": "zero_budget",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "0",
+    "cost": "0",
+    "calls": 5
+  },
+  {
+    "instance_id": "T1_star",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "3",
+    "calls": 11
+  },
+  {
+    "instance_id": "T2_integer_triangle",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "0",
+    "calls": 3
+  },
+  {
+    "instance_id": "T3_flip_left",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "2",
+    "cost": "3",
+    "calls": 9
+  },
+  {
+    "instance_id": "T3_flip_right",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "2",
+    "cost": "3",
+    "calls": 9
+  },
+  {
+    "instance_id": "T3_shared_mask",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "1",
+    "calls": 9
+  },
+  {
+    "instance_id": "T3_third_cap",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "2",
+    "cost": "3",
+    "calls": 9
+  },
+  {
+    "instance_id": "B0_map_Cell",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "1",
+    "calls": 9
+  },
+  {
+    "instance_id": "B0_map_T1",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 5
+  },
+  {
+    "instance_id": "B0_map_OEM",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "3",
+    "calls": 5
+  },
+  {
+    "instance_id": "L3_T1",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "0",
+    "cost": "0",
+    "calls": 5
+  },
+  {
+    "instance_id": "L3_OEM",
+    "certified": true,
+    "result_status": "LEXICOGRAPHIC_OPTIMAL_CERTIFIED",
+    "service": "1",
+    "cost": "2",
+    "calls": 5
+  }
+]

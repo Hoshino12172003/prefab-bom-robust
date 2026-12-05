@@ -1,0 +1,40 @@
+{
+  "parameter_definition_count": 139,
+  "parameter_value_count": 172819,
+  "parameter_value_count_definition": "raw non-ID numeric source cells including dates; separately indexed, not independent empirical estimates",
+  "raw_cell_count": 461191,
+  "parameter_traceable_count": 55,
+  "parameter_source_coverage": 0.39568345323741005,
+  "parameter_evidence_grade_distribution": {
+    "A": 49,
+    "BLOCK": 76,
+    "D": 3,
+    "C": 1,
+    "E": 8,
+    "B": 2
+  },
+  "source_populated_definition_families": 52,
+  "source_population_coverage": 0.37410071942446044,
+  "case_numeric_assignment_families": 0,
+  "parameter_calibration_coverage": 0,
+  "raw_row_lineage_count": 143928,
+  "hardcoded_literal_occurrences": 139,
+  "C_line": "BLOCK",
+  "C_ROUTE_DECISION": "BLOCK",
+  "PARAMETER_CALIBRATION_STATUS": "PARTIAL_SOURCE_DATA_ONLY_NOT_COMPLETE_B1_INSTANCE",
+  "complete_case_calibration_coverage": 0,
+  "REAL_CASE_PARAMETER_STATUS": "BLOCK",
+  "REAL_CASE_CLASSIFICATION": "B_REAL_STRUCTURE_AND_PARTIAL_PUBLIC_PARAMETERS_CASE_INSPIRED_NOT_ALL_OBSERVED",
+  "unresolved_critical_parameters": [
+    "BTO_release",
+    "FIXED_vs_UPPER interpretation",
+    "finite future supply",
+    "dedicated preparationresources",
+    "physical storage volumes",
+    "incremental costs",
+    "real budget",
+    "resource-level risk calibration"
+  ],
+  "new_web_sources_reviewed": 5,
+  "existing_cost_sources_reread": 2
+}

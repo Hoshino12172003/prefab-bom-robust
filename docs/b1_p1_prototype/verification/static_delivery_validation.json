@@ -1,0 +1,17 @@
+{
+  "models_checked": 35,
+  "all_model_fingerprints_match": true,
+  "all_integer_scaling_checks_pass": true,
+  "dry_run": {
+    "status": "READY_FOR_REVIEW_NO_OPTIMIZATION",
+    "tasks": 35,
+    "optimize_calls": 0,
+    "Gurobi_initializations": 0,
+    "authorization": false,
+    "proposed_max_calls": 213
+  },
+  "authorization_gate": "PASS_DENIED_BEFORE_SDK_IMPORT_OR_OUTPUT_DIRECTORY",
+  "execution_authorized": false,
+  "optimize_calls": 0,
+  "Gurobi_initializations": 0
+}

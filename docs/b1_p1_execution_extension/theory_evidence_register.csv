@@ -1,0 +1,4 @@
+﻿theory,status,scope
+T1,FROZEN_FINITE_CASES_CERTIFIED,piecewise/budget/capacity/generalinterval/star/multiopt frozen witnesses; not general theorem
+T2,FROZEN_INTEGER_WITNESS_CERTIFIED,triangle integer optimum and BOM competition; no LP speedup/new-cut originality claim
+T3,8_EXACT_Q_WITNESSES_CERTIFIED,"fixedPRE reversal(2,3)/(3,2), masking(1,1), thirdcap(2,2); not general theorem"

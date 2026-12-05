@@ -1,0 +1,12 @@
+{
+  "scope": "new read-only review script",
+  "initial_review_assumption": "remaining rows use the literal stage label GATE_2",
+  "observed_frozen_label": "GATE_2_CORE",
+  "observed_rows": 169,
+  "observed_instances": 23,
+  "resolution": "Use the actual existing literal in the new audit assertion; frozen CSV unchanged",
+  "frozen_protocol_change": false,
+  "model_or_expected_answer_change": false,
+  "solver_initializations": 0,
+  "optimize_calls": 0
+}

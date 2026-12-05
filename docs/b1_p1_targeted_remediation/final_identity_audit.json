@@ -1,0 +1,18 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "implementation_revision": "B1-P1-R1",
+  "input_schema_version": "B1-P1-0.1",
+  "mathematical_spec": "B1R.01-B1R.39",
+  "baseline_is_uncommitted_worktree": true,
+  "preserved_input_count": 115,
+  "preserved_input_mismatches": [],
+  "original193_reconstructable": true,
+  "original193_manifest_unchanged": true,
+  "legitimate_source_changes": 5,
+  "unchanged_model_fingerprints": 35,
+  "historical20884_full_scan_result": "historical_integrity.json",
+  "outside_scope_git_status_delta": [],
+  "production_run_directory_exists": false
+}

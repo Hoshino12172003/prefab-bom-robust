@@ -1,0 +1,40 @@
+{
+  "status": "HAND_SCHEDULE_EXACT_MATRIX_CHECK_NOT_SOLVER_CERTIFICATION",
+  "assignment": {
+    "q|PRE||purchase|0": 1,
+    "J|raw|2": 1,
+    "X|raw": 1,
+    "X|car": 0,
+    "eta": 1,
+    "q|POST|NR|assemble|1": 0,
+    "q|POST|NR|assemble|2": 1,
+    "K|NR|raw|0": 0,
+    "K|NR|raw|1": 0,
+    "K|NR|raw|2": 1,
+    "F|NR|raw|0": 0,
+    "F|NR|raw|1": 0,
+    "F|NR|car|2": 0,
+    "y|NR|o|1": 0,
+    "F|NR|car|3": 0,
+    "F|NR|raw|5": 1,
+    "F|NR|raw|6": 0,
+    "F|NR|car|7": 1,
+    "y|NR|o|2": 1,
+    "F|NR|car|8": 0
+  },
+  "exact_service": 1,
+  "exact_cost": "1",
+  "matrix_residual": "ALL_ORIGINAL_RATIONAL_ROWS_SATISFIED",
+  "exposure_item_days": {
+    "raw": "0",
+    "car": "0"
+  },
+  "new_terminal_pipeline_batches_by_activity": {
+    "NR": {
+      "assemble": "0"
+    }
+  },
+  "historical_terminal_lot_ids": {
+    "NR": []
+  }
+}

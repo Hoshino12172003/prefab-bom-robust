@@ -1,0 +1,32 @@
+{
+  "TARGETED_INDEPENDENT_REVIEW": "PASS",
+  "all_conditions_passed": true,
+  "BASELINE_IDENTITY_VERIFIED": true,
+  "FIXED_TERMINAL_INTERFACE_VALID": true,
+  "EXACT_Q_SEMANTICS_VALID": true,
+  "QUOTA_COEFFICIENT_SCOPE_VALID": true,
+  "EXECUTION_LEDGER_VALID": true,
+  "STAGE_STOP_CONTROL_VALID": true,
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "FROZEN_EXPECTATIONS_UNCHANGED": true,
+  "ORIGINAL_PROTOCOL_UNCHANGED": true,
+  "tests_passed": 208,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "independent_instances_matched": 35,
+  "unclosed_Gate1_blockers": [],
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "protocol_sha256": "adffa8d393783ae72880ec55306fb260c3027b73e02f54395e154ba182aa1dbd",
+  "original_manifest_sha256": "0a53f459d5a222d692f5aac6c2fe6e1653aeadd33bb154d1d50901676767c592",
+  "remediation_manifest_sha256": "fd6a135dba9416a7dcb13ac85782bdd387637692329cf1d9818a55b970ec580d",
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "scope_limits": [
+    "one-positive-offset PRE resource kernels",
+    "BTO only",
+    "task-boundary resume only",
+    "exact Q numerical validation remains excluded",
+    "general novelty and real-case calibration unchanged"
+  ]
+}
