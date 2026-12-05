@@ -1,0 +1,19 @@
+{
+  "module": "scenario_agent",
+  "source_branch": "v2.5-phase1-numerical-certification",
+  "source_HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "base": "origin/codex/scenario-v1-formal-results",
+  "branch": "codex/archive-scenario-pilot-20261205",
+  "files_archived": 1568,
+  "source_bytes": 1699003635,
+  "public_bytes": 1698879957,
+  "redacted_or_filtered_copies": 598,
+  "omitted_or_already_public": 771,
+  "payload_zip_count": 24,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "execution_authorized": false,
+  "public_hash_verification": "PASS",
+  "archive_storage_bytes": 186725278
+}

@@ -1,0 +1,338 @@
+{
+  "id": "P2_service_cost_concessions",
+  "scope": "SYNTHETIC_VERIFICATION_ONLY",
+  "physical_model": "PRE dedicated A/B components at unitcost1; budget3. BTO demand A3/B1; risk1 only A final assembly feasible, risk2 only B. POST no component procurement/conversion.",
+  "all_feasible_policies": [
+    {
+      "policy": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "Q": [
+        0,
+        0
+      ],
+      "V": 0,
+      "R": 3
+    },
+    {
+      "policy": [
+        0,
+        1
+      ],
+      "cost": 1,
+      "Q": [
+        0,
+        1
+      ],
+      "V": 0,
+      "R": 3
+    },
+    {
+      "policy": [
+        0,
+        2
+      ],
+      "cost": 2,
+      "Q": [
+        0,
+        1
+      ],
+      "V": 0,
+      "R": 3
+    },
+    {
+      "policy": [
+        0,
+        3
+      ],
+      "cost": 3,
+      "Q": [
+        0,
+        1
+      ],
+      "V": 0,
+      "R": 3
+    },
+    {
+      "policy": [
+        1,
+        0
+      ],
+      "cost": 1,
+      "Q": [
+        1,
+        0
+      ],
+      "V": 0,
+      "R": 2
+    },
+    {
+      "policy": [
+        1,
+        1
+      ],
+      "cost": 2,
+      "Q": [
+        1,
+        1
+      ],
+      "V": 1,
+      "R": 2
+    },
+    {
+      "policy": [
+        1,
+        2
+      ],
+      "cost": 3,
+      "Q": [
+        1,
+        1
+      ],
+      "V": 1,
+      "R": 2
+    },
+    {
+      "policy": [
+        2,
+        0
+      ],
+      "cost": 2,
+      "Q": [
+        2,
+        0
+      ],
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": [
+        2,
+        1
+      ],
+      "cost": 3,
+      "Q": [
+        2,
+        1
+      ],
+      "V": 1,
+      "R": 1
+    },
+    {
+      "policy": [
+        3,
+        0
+      ],
+      "cost": 3,
+      "Q": [
+        3,
+        0
+      ],
+      "V": 0,
+      "R": 1
+    }
+  ],
+  "Q_star": [
+    3,
+    1
+  ],
+  "V_star": 1,
+  "C_star": 2,
+  "M0_face": [
+    {
+      "policy": [
+        1,
+        1
+      ],
+      "cost": 2,
+      "Q": [
+        1,
+        1
+      ],
+      "V": 1,
+      "R": 2
+    }
+  ],
+  "exact_M3": [
+    {
+      "policy": [
+        1,
+        1
+      ],
+      "cost": 2,
+      "Q": [
+        1,
+        1
+      ],
+      "V": 1,
+      "R": 2
+    }
+  ],
+  "unconstrained_minimax_regret": [
+    {
+      "policy": [
+        2,
+        0
+      ],
+      "cost": 2,
+      "Q": [
+        2,
+        0
+      ],
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": [
+        2,
+        1
+      ],
+      "cost": 3,
+      "Q": [
+        2,
+        1
+      ],
+      "V": 1,
+      "R": 1
+    },
+    {
+      "policy": [
+        3,
+        0
+      ],
+      "cost": 3,
+      "Q": [
+        3,
+        0
+      ],
+      "V": 0,
+      "R": 1
+    }
+  ],
+  "pareto_front": [
+    {
+      "policy": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "Q": [
+        0,
+        0
+      ],
+      "V": 0,
+      "R": 3
+    },
+    {
+      "policy": [
+        1,
+        0
+      ],
+      "cost": 1,
+      "Q": [
+        1,
+        0
+      ],
+      "V": 0,
+      "R": 2
+    },
+    {
+      "policy": [
+        1,
+        1
+      ],
+      "cost": 2,
+      "Q": [
+        1,
+        1
+      ],
+      "V": 1,
+      "R": 2
+    },
+    {
+      "policy": [
+        2,
+        0
+      ],
+      "cost": 2,
+      "Q": [
+        2,
+        0
+      ],
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": [
+        2,
+        1
+      ],
+      "cost": 3,
+      "Q": [
+        2,
+        1
+      ],
+      "V": 1,
+      "R": 1
+    }
+  ],
+  "relaxed_M3_grid": [
+    {
+      "delta": 0,
+      "epsilon": 0,
+      "min_regret": 2,
+      "policies": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "delta": 0,
+      "epsilon": 1,
+      "min_regret": 1,
+      "policies": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "delta": 1,
+      "epsilon": 0,
+      "min_regret": 1,
+      "policies": [
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "delta": 1,
+      "epsilon": 1,
+      "min_regret": 1,
+      "policies": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  ],
+  "hindsight_domain": "rechoose PRE under the SAME budget, quota, demand and risk-specific feasible recourse; all examples complete recourse",
+  "Gurobi_initializations": 0,
+  "optimize_calls": 0
+}

@@ -1,0 +1,637 @@
+{
+  "passed": true,
+  "policy_checks": 56,
+  "scenario_checks": 112,
+  "checks": [
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        0,
+        0
+      ],
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        0,
+        1
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        0,
+        2
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        0,
+        3
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        1,
+        0
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        1,
+        1
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        1,
+        2
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        2,
+        0
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        0,
+        2,
+        1
+      ],
+      "Q": [
+        2,
+        3
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        1,
+        0,
+        0
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        1,
+        0,
+        1
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        1,
+        0,
+        2
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        1,
+        1,
+        0
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        1,
+        1,
+        1
+      ],
+      "Q": [
+        3,
+        3
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        2,
+        0,
+        0
+      ],
+      "Q": [
+        2,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N1_flip_no_M3_change",
+      "policy": [
+        2,
+        0,
+        1
+      ],
+      "Q": [
+        3,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N2_multiple_same_regret",
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N2_multiple_same_regret",
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N2_multiple_same_regret",
+      "policy": "2A+B",
+      "Q": [
+        2,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N2_multiple_same_regret",
+      "policy": "A+2B",
+      "Q": [
+        1,
+        2
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        0,
+        0
+      ],
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        0,
+        1
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        0,
+        2
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        0,
+        3
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        1,
+        0
+      ],
+      "Q": [
+        1,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        1,
+        1
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        1,
+        2
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        2,
+        0
+      ],
+      "Q": [
+        2,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        2,
+        1
+      ],
+      "Q": [
+        2,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N3_unique_M0",
+      "policy": [
+        3,
+        0
+      ],
+      "Q": [
+        3,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N4_variable_symmetry",
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N4_variable_symmetry",
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N4_variable_symmetry",
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "N4_variable_symmetry",
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P1_strict_face_selection",
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P1_strict_face_selection",
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P1_strict_face_selection",
+      "policy": "2A",
+      "Q": [
+        2,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P1_strict_face_selection",
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        0,
+        0
+      ],
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        0,
+        1
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        0,
+        2
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        0,
+        3
+      ],
+      "Q": [
+        0,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        1,
+        0
+      ],
+      "Q": [
+        1,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        1,
+        1
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        1,
+        2
+      ],
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        2,
+        0
+      ],
+      "Q": [
+        2,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        2,
+        1
+      ],
+      "Q": [
+        2,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P2_service_cost_concessions",
+      "policy": [
+        3,
+        0
+      ],
+      "Q": [
+        3,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H1",
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H1",
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H1",
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H1",
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H2",
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H2",
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H2",
+      "policy": "2A",
+      "Q": [
+        2,
+        1
+      ],
+      "match": true
+    },
+    {
+      "case_id": "P3_nested_shared_H2",
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "match": true
+    }
+  ],
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "cases": 8,
+  "unique_physical_examples": 7,
+  "reused_example_roles": [
+    "N3_unique_M0",
+    "P2_service_cost_concessions"
+  ],
+  "feasible_policy_rows": 56,
+  "unique_physical_policy_records": 46,
+  "tolerance_cells": 22,
+  "complete_enumeration": true,
+  "includes_unconverted_kits_and_overstock": true,
+  "not_a_general_M3_implementation": true,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0
+}

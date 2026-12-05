@@ -1,0 +1,174 @@
+{
+  "id": "P3_nested_shared_H1",
+  "scope": "SYNTHETIC_VERIFICATION_ONLY",
+  "physical_model": "Same as P1; add common complement G->H (lead1), then A+H->vehicleA or B+H->vehicleB, unit coefficients. Normal G stock=1; normal H processing capacity2 day1, final assembly day2, all orders released1 due2. PRE components ready at reveal. Shared H is consumed once; no carry-in finished cars or other supplies.",
+  "all_feasible_policies": [
+    {
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 1,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "Q_star": [
+    1,
+    1
+  ],
+  "V_star": 1,
+  "C_star": 1,
+  "M0_face": [
+    {
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "exact_M3": [
+    {
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "unconstrained_minimax_regret": [
+    {
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "pareto_front": [
+    {
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "2A",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "A+B",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "relaxed_M3_grid": [
+    {
+      "delta": 0,
+      "epsilon": 0,
+      "min_regret": 0,
+      "policies": [
+        "2A",
+        "A+B"
+      ]
+    },
+    {
+      "delta": 1,
+      "epsilon": 0,
+      "min_regret": 0,
+      "policies": [
+        "2A",
+        "A+B"
+      ]
+    }
+  ],
+  "hindsight_domain": "rechoose PRE under the SAME budget, quota, demand and risk-specific feasible recourse; all examples complete recourse",
+  "Gurobi_initializations": 0,
+  "optimize_calls": 0
+}
