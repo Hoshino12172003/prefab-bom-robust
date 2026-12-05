@@ -1,0 +1,18 @@
+﻿parameter_id,levels,unit,source_class,source_or_formula,meaning,actual_enterprise_value,selected_using_new_service_results
+BOM,"[10, 6, 4]",component/complete-kit,ORIGINAL_CASE_DATA,XLSB BOM+operations,1complete kit→1Pack→1BEV,NULL,False
+LEADS,"[20, 1, 1]",source_period,ORIGINAL_CASE_DATA,XLSB arcs,upstream transfer;processing;transport,NULL,False
+D,[3003],BEV,ORIGINAL_CASE_DATA,all original3003 BEV VINs,no715subset,NULL,False
+K,[215],complete-kit reference scale,DERIVED_PHYSICAL_BOUND,ceil(D/H)=ceil(3003/14)=215,one-horizon-average-period demand reference;not a resource measurement,NULL,False
+W,"[19, 20, 21, 22, 23]",source_period,DESIGNED_SCENARIO,20/21/22 path breakpoints ±1,not a supplier lead time inferred warning window,NULL,False
+S_pre,[215],kit/window,DESIGNED_SCENARIO,reference K;not a universal upper bound,dedicated protective procurement quota,NULL,False
+S_components,"[[2150, 1290, 860]]",component/window,DERIVED_PHYSICAL_BOUND,b_i*S_pre conditional on designed S_pre,complete physical component requirements,NULL,False
+C_pre,"[0, 108, 215]",Pack/window,DESIGNED_SCENARIO,"0,ceil(K/2),K;given N≤K no more thanK useful production starts",not measured spare capacity,NULL,False
+F_pre,"[0, 108, 215]",Pack/window,DESIGNED_SCENARIO,"0,ceil(K/2),K;F≤P≤N≤K",not measured spare transport,NULL,False
+uniform_QR_rates,[108],Pack/source_period,DESIGNED_SCENARIO,ceil(K/2)=108 uniformly each eligible period,no forbidden dates/minimum dwell;changes Q resource assumptions explicitly,NULL,False
+alpha,"[""0"", ""1/4"", ""1/2""]",kit-reference/Pack processed,DESIGNED_SCENARIO,zero plus fixed quarter/half reference-unit fractions,incremental processing;not inferred from cell/Pack price wedge,NULL,False
+beta,"[""0"", ""1/10"", ""1/5""]",kit-reference/Pack transported,DESIGNED_SCENARIO,zero plus fixed tenth/fifth reference-unit fractions,incremental freight;not a route quote,NULL,False
+h_node_common,"[""0"", ""1/220"", ""1/110""]",kit-reference/(Pack-equivalent*source_period),DESIGNED_SCENARIO,10% or20% reference-unit per22period exposure,same rate forC/T/O;no assumed location advantage,NULL,False
+h_pipeline_U_WIP_V,"[[""0"", ""0"", ""0""], [""1/200"", ""1/100"", ""1/100""], [""1/100"", ""1/50"", ""1/50""]]",kit-reference/(state-unit*source_period),DESIGNED_SCENARIO,"U full20period charge10%/20%;WIP,V full1period charge1%/2%",explicit synthetic opportunity-cost account;not paid finance/WACC;do not also charge terminal total value,NULL,False
+B,"[""0"", ""1"", ""215/2"", ""215"", ""1161/4""]",complete-kit-reference expenditure,DESIGNED_SCENARIO,"zero;one complete-kit acquisition;K/2;K;K*(1+alpha0+beta0),alpha0=1/4,beta0=1/10",fixed OFAT budget across cost changes;not enterprise dollars;last level can formK OEM units only under matching zero-exposure Q assumptions,NULL,False
+risk_factors,"[""EXACT_55_FROZEN_VECTORS""]",dimensionless,ORIGINAL_CASE_DATA,frozen Phase22 scenario catalog;original evidence class remains stress test,"ORIGINAL_CASE_DATA means inherited case-model data,not observed real events",NULL,False
+industry_proxy_transfer,[],NULL,INDUSTRY_PROXY,economic evidence51rows/36ledger;no complete transferable cost vector,not used numerically;all enterprise costs/capacity/period-day NULLs preserved,NULL,False

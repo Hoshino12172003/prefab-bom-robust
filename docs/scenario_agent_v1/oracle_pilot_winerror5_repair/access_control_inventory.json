@@ -1,0 +1,112 @@
+[
+  {
+    "Path": "<REPOSITORY_ROOT>\\experiments\\scenario_agent_v1\\oracle_pilot_v11_repaired\\attempts\\64852ee8ae0afe43\\001-dacbdbff05ed45c4926e2a98287d1181\\phase.json",
+    "Owner": "HUXINXIN-THINKB\\LOCAL_USER",
+    "Attributes": "Archive",
+    "Rules": [
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Administrators"
+        },
+        "FileSystemRights": 2032127,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\SYSTEM"
+        },
+        "FileSystemRights": 2032127,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\Authenticated Users"
+        },
+        "FileSystemRights": 1245631,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Users"
+        },
+        "FileSystemRights": 1179817,
+        "AccessControlType": 0,
+        "IsInherited": true
+      }
+    ]
+  },
+  {
+    "Path": "<REPOSITORY_ROOT>\\experiments\\scenario_agent_v1\\oracle_pilot_v11_repaired\\attempts\\64852ee8ae0afe43\\001-dacbdbff05ed45c4926e2a98287d1181",
+    "Owner": "HUXINXIN-THINKB\\LOCAL_USER",
+    "Attributes": "Directory",
+    "Rules": [
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Administrators"
+        },
+        "FileSystemRights": 2032127,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Administrators"
+        },
+        "FileSystemRights": 268435456,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\SYSTEM"
+        },
+        "FileSystemRights": 2032127,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\SYSTEM"
+        },
+        "FileSystemRights": 268435456,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\Authenticated Users"
+        },
+        "FileSystemRights": 1245631,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "NT AUTHORITY\\Authenticated Users"
+        },
+        "FileSystemRights": -536805376,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Users"
+        },
+        "FileSystemRights": 1179817,
+        "AccessControlType": 0,
+        "IsInherited": true
+      },
+      {
+        "IdentityReference": {
+          "Value": "BUILTIN\\Users"
+        },
+        "FileSystemRights": -1610612736,
+        "AccessControlType": 0,
+        "IsInherited": true
+      }
+    ]
+  }
+]
