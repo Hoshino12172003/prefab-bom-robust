@@ -1,0 +1,30 @@
+test_01_formal_identity_is_phase22_not_v3 (__main__.EconomicReviewTests.test_01_formal_identity_is_phase22_not_v3) ... ok
+test_02_all_original_sheet_headers_audited (__main__.EconomicReviewTests.test_02_all_original_sheet_headers_audited) ... ok
+test_03_original_operations_are_not_assumed_prices (__main__.EconomicReviewTests.test_03_original_operations_are_not_assumed_prices) ... ok
+test_04_bill_of_material_is_kit_not_single_cell (__main__.EconomicReviewTests.test_04_bill_of_material_is_kit_not_single_cell) ... ok
+test_05_existing_stock_is_not_a_purchase_observation (__main__.EconomicReviewTests.test_05_existing_stock_is_not_a_purchase_observation) ... ok
+test_06_ledger_ids_are_unique (__main__.EconomicReviewTests.test_06_ledger_ids_are_unique) ... ok
+test_07_all_nine_cost_categories_traced (__main__.EconomicReviewTests.test_07_all_nine_cost_categories_traced) ... ok
+test_08_missing_current_costs_are_literal_null (__main__.EconomicReviewTests.test_08_missing_current_costs_are_literal_null) ... ok
+test_09_no_real_budget_coefficient_fabricated (__main__.EconomicReviewTests.test_09_no_real_budget_coefficient_fabricated) ... ok
+test_10_allowed_provenance_classes_only (__main__.EconomicReviewTests.test_10_allowed_provenance_classes_only) ... ok
+test_11_reference_publication_is_not_transaction_year (__main__.EconomicReviewTests.test_11_reference_publication_is_not_transaction_year) ... ok
+test_12_old_ratio_is_exact_proxy_not_incremental_fee (__main__.EconomicReviewTests.test_12_old_ratio_is_exact_proxy_not_incremental_fee) ... ok
+test_13_old_budget_tracks_price_and_demand_scale (__main__.EconomicReviewTests.test_13_old_budget_tracks_price_and_demand_scale) ... ok
+test_14_single_acquisition_cost_identity (__main__.EconomicReviewTests.test_14_single_acquisition_cost_identity) ... ok
+test_15_pack_total_plus_material_would_double_count (__main__.EconomicReviewTests.test_15_pack_total_plus_material_would_double_count) ... ok
+test_16_state_lineage_time_is_disjoint (__main__.EconomicReviewTests.test_16_state_lineage_time_is_disjoint) ... ok
+test_17_terminal_zero_duration_not_extra_holding_period (__main__.EconomicReviewTests.test_17_terminal_zero_duration_not_extra_holding_period) ... ok
+test_18_pipeline_coefficients_cannot_separate_capital_from_rate (__main__.EconomicReviewTests.test_18_pipeline_coefficients_cannot_separate_capital_from_rate) ... ok
+test_19_wacc_not_paid_financing (__main__.EconomicReviewTests.test_19_wacc_not_paid_financing) ... ok
+test_20_working_capital_stock_ratio_not_holding_rate (__main__.EconomicReviewTests.test_20_working_capital_stock_ratio_not_holding_rate) ... ok
+test_21_formal_direct_objective_remains_single_service (__main__.EconomicReviewTests.test_21_formal_direct_objective_remains_single_service) ... ok
+test_22_lex_representative_issue_not_silently_repaired (__main__.EconomicReviewTests.test_22_lex_representative_issue_not_silently_repaired) ... ok
+test_23_current_block_distinct_from_design_choice (__main__.EconomicReviewTests.test_23_current_block_distinct_from_design_choice) ... ok
+test_24_secondary_objective_same_account_not_epsilon (__main__.EconomicReviewTests.test_24_secondary_objective_same_account_not_epsilon) ... ok
+test_25_no_solver_ml_or_experiment_execution (__main__.EconomicReviewTests.test_25_no_solver_ml_or_experiment_execution) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.023s
+
+OK

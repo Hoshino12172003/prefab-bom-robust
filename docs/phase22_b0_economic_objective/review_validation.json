@@ -1,0 +1,22 @@
+{
+  "status": "PASS_AUDIT_PACKAGE_ONLY_MODEL_READINESS_REMAINS_BLOCK",
+  "date": "2026-12-01",
+  "required_outputs": 9,
+  "solver_free_unit_tests": 25,
+  "unit_test_failures": 0,
+  "frozen_entries_verified": 915,
+  "upstream_manifest_hashes_verified": 4,
+  "registered_code_hashes_verified": 5,
+  "protected_inputs_verified": 1651,
+  "protected_inputs_changed": [],
+  "git_status_unchanged_outside_new_package": true,
+  "original_workbook_sheets_reread": 12,
+  "current_case_observed_monetary_coefficients": 0,
+  "gurobi_calls": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0,
+  "final_selection": "BLOCK_NO_CURRENTLY_ADMISSIBLE_A_B_C",
+  "conditional_target_objective": "A",
+  "SOLVER_EXECUTION_AUTHORIZED": false,
+  "verification_limit": "Static/identity/accounting tests do not certify a numerical model or real enterprise budget"
+}

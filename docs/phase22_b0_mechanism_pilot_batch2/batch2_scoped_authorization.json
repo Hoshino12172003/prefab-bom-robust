@@ -1,0 +1,21 @@
+{
+  "execution_authorized": false,
+  "scope": "MECHANISM_PILOT_BATCH2_ONLY",
+  "phase": "EXECUTION",
+  "authorization_source": "USER_ATTACHMENT_9bfc933d-2305-4363-864c-3db54df33c40",
+  "maximum_total_optimizer_calls": 36,
+  "configuration_sha256": "20a10cf9b066b0c73fe06e419544bd826bcde256738cac520584124e9968b92a",
+  "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+  "network_identity": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+  "risk_catalog_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "task_sha256": {
+    "OPT_026": "a54053514ad291182d2999596f665ec977f75f1e67e9031c242f5aae7a6d4967",
+    "OPT_027": "f8ff6ac793b81d17dbd4a3af1932eed9ea8ce1d1931dc8c8c7cb2a160e45a69f",
+    "OPT_028": "5ff3d376a6e6637a72466640dcaeb07e8017eaf7da4fa13c1852ace2bc07d1b3"
+  },
+  "engineering_code": {
+    "docs\\phase22_b0_mechanism_pilot_batch2\\execute_batch2.py": "b64622cf21ec8292fab967d2c3bd284fa37d07cc9a7f2f89672ad5e0d6ef1fff",
+    "src/prefab_b0_efficiency/timing.py": "31d784515aa6a065842569ef149c20fa8ed7b721dbfcc5ae1297a84f3c660d86"
+  },
+  "closed_reason": "COMPLETED_OR_STOPPED"
+}

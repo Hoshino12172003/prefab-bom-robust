@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "status": "PASS_PROTOTYPE_ONLY_NOT_SOLVER_OR_REAL_CASE_ADMISSION",
+  "protected_inputs": 11734,
+  "changed_existing_inputs": [],
+  "required_outputs": 9,
+  "allowed_new_paths": [
+    "docs/phase22_b0_parametric_prototype/",
+    "src/prefab_b0_parametric/",
+    "tests/test_b0_parametric.py"
+  ],
+  "solver_free_tests_passed": 54,
+  "synthetic_optimum_cases": 19,
+  "given_trajectory_replays": 2,
+  "exact_direct_assignments": 35,
+  "exact_rows_checked_across_assignments": 10582,
+  "source_adapter": {
+    "demand": 3003,
+    "order_groups": 28,
+    "arcs": 11,
+    "risk_catalog_entries": 55
+  },
+  "full_case_direct_models_built": 0,
+  "full_case_optima_certified": 0,
+  "solver_backend_implemented": false,
+  "Gurobi_imports": 0,
+  "Gurobi_environment_initializations": 0,
+  "Gurobi_calls": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0,
+  "formal_paper_experiments": 0,
+  "formal_model_changes": 0,
+  "formal_data_changes": 0,
+  "BOM_changes": 0,
+  "frozen_risk_changes": 0,
+  "CCG_changes": 0,
+  "SOLVER_EXECUTION_AUTHORIZED": false,
+  "PR_auto_merge": false
+}

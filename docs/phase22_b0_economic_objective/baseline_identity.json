@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "frozen_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+  "frozen_entries": 915,
+  "upstream_manifests": 4,
+  "registered_code_hashes": 5,
+  "protected_files": 1651,
+  "prior_folders_read": 5,
+  "prior_text_files_read": 75,
+  "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "source_sheets": 12,
+  "nodes": 12,
+  "arcs": 11,
+  "bom_rows": 87059,
+  "bev_vins": 3003,
+  "bev_groups": 28,
+  "battery_bom": [
+    [
+      "componment_battery1",
+      10
+    ],
+    [
+      "componment_battery2",
+      6
+    ],
+    [
+      "componment_battery3",
+      4
+    ]
+  ],
+  "lead_periods": [
+    20,
+    1,
+    1
+  ],
+  "cross_version_inputs_used": false,
+  "gurobi_imports": 0,
+  "optimize_calls": 0
+}

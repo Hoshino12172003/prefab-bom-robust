@@ -1,0 +1,25 @@
+﻿category,source,node,item,source_quantity,D0_quantity,dispatch,arrival,unit,rule,origin
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_inv,BEV,0,0,60,60,Pack,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_prod,componment_battery1,930,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_prod,componment_battery2,558,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_prod,componment_battery3,372,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_trans,componment_battery1,0,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_trans,componment_battery2,0,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,battery-supplier_trans,componment_battery3,0,0,60,60,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+NORMAL_INITIAL_INVENTORY,XLSB initial_inventories,zp7,BEV,52,0,60,60,Pack,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL;NOT_MISSING_SOURCE_DATA,
+HISTORICAL_PIPELINE,XLSB initial_flows,zp7,BEV,200,0,60,61,Pack,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_inv
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery1,9470,0,46,66,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery1,4220,0,53,73,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery1,4240,0,60,80,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery2,5682,0,46,66,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery2,2532,0,53,73,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery2,2544,0,60,80,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery3,3788,0,46,66,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery3,1688,0,53,73,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_prod,componment_battery3,1696,0,60,80,component,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_trans
+HISTORICAL_PIPELINE,XLSB initial_flows,battery-supplier_inv,BEV,159,0,60,61,Pack,EXCLUDED_BY_FROZEN_RSP_C_PROTOCOL,battery-supplier_prod
+NORMAL_SUPPLY,XLSB nodes_inflow,battery-supplier_trans,componment_battery1,,0,,,component,ELIGIBILITY_ONLY_NOT_QUANTITY;D0_EXCLUDED;20_PERIOD_TRANSIT_ARRIVES_AFTER_WINDOW,
+NORMAL_SUPPLY,XLSB nodes_inflow,battery-supplier_trans,componment_battery2,,0,,,component,ELIGIBILITY_ONLY_NOT_QUANTITY;D0_EXCLUDED;20_PERIOD_TRANSIT_ARRIVES_AFTER_WINDOW,
+NORMAL_SUPPLY,XLSB nodes_inflow,battery-supplier_trans,componment_battery3,,0,,,component,ELIGIBILITY_ONLY_NOT_QUANTITY;D0_EXCLUDED;20_PERIOD_TRANSIT_ARRIVES_AFTER_WINDOW,
+PROTECTIVE_BUFFER,B0 PRE equations,battery-supplier_prod,complete10/6/4kit,,215,,,"kit quota,not ordinary supply",n<=S;purchase once;L1 only affects xC cumulative release,
+DIAGNOSTIC_SUPPLY_RELAXATION,prior Cell__R1 contexts,battery-supplier_prod,complete10/6/4kit,2791,0,,60,kit,DIAG_ONLY;initial credit;not charged;not subject to xC release,

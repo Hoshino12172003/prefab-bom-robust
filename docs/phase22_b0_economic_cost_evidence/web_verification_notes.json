@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "BLS": {
+    "url": "https://www.bls.gov/regions/mid-atlantic/data/ConsumerPriceIndexAnnualandSemiAnnual_Table.htm",
+    "verification": "Original table opened through web tool;direct HTTP403 not bypassed",
+    "series": "CPI-U,U.S.city average,all items,annual average,1982-84=100",
+    "2023": "304.702",
+    "2024": "313.689",
+    "interpretation": "General purchasing power conversion choice;not battery-specific inflation"
+  },
+  "ISM22": {
+    "url": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2022/2022-01/the-monthly-metric-inventory-carrying-cost/",
+    "verification": "Original web article verified;local HTTP200 response not article body",
+    "locator": "Meaning of the Metric paragraphs",
+    "findings": [
+      "Capital/service/risk/storage-and-handling accounting categories",
+      "No universal benchmark;quoted broad20-30percent not admitted as annual battery state rate"
+    ]
+  },
+  "BNEF24_chart": {
+    "url": "https://assets.bbhub.io/professional/sites/24/battery11.jpg",
+    "verification": "Original image inspected with view_image",
+    "figure": "Figure1:volume-weighted average lithium-ion battery pack and cell price split2013-2024",
+    "unit": "Real2024USD/kWh",
+    "year": "2024",
+    "cell": "78",
+    "noncell_segment": "37",
+    "total_pack": "115",
+    "survey_scope": "343data points across passenger cars,buses,commercial vehicles,stationary storage",
+    "transfer": "Not currentcase Cell-kit quote or pure processing fee"
+  },
+  "GAUR25": {
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/01605682.2025.2497855",
+    "status": "Original PDF and fulltext403;previous3percent remains quarantined;no access workaround"
+  },
+  "counters": {
+    "Gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ML_fits": 0
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "frozen_directory": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+  "frozen_entries_verified": 915,
+  "upstream_manifests_verified": 4,
+  "frozen_code_files_verified": 5,
+  "previous_four_packages_sha256": "PASS",
+  "protected_input_files": 1567,
+  "workbook_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "original_sheet_count": 12,
+  "raw_bom_rows": 87059,
+  "nodes": 12,
+  "arcs": 11,
+  "source_order_count": 28000,
+  "bev_vins": 3003,
+  "pack_equivalent_demand": 3003,
+  "bev_order_groups": 28,
+  "battery_bom": [
+    10,
+    6,
+    4
+  ],
+  "battery_leads": [
+    20,
+    1,
+    1
+  ],
+  "risk_profiles": 55,
+  "smallest_positive_L1_release": "1/4",
+  "universal_catalog_component_usefulness_ceiling": 12012,
+  "risk_semantics": "L1 terminal component cumulative release; L2 production; L3 transport; unchanged",
+  "post_periods": "source61..74; relative1..14; reveal0",
+  "cross_version_inputs_used": false,
+  "gurobi_imports": 0,
+  "optimize_calls": 0
+}

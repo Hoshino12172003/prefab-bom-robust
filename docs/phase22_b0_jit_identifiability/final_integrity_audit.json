@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "static_checks": 15,
+  "checks": {
+    "required_seven_files_present": true,
+    "baseline_915_entries_verified": true,
+    "all_twelve_source_sheets_read": true,
+    "correct_source_bom_and_leads": true,
+    "protected_1586_files_unchanged": true,
+    "outside_directory_git_state_unchanged": true,
+    "no_solver_imports": true,
+    "seven_given_witnesses_not_Oracle_labels": true,
+    "all_given_witness_time_partitions_hold": true,
+    "all_given_witness_pipeline_exposures_hold": true,
+    "empirical_unknowns_not_filled": true,
+    "authorization_false_and_implementation_blocked": true,
+    "no_minimum_dwell_or_epsilon_added": true,
+    "historical_scope_preserved": true,
+    "observed_test_count_matches_existing_test_file": true
+  },
+  "observed_solver_free_tests": 24,
+  "protected_files": 1586,
+  "changed_files": [],
+  "scope": "Local identity and arithmetic only; not a new optimum, empirical cost fit or formal-runner certification"
+}

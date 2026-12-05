@@ -1,0 +1,32 @@
+{
+  "scenario_vectors_verified": 55,
+  "shared_x_declared_before_profile_loop": true,
+  "miniature_policy_scenario_matches": 108,
+  "miniature_cover_optima_verified": 2,
+  "archived_direct_cases_verified": 6,
+  "archived_fixed_policy_Q_pairs_verified": 184,
+  "representative_counterexample": {
+    "scenario": "L1_S1_LONG_ABRUPT",
+    "K": "K1",
+    "delta_O": 0,
+    "costs": [
+      "1",
+      "27/19",
+      "27/19"
+    ],
+    "budget": "5805/19",
+    "archived_representative": [
+      304,
+      1,
+      0
+    ],
+    "lexicographically_smaller_feasible_representative": [
+      304,
+      0,
+      1
+    ],
+    "Q_both": 280,
+    "cost_both": "5803/19",
+    "issue": "Documented (C,T,O) lexicographic representative not implemented by exact_cover argmin-C/min-O allocation"
+  }
+}

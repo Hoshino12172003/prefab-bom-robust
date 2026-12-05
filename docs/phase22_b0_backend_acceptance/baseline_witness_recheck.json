@@ -1,0 +1,11 @@
+{
+  "original_tests": 54,
+  "optimum_instances": 19,
+  "given_plans": 2,
+  "reproduced_witnesses": 35,
+  "reproduced_exact_rows": 10582,
+  "independent_references_matched": 19,
+  "old_reference_independence": "PARTIAL_SHARED_REPLAY_AND_COST_HELPERS",
+  "new_reference_independence": "STDLIB_RAW_INPUTS_ONLY_NO_PRODUCTION_HELPERS",
+  "original_reference_files_modified": false
+}

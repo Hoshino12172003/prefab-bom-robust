@@ -1,0 +1,258 @@
+{
+  "scope": "Given mathematical constructions, not formal experiments or Oracle outputs",
+  "witnesses": [
+    {
+      "witness_id": "P0_JIT_C2_T3_O4",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 22,
+      "u": {
+        "-20": 2,
+        "-21": 3,
+        "-22": 4
+      },
+      "p": {
+        "-1": 3,
+        "-2": 4
+      },
+      "f": {
+        "-1": 4
+      },
+      "terminal": [
+        2,
+        3,
+        4
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 180,
+        "WIP": 7,
+        "V": 4
+      },
+      "quantities": [
+        9,
+        7,
+        4
+      ],
+      "genealogy_time": 191,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "SAME_T_ENDPOINT_EARLY",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 23,
+      "u": {
+        "-23": 1
+      },
+      "p": {
+        "-3": 1
+      },
+      "f": {},
+      "terminal": [
+        0,
+        1,
+        0
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 2,
+        "O": 0,
+        "U": 20,
+        "WIP": 1,
+        "V": 0
+      },
+      "quantities": [
+        1,
+        1,
+        0
+      ],
+      "genealogy_time": 23,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "SAME_T_ENDPOINT_JIT",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 23,
+      "u": {
+        "-21": 1
+      },
+      "p": {
+        "-1": 1
+      },
+      "f": {},
+      "terminal": [
+        0,
+        1,
+        0
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 20,
+        "WIP": 1,
+        "V": 0
+      },
+      "quantities": [
+        1,
+        1,
+        0
+      ],
+      "genealogy_time": 21,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "SAME_O_ENDPOINT_EARLY",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 24,
+      "u": {
+        "-24": 1
+      },
+      "p": {
+        "-4": 1
+      },
+      "f": {
+        "-3": 1
+      },
+      "terminal": [
+        0,
+        0,
+        1
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 2,
+        "U": 20,
+        "WIP": 1,
+        "V": 1
+      },
+      "quantities": [
+        1,
+        1,
+        1
+      ],
+      "genealogy_time": 24,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "SAME_O_ENDPOINT_JIT",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 24,
+      "u": {
+        "-22": 1
+      },
+      "p": {
+        "-2": 1
+      },
+      "f": {
+        "-1": 1
+      },
+      "terminal": [
+        0,
+        0,
+        1
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 0,
+        "O": 0,
+        "U": 20,
+        "WIP": 1,
+        "V": 1
+      },
+      "quantities": [
+        1,
+        1,
+        1
+      ],
+      "genealogy_time": 22,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "HYPOTHETICAL_OPPORTUNITIES_FORCE_WAIT",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 24,
+      "u": {
+        "-24": 1
+      },
+      "p": {
+        "-3": 1
+      },
+      "f": {
+        "-1": 1
+      },
+      "terminal": [
+        0,
+        0,
+        1
+      ],
+      "exposure": {
+        "C": 1,
+        "T": 1,
+        "O": 0,
+        "U": 20,
+        "WIP": 1,
+        "V": 1
+      },
+      "quantities": [
+        1,
+        1,
+        1
+      ],
+      "genealogy_time": 24,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    },
+    {
+      "witness_id": "ARTIFICIAL_COARSE_EVENT_WAIT",
+      "classification": "GIVEN_MATHEMATICAL_WITNESS_NOT_FORMAL_EXPERIMENT",
+      "window": 24,
+      "u": {
+        "-24": 1
+      },
+      "p": {
+        "-4": 1
+      },
+      "f": {
+        "-1": 1
+      },
+      "terminal": [
+        0,
+        0,
+        1
+      ],
+      "exposure": {
+        "C": 0,
+        "T": 2,
+        "O": 0,
+        "U": 20,
+        "WIP": 1,
+        "V": 1
+      },
+      "quantities": [
+        1,
+        1,
+        1
+      ],
+      "genealogy_time": 24,
+      "Oracle_Q": "NOT_COMPUTED",
+      "optimality": "NOT_CLAIMED",
+      "empirical_parameter": "NOT_ASSIGNED"
+    }
+  ],
+  "optimized_policies": 0,
+  "Oracle_evaluations": 0
+}

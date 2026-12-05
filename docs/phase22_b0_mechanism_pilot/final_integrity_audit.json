@@ -1,0 +1,13 @@
+{
+  "required_outputs": 12,
+  "protected_files_verified": 17605,
+  "protected_hash_changes": 0,
+  "test_passes": 189,
+  "task_manifest_sha256": "8f44d4544142c76babf470df0be4ccc32d33ff9b751f4eae72fdb7576e42d7ad",
+  "original_backend_code_sha256": "38910719d5b6b9f4f946250d67277ba4d57910a19fba8c05ad99277b8188c3ba",
+  "source_adapter_sha256": "417202a491fb894e19afdd30ba3e438e3c5691ad56cbe159c44117a5d9fd544c",
+  "authorization": false,
+  "Gurobi_imports": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0
+}

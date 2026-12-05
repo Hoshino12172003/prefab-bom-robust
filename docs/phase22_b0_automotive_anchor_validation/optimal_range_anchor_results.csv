@@ -1,0 +1,9 @@
+﻿task_id,R0_ranges,R1_ranges,R1_N_P_ranges,full_joint_set_known,joint_scope
+OPT_001,null,"{""x_C"": [215, 215], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [215, 215], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_002,null,"{""x_C"": [215, 215], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [215, 215], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_003,null,"{""x_C"": [215, 215], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [215, 215], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_004,null,"{""x_C"": [215, 215], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [215, 215], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_025,null,"{""x_C"": [0, 0], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [0, 0], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_006,"{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}","{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}","{""N"": [172, 172], ""P"": [172, 172]}",True,singleton marginal bounds prove singleton projection
+OPT_007,null,"{""x_C"": [0, 0], ""x_T"": [0, 0], ""x_O"": [0, 0]}","{""N"": [0, 0], ""P"": [0, 0]}",True,singleton marginal bounds prove singleton projection
+OPT_014,"{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}","{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}","{""N"": [172, 172], ""P"": [172, 172]}",True,singleton marginal bounds prove singleton projection

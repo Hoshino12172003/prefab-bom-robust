@@ -1,0 +1,43 @@
+﻿parameter_name,original_classification,original_source,related_evidence_ids,current_instance_value_replaced,review_result
+Source identity,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Physical network,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Post planning horizon,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Risk reveal,SCENARIO_PARAMETER,docs/v25_phase20_prospective_instance_spec.md,E01|E02|E03|E04|E05,False,Context added; no new empirical current-instance or formal coefficient assigned
+Preparation window,SCENARIO_PARAMETER,12-sheet inventory and extension E01-E08,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Calendar duration,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Order release,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E01|E02|E03|E04|E05,False,Context added; no new empirical current-instance or formal coefficient assigned
+BEV due demand,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pack BOM,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Total BEV component requirement,DERIVABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Upstream lead,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pack production lead,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pack transport lead,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E10|E11|E17,False,Context added; no new empirical current-instance or formal coefficient assigned
+"Total Pack production capacity, post",DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+"Total Pack transport capacity, post",DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E10|E11|E17,False,Context added; no new empirical current-instance or formal coefficient assigned
+"Total upstream capacity, post",DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+Process/machine calendar,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E01|E02|E03|E04|E05,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pre total capacities,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Normal booked Pack production,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+Normal booked Pack transport,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E10|E11|E17,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pre production residual actual,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pre transport residual actual,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E10|E11|E17,False,Context added; no new empirical current-instance or formal coefficient assigned
+Capacity scenario family,SCENARIO_PARAMETER,NO_MATCHED_PRE_DATA,E06|E07|E08|E09|E12,False,Context added; no new empirical current-instance or formal coefficient assigned
+Supplier eligibility,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Supplier pre availability,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Source ordinary battery opening,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Opening complete kits,DERIVABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Historical battery deliveries,DERIVABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Source storage bounds,DIRECTLY_AVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Truck payload and batch minimum,UNAVAILABLE,2020_dataset_OfAutomotiveProductionNetwork.xlsb,E10|E11|E17,False,Context added; no new empirical current-instance or formal coefficient assigned
+Kit monetary purchase,PUBLIC_EVIDENCE_REQUIRED,battery_cost_ratio_evidence.csv; formal_cost_grid.csv,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Pack/kit price ratio proxy,DERIVABLE,artifacts/v25_phase21_20261110_212532/battery_cost_ratio_evidence.csv,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Incremental conversion price,PUBLIC_EVIDENCE_REQUIRED,docs/v25_phase21_cost_risk_calibration.md,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Positioning premium grid,SCENARIO_PARAMETER,artifacts/v25_phase22_20261110_222857/formal_cost_grid.csv,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Matched lane transportation fee,UNAVAILABLE,position_cost_evidence.csv,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Holding rates,PUBLIC_EVIDENCE_REQUIRED,artifacts/v25_phase21_20261110_212532/position_cost_evidence.csv,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Handling and warehousing fees,UNAVAILABLE,position_cost_evidence.csv categories only,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Frozen normalized budget,DERIVABLE,formal_budget_grid.csv;formal_cost_grid.csv,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+B0 cash budget,UNAVAILABLE,extension E17,E12|E13|E14|E15|E16|E17|E18|E19|E20,False,Context added; no new empirical current-instance or formal coefficient assigned
+Post operating expenses,UNAVAILABLE,src/prefab_v25/model.py; direct_diagnostics.py,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+Risk trajectories,SCENARIO_PARAMETER,formal_managerial_scenario_grid.csv,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned
+B0 boundary state reachability,DERIVABLE,extension E01-E12; source arcs/BOM,LOCAL_FROZEN_OR_OPEN_GAP,False,Context added; no new empirical current-instance or formal coefficient assigned

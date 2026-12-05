@@ -1,0 +1,23 @@
+﻿layer,kind,node,item,quantity,source,RSP_C_value,empirical_enterprise_service,origin,destination,dispatch,arrival,retained_in_RSP_C,note
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_inv,BEV,0,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_prod,componment_battery1,930,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_prod,componment_battery2,558,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_prod,componment_battery3,372,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_trans,componment_battery1,0,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_trans,componment_battery2,0,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,battery-supplier_trans,componment_battery3,0,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,initial_inventory,zp7,BEV,52,XLSB initial_inventories,0,UNKNOWN,,,,,,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,BEV,200,XLSB initial_flows,,,battery-supplier_inv,zp7,60,61,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery1,9470,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,46,66,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery1,4220,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,53,73,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery1,4240,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,60,80,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery2,5682,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,46,66,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery2,2532,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,53,73,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery2,2544,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,60,80,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery3,3788,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,46,66,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery3,1688,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,53,73,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,componment_battery3,1696,XLSB initial_flows,,,battery-supplier_trans,battery-supplier_prod,60,80,False,
+RAW_ORIGINAL_CASE_DATA,historical_pipeline,,BEV,159,XLSB initial_flows,,,battery-supplier_prod,battery-supplier_inv,60,61,False,
+RAW_ORIGINAL_CASE_DATA,external_supply_eligibility,battery-supplier_trans,componment_battery1,,XLSB nodes_inflow,,,,,,,False,eligibility is not a measured finite available supply volume
+RAW_ORIGINAL_CASE_DATA,external_supply_eligibility,battery-supplier_trans,componment_battery2,,XLSB nodes_inflow,,,,,,,False,eligibility is not a measured finite available supply volume
+RAW_ORIGINAL_CASE_DATA,external_supply_eligibility,battery-supplier_trans,componment_battery3,,XLSB nodes_inflow,,,,,,,False,eligibility is not a measured finite available supply volume

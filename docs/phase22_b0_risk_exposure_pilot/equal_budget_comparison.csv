@@ -1,0 +1,6 @@
+﻿policy,task,worst_service,cost,terminal_state,total_pack_equivalent,acquisition,processing_increment,transport_increment,reference_cost_unit,support_restricts_terminal_only,source_hash
+No_buffer,OPT_025,0,0,"[0, 0, 0]",0,0,0,0,COMPLETE_10_6_4_KIT_NOT_DOLLARS,True,d15a6f996eb53efd3c84d2b966472363e8fc4f10491f535496c155c88106ad09
+Cell,OPT_026,104,212,"[212, 0, 0]",212,212,0,0,COMPLETE_10_6_4_KIT_NOT_DOLLARS,True,28a60ddca2aa8b1b943b4d94203b668f3df031dfd5bcd8e53e720e2c89171f2d
+T1,OPT_027,172,215,"[0, 172, 0]",172,172,43,0,COMPLETE_10_6_4_KIT_NOT_DOLLARS,True,921292746bef37f0e922ece161f1fafa1d44f87a029e8b501c2e73266d798588
+OEM,OPT_028,159,4293/20,"[0, 0, 159]",159,159,159/4,159/10,COMPLETE_10_6_4_KIT_NOT_DOLLARS,True,b8bd675a15de5e7201fc093ee8b520521ee07ecce7dbb65cc7fe9e031e1740d2
+Full,OPT_014,172,215,"[0, 172, 0]",172,172,43,0,COMPLETE_10_6_4_KIT_NOT_DOLLARS,True,4c4daab475f2d02b7495bf3d731f84a49b0b5cde2f0601d19882be43ae094492

@@ -1,0 +1,10 @@
+{
+  "primary": "REGIME_B",
+  "secondary": "REGIME_C",
+  "normal_battery_credit_in_D0": 0,
+  "nonbattery_background_retained": true,
+  "no_buffer_NR": 0,
+  "no_buffer_NR_certificate": "../phase22_b0_risk_exposure_pilot/analytic_zero_buffer_certificates.json",
+  "original_model_mapping_error_found": false,
+  "scope": "Protective battery coverage subsystem;raw workbook has positive stock/pipeline deliberately excluded;not REGIME_A enterprise operations"
+}

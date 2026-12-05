@@ -1,0 +1,5779 @@
+{
+  "metadata": {
+    "formulation": "P1",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "unit": "NORMALIZED_COMPLETE_10_6_4_KIT_REFERENCE",
+    "source_sha256": null,
+    "profile_identities": [
+      "SYNTHETIC_VERIFICATION_ONLY"
+    ],
+    "first_post_period_relative": 1,
+    "original_post_labels": [
+      1,
+      2,
+      3
+    ],
+    "nonanticipativity": "one shared preparation block",
+    "solver_execution_authorized": false,
+    "objective_protocol": "max service;fix certified optimum;min same expenditure;retain ties"
+  },
+  "variables": {
+    "x_C": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "x_T": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "x_O": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-22": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-21": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-20": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-19": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-18": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-17": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-16": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-15": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-14": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-13": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-12": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-11": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-10": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-9": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-8": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-7": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-6": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-5": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-4": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-3": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-2": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|u|-1": {
+      "lb": "0",
+      "ub": "0",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-22": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-21": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-20": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-19": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-18": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-17": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-16": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-15": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-14": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-13": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-12": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-11": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-10": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-9": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-8": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-7": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-6": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-5": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-4": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-3": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-2": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|p|-1": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-22": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-21": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-20": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-19": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-18": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-17": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-16": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-15": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-14": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-13": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-12": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-11": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-10": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-9": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-8": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-7": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-6": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-5": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-4": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-3": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-2": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|f|-1": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-22": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-21": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-20": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-19": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-18": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-17": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-16": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-15": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-14": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-13": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-12": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-11": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-10": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-9": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-8": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-7": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-6": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-5": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-4": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|-1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|C|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|T|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|O|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|U|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|WIP|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre|V|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery1|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery2|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "pre_component|componment_battery3|0": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_C": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_T": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_O": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_U": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_WIP": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "H_V": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "PRE"
+    },
+    "Z": {
+      "lb": "0",
+      "ub": "1",
+      "integer": true,
+      "stage": "PRE"
+    },
+    "post|L2|I|battery-supplier_inv|BEV|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_inv|BEV|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_inv|BEV|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery1|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery1|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery1|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery2|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery2|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery2|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery3|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery3|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_prod|componment_battery3|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery1|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery1|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery1|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery2|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery2|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery2|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|battery-supplier_trans|componment_battery3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp7|BEV|1": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp7|BEV|2": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp7|BEV|3": {
+      "lb": "0",
+      "ub": "1000",
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp8|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp8|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|I|zp8|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|zp7|zp8|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|zp7|zp8|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|zp7|zp8|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_inv|zp7|BEV|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_inv|zp7|BEV|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|q|battery-supplier_inv|zp7|BEV|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|y|G3|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|y|G3|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|y|G3|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|K|1": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|K|2": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    },
+    "post|L2|K|3": {
+      "lb": "0",
+      "ub": null,
+      "integer": true,
+      "stage": "POST:L2"
+    }
+  },
+  "rows": [
+    {
+      "name": "pre_quota_supply",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "1",
+          "x_T": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "pre_quota_production",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_O": "1",
+          "x_T": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "pre_quota_transport",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_O": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "pre_component_quota_0",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "10",
+          "x_O": "10",
+          "x_T": "10"
+        },
+        "constant": "-10"
+      }
+    },
+    {
+      "name": "pre_component_quota_1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "6",
+          "x_O": "6",
+          "x_T": "6"
+        },
+        "constant": "-6"
+      }
+    },
+    {
+      "name": "pre_component_quota_2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "4",
+          "x_O": "4",
+          "x_T": "4"
+        },
+        "constant": "-4"
+      }
+    },
+    {
+      "name": "pre_support_1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "x_T": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_support_2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "x_O": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_total_u",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|u|-1": "1",
+          "pre|u|-10": "1",
+          "pre|u|-11": "1",
+          "pre|u|-12": "1",
+          "pre|u|-13": "1",
+          "pre|u|-14": "1",
+          "pre|u|-15": "1",
+          "pre|u|-16": "1",
+          "pre|u|-17": "1",
+          "pre|u|-18": "1",
+          "pre|u|-19": "1",
+          "pre|u|-2": "1",
+          "pre|u|-20": "1",
+          "pre|u|-21": "1",
+          "pre|u|-22": "1",
+          "pre|u|-3": "1",
+          "pre|u|-4": "1",
+          "pre|u|-5": "1",
+          "pre|u|-6": "1",
+          "pre|u|-7": "1",
+          "pre|u|-8": "1",
+          "pre|u|-9": "1",
+          "x_C": "-1",
+          "x_O": "-1",
+          "x_T": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_total_p",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|p|-1": "1",
+          "pre|p|-10": "1",
+          "pre|p|-11": "1",
+          "pre|p|-12": "1",
+          "pre|p|-13": "1",
+          "pre|p|-14": "1",
+          "pre|p|-15": "1",
+          "pre|p|-16": "1",
+          "pre|p|-17": "1",
+          "pre|p|-18": "1",
+          "pre|p|-19": "1",
+          "pre|p|-2": "1",
+          "pre|p|-20": "1",
+          "pre|p|-21": "1",
+          "pre|p|-22": "1",
+          "pre|p|-3": "1",
+          "pre|p|-4": "1",
+          "pre|p|-5": "1",
+          "pre|p|-6": "1",
+          "pre|p|-7": "1",
+          "pre|p|-8": "1",
+          "pre|p|-9": "1",
+          "x_O": "-1",
+          "x_T": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_total_f",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|f|-1": "1",
+          "pre|f|-10": "1",
+          "pre|f|-11": "1",
+          "pre|f|-12": "1",
+          "pre|f|-13": "1",
+          "pre|f|-14": "1",
+          "pre|f|-15": "1",
+          "pre|f|-16": "1",
+          "pre|f|-17": "1",
+          "pre|f|-18": "1",
+          "pre|f|-19": "1",
+          "pre|f|-2": "1",
+          "pre|f|-20": "1",
+          "pre|f|-21": "1",
+          "pre|f|-22": "1",
+          "pre|f|-3": "1",
+          "pre|f|-4": "1",
+          "pre|f|-5": "1",
+          "pre|f|-6": "1",
+          "pre|f|-7": "1",
+          "pre|f|-8": "1",
+          "pre|f|-9": "1",
+          "x_O": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-22": "1",
+          "pre|p|-22": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-22": "1",
+          "pre|f|-22": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-22": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-22": "1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-22": "1",
+          "pre|p|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-22": "1",
+          "pre|f|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-22": "1",
+          "pre|C|-22": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-22": "1",
+          "pre|C|-22": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-22",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-22": "1",
+          "pre|C|-22": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-21": "1",
+          "pre|C|-22": "-1",
+          "pre|p|-21": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-21": "1",
+          "pre|T|-22": "-1",
+          "pre|f|-21": "1",
+          "pre|p|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-21": "1",
+          "pre|O|-22": "-1",
+          "pre|f|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-21": "1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-21": "1",
+          "pre|p|-21": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-21": "1",
+          "pre|f|-21": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-21": "1",
+          "pre|C|-21": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-21": "1",
+          "pre|C|-21": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-21",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-21": "1",
+          "pre|C|-21": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-20": "1",
+          "pre|C|-21": "-1",
+          "pre|p|-20": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-20": "1",
+          "pre|T|-21": "-1",
+          "pre|f|-20": "1",
+          "pre|p|-21": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-20": "1",
+          "pre|O|-21": "-1",
+          "pre|f|-21": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-20": "1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-20": "1",
+          "pre|p|-20": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-20": "1",
+          "pre|f|-20": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-20": "1",
+          "pre|C|-20": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-20": "1",
+          "pre|C|-20": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-20",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-20": "1",
+          "pre|C|-20": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-19": "1",
+          "pre|C|-20": "-1",
+          "pre|p|-19": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-19": "1",
+          "pre|T|-20": "-1",
+          "pre|f|-19": "1",
+          "pre|p|-20": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-19": "1",
+          "pre|O|-20": "-1",
+          "pre|f|-20": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-19": "1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-19": "1",
+          "pre|p|-19": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-19": "1",
+          "pre|f|-19": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-19": "1",
+          "pre|C|-19": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-19": "1",
+          "pre|C|-19": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-19",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-19": "1",
+          "pre|C|-19": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-18": "1",
+          "pre|C|-19": "-1",
+          "pre|p|-18": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-18": "1",
+          "pre|T|-19": "-1",
+          "pre|f|-18": "1",
+          "pre|p|-19": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-18": "1",
+          "pre|O|-19": "-1",
+          "pre|f|-19": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-18": "1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-18": "1",
+          "pre|p|-18": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-18": "1",
+          "pre|f|-18": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-18": "1",
+          "pre|C|-18": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-18": "1",
+          "pre|C|-18": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-18",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-18": "1",
+          "pre|C|-18": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-17": "1",
+          "pre|C|-18": "-1",
+          "pre|p|-17": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-17": "1",
+          "pre|T|-18": "-1",
+          "pre|f|-17": "1",
+          "pre|p|-18": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-17": "1",
+          "pre|O|-18": "-1",
+          "pre|f|-18": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-17": "1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-17": "1",
+          "pre|p|-17": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-17": "1",
+          "pre|f|-17": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-17": "1",
+          "pre|C|-17": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-17": "1",
+          "pre|C|-17": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-17",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-17": "1",
+          "pre|C|-17": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-16": "1",
+          "pre|C|-17": "-1",
+          "pre|p|-16": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-16": "1",
+          "pre|T|-17": "-1",
+          "pre|f|-16": "1",
+          "pre|p|-17": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-16": "1",
+          "pre|O|-17": "-1",
+          "pre|f|-17": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-16": "1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-16": "1",
+          "pre|p|-16": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-16": "1",
+          "pre|f|-16": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-16": "1",
+          "pre|C|-16": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-16": "1",
+          "pre|C|-16": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-16",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-16": "1",
+          "pre|C|-16": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-15": "1",
+          "pre|C|-16": "-1",
+          "pre|p|-15": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-15": "1",
+          "pre|T|-16": "-1",
+          "pre|f|-15": "1",
+          "pre|p|-16": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-15": "1",
+          "pre|O|-16": "-1",
+          "pre|f|-16": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-15": "1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-15": "1",
+          "pre|p|-15": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-15": "1",
+          "pre|f|-15": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-15": "1",
+          "pre|C|-15": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-15": "1",
+          "pre|C|-15": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-15",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-15": "1",
+          "pre|C|-15": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-14": "1",
+          "pre|C|-15": "-1",
+          "pre|p|-14": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-14": "1",
+          "pre|T|-15": "-1",
+          "pre|f|-14": "1",
+          "pre|p|-15": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-14": "1",
+          "pre|O|-15": "-1",
+          "pre|f|-15": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-14": "1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-14": "1",
+          "pre|p|-14": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-14": "1",
+          "pre|f|-14": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-14": "1",
+          "pre|C|-14": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-14": "1",
+          "pre|C|-14": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-14",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-14": "1",
+          "pre|C|-14": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-13": "1",
+          "pre|C|-14": "-1",
+          "pre|p|-13": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-13": "1",
+          "pre|T|-14": "-1",
+          "pre|f|-13": "1",
+          "pre|p|-14": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-13": "1",
+          "pre|O|-14": "-1",
+          "pre|f|-14": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-13": "1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-13": "1",
+          "pre|p|-13": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-13": "1",
+          "pre|f|-13": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-13": "1",
+          "pre|C|-13": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-13": "1",
+          "pre|C|-13": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-13",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-13": "1",
+          "pre|C|-13": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-12": "1",
+          "pre|C|-13": "-1",
+          "pre|p|-12": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-12": "1",
+          "pre|T|-13": "-1",
+          "pre|f|-12": "1",
+          "pre|p|-13": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-12": "1",
+          "pre|O|-13": "-1",
+          "pre|f|-13": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-12": "1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-12": "1",
+          "pre|p|-12": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-12": "1",
+          "pre|f|-12": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-12": "1",
+          "pre|C|-12": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-12": "1",
+          "pre|C|-12": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-12",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-12": "1",
+          "pre|C|-12": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-11": "1",
+          "pre|C|-12": "-1",
+          "pre|p|-11": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-11": "1",
+          "pre|T|-12": "-1",
+          "pre|f|-11": "1",
+          "pre|p|-12": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-11": "1",
+          "pre|O|-12": "-1",
+          "pre|f|-12": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-11": "1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-11": "1",
+          "pre|p|-11": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-11": "1",
+          "pre|f|-11": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-11": "1",
+          "pre|C|-11": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-11": "1",
+          "pre|C|-11": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-11",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-11": "1",
+          "pre|C|-11": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-10": "1",
+          "pre|C|-11": "-1",
+          "pre|p|-10": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-10": "1",
+          "pre|T|-11": "-1",
+          "pre|f|-10": "1",
+          "pre|p|-11": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-10": "1",
+          "pre|O|-11": "-1",
+          "pre|f|-11": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-10": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-10": "1",
+          "pre|p|-10": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-10": "1",
+          "pre|f|-10": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-10": "1",
+          "pre|C|-10": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-10": "1",
+          "pre|C|-10": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-10",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-10": "1",
+          "pre|C|-10": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-10": "-1",
+          "pre|C|-9": "1",
+          "pre|p|-9": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-10": "-1",
+          "pre|T|-9": "1",
+          "pre|f|-9": "1",
+          "pre|p|-10": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-10": "-1",
+          "pre|O|-9": "1",
+          "pre|f|-10": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-9": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-9": "1",
+          "pre|p|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-9": "1",
+          "pre|f|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-9": "1",
+          "pre|C|-9": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-9": "1",
+          "pre|C|-9": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-9",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-9": "1",
+          "pre|C|-9": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-8": "1",
+          "pre|C|-9": "-1",
+          "pre|p|-8": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-8": "1",
+          "pre|T|-9": "-1",
+          "pre|f|-8": "1",
+          "pre|p|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-8": "1",
+          "pre|O|-9": "-1",
+          "pre|f|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-8": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-8": "1",
+          "pre|p|-8": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-8": "1",
+          "pre|f|-8": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-8": "1",
+          "pre|C|-8": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-8": "1",
+          "pre|C|-8": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-8",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-8": "1",
+          "pre|C|-8": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-7": "1",
+          "pre|C|-8": "-1",
+          "pre|p|-7": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-7": "1",
+          "pre|T|-8": "-1",
+          "pre|f|-7": "1",
+          "pre|p|-8": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-7": "1",
+          "pre|O|-8": "-1",
+          "pre|f|-8": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-7": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-7": "1",
+          "pre|p|-7": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-7": "1",
+          "pre|f|-7": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-7": "1",
+          "pre|C|-7": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-7": "1",
+          "pre|C|-7": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-7",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-7": "1",
+          "pre|C|-7": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-6": "1",
+          "pre|C|-7": "-1",
+          "pre|p|-6": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-6": "1",
+          "pre|T|-7": "-1",
+          "pre|f|-6": "1",
+          "pre|p|-7": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-6": "1",
+          "pre|O|-7": "-1",
+          "pre|f|-7": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-6": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-6": "1",
+          "pre|p|-6": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-6": "1",
+          "pre|f|-6": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-6": "1",
+          "pre|C|-6": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-6": "1",
+          "pre|C|-6": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-6",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-6": "1",
+          "pre|C|-6": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-5": "1",
+          "pre|C|-6": "-1",
+          "pre|p|-5": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-5": "1",
+          "pre|T|-6": "-1",
+          "pre|f|-5": "1",
+          "pre|p|-6": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-5": "1",
+          "pre|O|-6": "-1",
+          "pre|f|-6": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-5": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-5": "1",
+          "pre|p|-5": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-5": "1",
+          "pre|f|-5": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-5": "1",
+          "pre|C|-5": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-5": "1",
+          "pre|C|-5": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-5",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-5": "1",
+          "pre|C|-5": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-4": "1",
+          "pre|C|-5": "-1",
+          "pre|p|-4": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-4": "1",
+          "pre|T|-5": "-1",
+          "pre|f|-4": "1",
+          "pre|p|-5": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-4": "1",
+          "pre|O|-5": "-1",
+          "pre|f|-5": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-4": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-4": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-4": "1",
+          "pre|p|-4": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-4": "1",
+          "pre|f|-4": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-4": "1",
+          "pre|C|-4": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-4": "1",
+          "pre|C|-4": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-4",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-4": "1",
+          "pre|C|-4": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-3": "1",
+          "pre|C|-4": "-1",
+          "pre|p|-3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-3": "1",
+          "pre|T|-4": "-1",
+          "pre|f|-3": "1",
+          "pre|p|-4": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-3": "1",
+          "pre|O|-4": "-1",
+          "pre|f|-4": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-3": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-22": "-1",
+          "pre|u|-3": "-1",
+          "pre|u|-4": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-3": "1",
+          "pre|p|-3": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-3": "1",
+          "pre|f|-3": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-3": "1",
+          "pre|C|-3": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-3": "1",
+          "pre|C|-3": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-3": "1",
+          "pre|C|-3": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-2": "1",
+          "pre|C|-3": "-1",
+          "pre|p|-2": "1",
+          "pre|u|-22": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-2": "1",
+          "pre|T|-3": "-1",
+          "pre|f|-2": "1",
+          "pre|p|-3": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-2": "1",
+          "pre|O|-3": "-1",
+          "pre|f|-3": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-2": "1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-2": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-21": "-1",
+          "pre|u|-3": "-1",
+          "pre|u|-4": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-2": "1",
+          "pre|p|-2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-2": "1",
+          "pre|f|-2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-2": "1",
+          "pre|C|-2": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-2": "1",
+          "pre|C|-2": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-2": "1",
+          "pre|C|-2": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-1": "1",
+          "pre|C|-2": "-1",
+          "pre|p|-1": "1",
+          "pre|u|-21": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-1": "1",
+          "pre|T|-2": "-1",
+          "pre|f|-1": "1",
+          "pre|p|-2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-1": "1",
+          "pre|O|-2": "-1",
+          "pre|f|-2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|-1": "1",
+          "pre|u|-1": "-1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-2": "-1",
+          "pre|u|-20": "-1",
+          "pre|u|-3": "-1",
+          "pre|u|-4": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|-1": "1",
+          "pre|p|-1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|-1": "1",
+          "pre|f|-1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|-1": "1",
+          "pre|C|-1": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|-1": "1",
+          "pre|C|-1": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|-1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|-1": "1",
+          "pre|C|-1": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|C|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|-1": "-1",
+          "pre|C|0": "1",
+          "pre|u|-20": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|T|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|-1": "-1",
+          "pre|T|0": "1",
+          "pre|p|-1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_balance|O|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|-1": "-1",
+          "pre|O|0": "1",
+          "pre|f|-1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|U|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|0": "1",
+          "pre|u|-1": "-1",
+          "pre|u|-10": "-1",
+          "pre|u|-11": "-1",
+          "pre|u|-12": "-1",
+          "pre|u|-13": "-1",
+          "pre|u|-14": "-1",
+          "pre|u|-15": "-1",
+          "pre|u|-16": "-1",
+          "pre|u|-17": "-1",
+          "pre|u|-18": "-1",
+          "pre|u|-19": "-1",
+          "pre|u|-2": "-1",
+          "pre|u|-3": "-1",
+          "pre|u|-4": "-1",
+          "pre|u|-5": "-1",
+          "pre|u|-6": "-1",
+          "pre|u|-7": "-1",
+          "pre|u|-8": "-1",
+          "pre|u|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|WIP|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|0": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_pipeline|V|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|0": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery1|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery1|0": "1",
+          "pre|C|0": "-10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery2|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery2|0": "1",
+          "pre|C|0": "-6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_BOM|componment_battery3|0",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre_component|componment_battery3|0": "1",
+          "pre|C|0": "-4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_terminal_C",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|C|0": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_terminal_T",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|T|0": "-1",
+          "x_T": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_terminal_O",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|O|0": "-1",
+          "x_O": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_no_cross_U",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|U|0": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_no_cross_WIP",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|WIP|0": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_no_cross_V",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "pre|V|0": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_C",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_C": "1",
+          "pre|C|-1": "-1",
+          "pre|C|-10": "-1",
+          "pre|C|-11": "-1",
+          "pre|C|-12": "-1",
+          "pre|C|-13": "-1",
+          "pre|C|-14": "-1",
+          "pre|C|-15": "-1",
+          "pre|C|-16": "-1",
+          "pre|C|-17": "-1",
+          "pre|C|-18": "-1",
+          "pre|C|-19": "-1",
+          "pre|C|-2": "-1",
+          "pre|C|-20": "-1",
+          "pre|C|-21": "-1",
+          "pre|C|-22": "-1",
+          "pre|C|-3": "-1",
+          "pre|C|-4": "-1",
+          "pre|C|-5": "-1",
+          "pre|C|-6": "-1",
+          "pre|C|-7": "-1",
+          "pre|C|-8": "-1",
+          "pre|C|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_T",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_T": "1",
+          "pre|T|-1": "-1",
+          "pre|T|-10": "-1",
+          "pre|T|-11": "-1",
+          "pre|T|-12": "-1",
+          "pre|T|-13": "-1",
+          "pre|T|-14": "-1",
+          "pre|T|-15": "-1",
+          "pre|T|-16": "-1",
+          "pre|T|-17": "-1",
+          "pre|T|-18": "-1",
+          "pre|T|-19": "-1",
+          "pre|T|-2": "-1",
+          "pre|T|-20": "-1",
+          "pre|T|-21": "-1",
+          "pre|T|-22": "-1",
+          "pre|T|-3": "-1",
+          "pre|T|-4": "-1",
+          "pre|T|-5": "-1",
+          "pre|T|-6": "-1",
+          "pre|T|-7": "-1",
+          "pre|T|-8": "-1",
+          "pre|T|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_O",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_O": "1",
+          "pre|O|-1": "-1",
+          "pre|O|-10": "-1",
+          "pre|O|-11": "-1",
+          "pre|O|-12": "-1",
+          "pre|O|-13": "-1",
+          "pre|O|-14": "-1",
+          "pre|O|-15": "-1",
+          "pre|O|-16": "-1",
+          "pre|O|-17": "-1",
+          "pre|O|-18": "-1",
+          "pre|O|-19": "-1",
+          "pre|O|-2": "-1",
+          "pre|O|-20": "-1",
+          "pre|O|-21": "-1",
+          "pre|O|-22": "-1",
+          "pre|O|-3": "-1",
+          "pre|O|-4": "-1",
+          "pre|O|-5": "-1",
+          "pre|O|-6": "-1",
+          "pre|O|-7": "-1",
+          "pre|O|-8": "-1",
+          "pre|O|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_U",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_U": "1",
+          "pre|U|-1": "-1",
+          "pre|U|-10": "-1",
+          "pre|U|-11": "-1",
+          "pre|U|-12": "-1",
+          "pre|U|-13": "-1",
+          "pre|U|-14": "-1",
+          "pre|U|-15": "-1",
+          "pre|U|-16": "-1",
+          "pre|U|-17": "-1",
+          "pre|U|-18": "-1",
+          "pre|U|-19": "-1",
+          "pre|U|-2": "-1",
+          "pre|U|-20": "-1",
+          "pre|U|-21": "-1",
+          "pre|U|-22": "-1",
+          "pre|U|-3": "-1",
+          "pre|U|-4": "-1",
+          "pre|U|-5": "-1",
+          "pre|U|-6": "-1",
+          "pre|U|-7": "-1",
+          "pre|U|-8": "-1",
+          "pre|U|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_WIP",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_WIP": "1",
+          "pre|WIP|-1": "-1",
+          "pre|WIP|-10": "-1",
+          "pre|WIP|-11": "-1",
+          "pre|WIP|-12": "-1",
+          "pre|WIP|-13": "-1",
+          "pre|WIP|-14": "-1",
+          "pre|WIP|-15": "-1",
+          "pre|WIP|-16": "-1",
+          "pre|WIP|-17": "-1",
+          "pre|WIP|-18": "-1",
+          "pre|WIP|-19": "-1",
+          "pre|WIP|-2": "-1",
+          "pre|WIP|-20": "-1",
+          "pre|WIP|-21": "-1",
+          "pre|WIP|-22": "-1",
+          "pre|WIP|-3": "-1",
+          "pre|WIP|-4": "-1",
+          "pre|WIP|-5": "-1",
+          "pre|WIP|-6": "-1",
+          "pre|WIP|-7": "-1",
+          "pre|WIP|-8": "-1",
+          "pre|WIP|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "exposure_V",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "H_V": "1",
+          "pre|V|-1": "-1",
+          "pre|V|-10": "-1",
+          "pre|V|-11": "-1",
+          "pre|V|-12": "-1",
+          "pre|V|-13": "-1",
+          "pre|V|-14": "-1",
+          "pre|V|-15": "-1",
+          "pre|V|-16": "-1",
+          "pre|V|-17": "-1",
+          "pre|V|-18": "-1",
+          "pre|V|-19": "-1",
+          "pre|V|-2": "-1",
+          "pre|V|-20": "-1",
+          "pre|V|-21": "-1",
+          "pre|V|-22": "-1",
+          "pre|V|-3": "-1",
+          "pre|V|-4": "-1",
+          "pre|V|-5": "-1",
+          "pre|V|-6": "-1",
+          "pre|V|-7": "-1",
+          "pre|V|-8": "-1",
+          "pre|V|-9": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "pre_budget",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "3",
+          "x_T": "2"
+        },
+        "constant": "-3"
+      }
+    },
+    {
+      "name": "post|L2|floor_lo|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|1": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|floor_hi|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|1": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery1|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|1": "1",
+          "post|L2|K|1": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery2|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|1": "1",
+          "post|L2|K|1": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery3|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|1": "1",
+          "post|L2|K|1": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|floor_lo|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|2": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|floor_hi|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|2": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery1|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|2": "1",
+          "post|L2|K|2": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery2|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|2": "1",
+          "post|L2|K|2": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery3|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|2": "1",
+          "post|L2|K|2": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|floor_lo|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|3": "1",
+          "x_C": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|floor_hi|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|K|3": "-1",
+          "x_C": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery1|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|3": "1",
+          "post|L2|K|3": "-10",
+          "x_C": "10"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery2|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|3": "1",
+          "post|L2|K|3": "-6",
+          "x_C": "6"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|locked_bound|componment_battery3|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|3": "1",
+          "post|L2|K|3": "-4",
+          "x_C": "4"
+        },
+        "constant": "-1000"
+      }
+    },
+    {
+      "name": "post|L2|capacity|zp7|zp8|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|zp7|zp8|G3|1": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|capacity|zp7|zp8|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|zp7|zp8|G3|2": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|capacity|zp7|zp8|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|zp7|zp8|G3|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_trans|battery-supplier_prod|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_trans|battery-supplier_prod|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_trans|battery-supplier_prod|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_prod|battery-supplier_inv|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "1"
+        },
+        "constant": "-1/4"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_prod|battery-supplier_inv|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "1"
+        },
+        "constant": "-1/4"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_prod|battery-supplier_inv|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "1"
+        },
+        "constant": "-1/4"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_inv|zp7|1",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_inv|zp7|BEV|1": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_inv|zp7|2",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_inv|zp7|BEV|2": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|capacity|battery-supplier_inv|zp7|3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|q|battery-supplier_inv|zp7|BEV|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|order_bound|G3",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "post|L2|y|G3|1": "1",
+          "post|L2|y|G3|2": "1",
+          "post|L2|y|G3|3": "1"
+        },
+        "constant": "-1"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_inv|BEV|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_inv|BEV|1": "1",
+          "post|L2|q|battery-supplier_inv|zp7|BEV|1": "1",
+          "x_T": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_inv|BEV|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_inv|BEV|1": "-1",
+          "post|L2|I|battery-supplier_inv|BEV|2": "1",
+          "post|L2|q|battery-supplier_inv|zp7|BEV|2": "1",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_inv|BEV|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_inv|BEV|2": "-1",
+          "post|L2|I|battery-supplier_inv|BEV|3": "1",
+          "post|L2|q|battery-supplier_inv|zp7|BEV|3": "1",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery1|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|1": "1",
+          "post|L2|K|1": "-10",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery1|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|1": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery1|2": "1",
+          "post|L2|K|1": "10",
+          "post|L2|K|2": "-10",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery1|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery1|2": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery1|3": "1",
+          "post|L2|K|2": "10",
+          "post|L2|K|3": "-10",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "10"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery2|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|1": "1",
+          "post|L2|K|1": "-6",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery2|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|1": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery2|2": "1",
+          "post|L2|K|1": "6",
+          "post|L2|K|2": "-6",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery2|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery2|2": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery2|3": "1",
+          "post|L2|K|2": "6",
+          "post|L2|K|3": "-6",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "6"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|1": "1",
+          "post|L2|K|1": "-4",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|1": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|1": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery3|2": "1",
+          "post|L2|K|1": "4",
+          "post|L2|K|2": "-4",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|2": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_prod|componment_battery3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_prod|componment_battery3|2": "-1",
+          "post|L2|I|battery-supplier_prod|componment_battery3|3": "1",
+          "post|L2|K|2": "4",
+          "post|L2|K|3": "-4",
+          "post|L2|q|battery-supplier_prod|battery-supplier_inv|BEV|3": "4"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery1|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery1|1": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery1|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery1|1": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery1|2": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery1|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery1|2": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery1|3": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery2|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery2|1": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery2|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery2|1": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery2|2": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery2|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery2|2": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery2|3": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery3|1": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery3|1": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery3|2": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|battery-supplier_trans|componment_battery3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|battery-supplier_trans|componment_battery3|2": "-1",
+          "post|L2|I|battery-supplier_trans|componment_battery3|3": "1",
+          "post|L2|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp7|BEV|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp7|BEV|1": "1",
+          "post|L2|q|zp7|zp8|G3|1": "1",
+          "x_O": "-1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp7|BEV|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp7|BEV|1": "-1",
+          "post|L2|I|zp7|BEV|2": "1",
+          "post|L2|q|battery-supplier_inv|zp7|BEV|1": "-1",
+          "post|L2|q|zp7|zp8|G3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp7|BEV|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp7|BEV|2": "-1",
+          "post|L2|I|zp7|BEV|3": "1",
+          "post|L2|q|battery-supplier_inv|zp7|BEV|2": "-1",
+          "post|L2|q|zp7|zp8|G3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp8|G3|1",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp8|G3|1": "1",
+          "post|L2|q|zp7|zp8|G3|1": "-1",
+          "post|L2|y|G3|1": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp8|G3|2",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp8|G3|1": "-1",
+          "post|L2|I|zp8|G3|2": "1",
+          "post|L2|q|zp7|zp8|G3|2": "-1",
+          "post|L2|y|G3|2": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|balance|zp8|G3|3",
+      "sense": "=",
+      "expression": {
+        "terms": {
+          "post|L2|I|zp8|G3|2": "-1",
+          "post|L2|I|zp8|G3|3": "1",
+          "post|L2|q|zp7|zp8|G3|3": "-1",
+          "post|L2|y|G3|3": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "name": "post|L2|guarantee",
+      "sense": "<=",
+      "expression": {
+        "terms": {
+          "Z": "1",
+          "post|L2|y|G3|1": "-1",
+          "post|L2|y|G3|2": "-1",
+          "post|L2|y|G3|3": "-1"
+        },
+        "constant": "0"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "sense": "max",
+      "expression": {
+        "terms": {
+          "Z": "1"
+        },
+        "constant": "0"
+      }
+    },
+    {
+      "sense": "min",
+      "expression": {
+        "terms": {
+          "x_C": "1",
+          "x_O": "3",
+          "x_T": "2"
+        },
+        "constant": "0"
+      }
+    }
+  ],
+  "execution_authorized": false
+}

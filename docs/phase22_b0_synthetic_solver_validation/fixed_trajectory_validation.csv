@@ -1,0 +1,3 @@
+﻿trajectory_id,scope,policy,events,exposure,exact_cost,material_time_cost_checks,legal_JIT_preserved,solver_calls
+V14,GIVEN_TRAJECTORY_NOT_OPTIMALITY_INSTANCE,"[0, 0, 1]","[{""-22"": 1}, {""-2"": 1}, {""-1"": 1}]","{""C"": 0, ""T"": 0, ""O"": 0, ""U"": 20, ""WIP"": 1, ""V"": 1}",3,PASS,True,0
+V16,GIVEN_TRAJECTORY_NOT_OPTIMALITY_INSTANCE,"[0, 1, 0]","[{""-22"": 1}, {""-2"": 1}, {}]","{""C"": 0, ""T"": 1, ""O"": 0, ""U"": 20, ""WIP"": 1, ""V"": 0}",3/2,PASS,False,0

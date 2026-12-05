@@ -1,0 +1,108 @@
+{
+  "BASELINE_INTEGRITY": {
+    "judgment": "PASS",
+    "evidence_source": "protected_input_sha256.csv + prior SHA registers; current code hashes and HEAD",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BATCH2_TASK_COMPLETENESS": {
+    "judgment": "4_OF_4_CERTIFIED_1_REUSED_3_NEW",
+    "evidence_source": "batch2_execution_results.csv",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BATCH2_EXACT_SERVICE_CERTIFICATION": {
+    "judgment": "PASS_CERTIFIED_TESTED_TASKS",
+    "evidence_source": "exact_stage_certification.csv;270 baseline +3 diagnostic tests;unchanged rational checks",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BATCH2_EXACT_COST_CERTIFICATION": {
+    "judgment": "PASS_CERTIFIED_TESTED_TASKS",
+    "evidence_source": "exact_stage_certification.csv;270 baseline +3 diagnostic tests;unchanged rational checks",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BUFFER_PROTECTION_VALUE": {
+    "judgment": "SUPPORTED_IN_TESTED_DOMAIN",
+    "evidence_source": "No=0,Cell=104,T1=172,OEM=159,Full=172 at same U0/B215",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BUFFER_FORM_MECHANISM": {
+    "judgment": "JOINT_BUFFER_STATE_EFFECT_SUPPORTED",
+    "evidence_source": "equal_material_comparison.csv;full_outage_test_results.csv",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "Cell/T1 differ in form,location,time and processing; not a pure form-only causal decomposition",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BUFFER_POSITION_MECHANISM": {
+    "judgment": "U1_PHYSICAL_PROTECTION_SUPPORTED_U0_ECONOMIC_ADVANTAGE_NOT_OBSERVED",
+    "evidence_source": "T1/OEM159 same material: L3 outage0 vs159;U0 center172 vs159",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "JOINT_CONFIGURATION_VALUE": {
+    "judgment": "NO_STRICT_CENTER_GAIN;DERIVED_POSITIVE_C108_BOUND",
+    "evidence_source": "joint_configuration_value.csv",
+    "scope": "Center Delta0;separate C108 joint gain>=40 upper-bound proof",
+    "limitations": "No exact single-state C108 MILPs were added;do not mix center and C108",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "ECONOMIC_SUBSTITUTION_EVIDENCE": {
+    "judgment": "PARTIALLY_SUPPORTED",
+    "evidence_source": "U0 T1=172 vs OEM=159;equal159 physical comparison costs795/4 vs4293/20",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "MULTIPLE_OPTIMA_DIAGNOSTIC": {
+    "judgment": "SINGLETON_TERMINAL_PROJECTIONS;TEMPORAL_RECOURSE_MULTIPLICITY_NOT_RESOLVED",
+    "evidence_source": "certified coordinate ranges",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No full trajectory enumeration;no arbitrary epsilon or representative-based position claim",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "BATCH3_READINESS": {
+    "judgment": "CONDITIONAL_REVIEW_AND_SEPARATE_AUTHORIZATION",
+    "evidence_source": "M3_task_mapping_and_reuse.csv;counterfactual_task_gap.csv",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Prioritize U0 subset-policy differences,full fixed-policy matrix and reviewed reuse"
+  },
+  "FORMAL_SOLVER_EXECUTION_AUTHORIZED": {
+    "judgment": "FALSE",
+    "evidence_source": "both independent grant files closed;Batch3 not executed",
+    "scope": "THIS_FROZEN_CASE_AND_TESTED_POLICY_SET",
+    "limitations": "No raw enterprise calibration or cross-network generalization",
+    "counterexample": "See preserved zero/negative results",
+    "next_required_task": "Independent review before any new solver grant"
+  },
+  "execution_counts": {
+    "planned": 4,
+    "reused": 1,
+    "new_tasks": 3,
+    "new_optimize_calls": 36,
+    "certified": 4,
+    "failures": 0,
+    "resource_exceptions": 0,
+    "Full_reference": "OPT_014 separately certified,not additional Batch2 task"
+  }
+}

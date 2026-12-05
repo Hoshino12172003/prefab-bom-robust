@@ -1,0 +1,3 @@
+﻿trajectory_id,scope,independent_path_duration_exposure,expected_cost,actual_replayed_cost,all_checks_pass,optimality_claim,source
+V14,SYNTHETIC_VERIFICATION_ONLY,"{""C"": 0, ""O"": 0, ""T"": 0, ""U"": 20, ""V"": 1, ""WIP"": 1}",3,3,True,False,UNCHANGED_GIVEN_PLANS_AND_MANUAL_SINGLE_PATH_DURATIONS
+V16,SYNTHETIC_VERIFICATION_ONLY,"{""C"": 0, ""O"": 0, ""T"": 1, ""U"": 20, ""V"": 0, ""WIP"": 1}",3/2,3/2,True,False,UNCHANGED_GIVEN_PLANS_AND_MANUAL_SINGLE_PATH_DURATIONS

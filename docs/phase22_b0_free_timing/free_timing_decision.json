@@ -1,0 +1,150 @@
+{
+  "task": "Phase 2.2 Free-Timing B0 Minimum Formulation Audit",
+  "date": "2026-11-30",
+  "baseline": {
+    "branch": "v2.5-phase1-numerical-certification",
+    "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+    "frozen_directory": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+    "frozen_entries": 915,
+    "upstream_manifest_hashes": 4,
+    "code_hashes": 5,
+    "protected_files": 1631,
+    "prior_six_folders_read": 6,
+    "prior_text_tables_json_read": 89,
+    "previous_calendar_package_sha256": "PASS",
+    "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "sheets": 12,
+    "nodes": 12,
+    "arcs": 11,
+    "bom_rows": 87059,
+    "battery_recipe": [
+      [
+        "componment_battery1",
+        10
+      ],
+      [
+        "componment_battery2",
+        6
+      ],
+      [
+        "componment_battery3",
+        4
+      ]
+    ],
+    "lead_periods": [
+      20,
+      1,
+      1
+    ],
+    "source_vins": 28000,
+    "bev_demand": 3003,
+    "bev_groups": 28,
+    "frozen_profiles": 55,
+    "reveal": "0- qualified receipts precede tau0; relative post1..14",
+    "cross_version_inputs_used": false,
+    "formal_current_objective": "max worst service only; no pre-period flows or holding cost implemented",
+    "current_case_receipt_qualification_time": "UNKNOWN; qualified-arrival convention is a model assumption",
+    "gurobi_imports": 0,
+    "optimize_calls": 0
+  },
+  "statuses": {
+    "FREE_TIMING_MATHEMATICAL_VALIDITY": "CONDITIONAL_SPECIFICATION_COMPLETE; NOT_OPERATIONAL_CALIBRATION",
+    "PRE_DISRUPTION_STATE_VALIDITY": "CONDITIONAL_FULL_BALANCE_FIXED_LEADS_AND_QUALIFIED_ARRIVAL",
+    "LEGAL_JIT_HANDLING": "PASS_PRESERVED_IN_Q; QR_ONLY_EXPLICIT_THROUGHPUT_CONSTRAINTS",
+    "BUFFER_FORM_IDENTIFIABILITY": "PASS_SOURCE_PHYSICAL_CLASSES; CONDITIONAL_EFFECT_SEPARATION",
+    "BUFFER_POSITION_IDENTIFIABILITY": "CONDITIONAL; NEW_OPTIMAL_POSITION_SETS_NOT_COMPUTED",
+    "ECONOMIC_BUDGET_FEASIBILITY": "BLOCK_INSTANCE_VALUES_AND_LEDGER_MAPPING",
+    "MULTIPLE_OPTIMA_RESOLUTION": "PASS_PROTOCOL_ONLY; NEW_OPTIMAL_SETS_NOT_COMPUTED; ORIGINAL_REPRESENTATIVE_ISSUE_OPEN",
+    "CCG_REUSABILITY": "CONDITIONAL_FULL_BLOCK_STRUCTURE; NEW_INTERFACE_AND_DOMAIN_CERTIFICATION_REQUIRED",
+    "MINIMUM_EXPERIMENT_READINESS": "DESIGN_COMPLETE; NUMERIC_PROTOCOL_BLOCKED; NO_FORMAL_RUNS",
+    "MODEL_IMPLEMENTATION_READINESS": "BLOCK",
+    "SOLVER_EXECUTION_AUTHORIZED": false
+  },
+  "baseline_names": {
+    "P0": "Q-only endpoint projection with base acquisition/processing/transport ledger",
+    "P1": "All source-period free-timing state-flow model with same base ledger; not the former calendarP1",
+    "P2": "P1 plus declared nonduplicated site/pipeline exposure costs"
+  },
+  "resource_variants": {
+    "Q": "Window-total dedicated quotas; concentration allowed under stated conditions",
+    "QR": "Optional additional stationary per-period throughput; all dates remain allowed",
+    "QR_actual_values_assigned": false,
+    "QR_execution_approved": false
+  },
+  "comparison_propositions": {
+    "P0Q_vs_P1Q": "Equal projected endpoints/service under declared Q and qualification assumptions",
+    "P1QR_vs_P0Q": "Subset and no larger service; extra rate resource changes the comparison",
+    "P2_vs_same_physical_P1": "Nonnegative added costs shrink plan affordability at same nominal B",
+    "P2_site_Q": "Equal minimum endpoint cost and value; zero-site-holding JIT exists",
+    "P2_full_Q": "Equivalent to P0 with matched effective pipeline-inclusive coefficients",
+    "QR_holding": "Positive exposure may be forced by throughput without a calendar or minimum dwell"
+  },
+  "formula_F13": "H_T_min(m;c)=sum(floor(j/c),j=0..m-1), c positive integer, other resources sufficient",
+  "qualified_arrival": {
+    "mathematical_convention": "Only qualified complete/arrived output entersT/O",
+    "empirical_release_time": null,
+    "unknown_actual_acceptance_not_assumed": true,
+    "no_positive_inspection_delay_added": true
+  },
+  "unknown_parameters": {
+    "operational_W": null,
+    "C_pre_sum": null,
+    "F_pre_sum": null,
+    "S_pre_sum": null,
+    "U_pre_sum": null,
+    "cbar": null,
+    "fbar": null,
+    "a": null,
+    "k_P": null,
+    "k_F": null,
+    "B_pre": null,
+    "node_holding_rates": null,
+    "pipeline_holding_rates": null,
+    "budget_unit_mapping": null,
+    "preparation_storage_limits": null
+  },
+  "unknown_results": {
+    "new_optimal_service": null,
+    "new_minimum_cost": null,
+    "new_position_ranges": null,
+    "new_optimal_policy_count": null,
+    "new_configuration_switches": null
+  },
+  "safeguards": {
+    "no_calendar_added": true,
+    "no_minimum_holding_time": true,
+    "no_deleted_legal_source_period": true,
+    "no_epsilon_objective": true,
+    "no_rate_values_adopted": true,
+    "no_risk_or_BOM_change": true,
+    "no_claim_that_formulas_imply_GO": true
+  },
+  "tests": {
+    "status": "PASS",
+    "count": 24,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 0.075,
+    "raw_output": "solver_free_test_results.txt",
+    "source_sha256": "459635ee9d1db9fd8b1c9c7b485c56e2ad8ff21f20e6c2e89c9a0e9b64358d76",
+    "existing_ledger_helper_sha256": "50ac7c4c8b6ac10ab627ba7ccb74d139ad989716efd212e9e51d960ea7fff575",
+    "scope": "Given-flow conservation, rate lower-bound witnesses, matched-cost identities and metadata; no new Q/V optimum"
+  },
+  "execution": {
+    "gurobi_imports": 0,
+    "gurobi_calls": 0,
+    "optimize_calls": 0,
+    "ml_fits": 0,
+    "formal_experiments": 0,
+    "formal_model_modifications": 0,
+    "formal_data_modifications": 0,
+    "bom_modifications": 0,
+    "uncertainty_modifications": 0,
+    "L1_L2_L3_modifications": 0,
+    "formal_ccg_modifications": 0,
+    "original_audit_modifications": 0,
+    "pr_merges": 0,
+    "solver_execution_authorized": false
+  },
+  "next_state": "STOPPED_FOR_HUMAN_REVIEW"
+}

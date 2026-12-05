@@ -1,0 +1,14 @@
+﻿variable,formula,code,data_source,unit,stage,meaning
+x_C,"initial physical (10,6,4)*x_C; usable release via K_t",artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:45,RSP-C; BOM10/6/4,kit,PRE,"purchased balanced component kit at PROD, not each cell SKU independently"
+x_T,"I_T1,BEV,0=x_T",artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:55,RSP-C; c_T,Pack,PRE,already completed Pack at T1
+x_O,"I_OEM,BEV,0=x_O",artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:55,RSP-C; c_O,Pack,PRE,already completed and delivered Pack at OEM
+Z,Z<=Q_omega; max Z,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:52,3003 selected BEV,vehicle,GUARANTEE,"common robust objective variable, not physical stock"
+"K_omega,t",floor(gamma_avail*x_C),artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:60,Profile factor paths,kit,POST_DETERMINED,integer release uniquely fixed by x and revealed scenario
+"A_component,t",b_i*(K_t-K_prev),artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:69,BOM+release,component,DERIVED_POST,"numeric symbolic expression, not independent purchase"
+"I_omega,n,p,t",inventory balance,src/prefab_v25/model.py:24,initial_inventories+RSP-C,item,POST,"ordinary recourse stock, not additional protective decision"
+"q_omega,a,p,t",sum q<=gamma*C; input/output incidence,src/prefab_v25/model.py:28,arcs;capacity;BOM;operations,flow item,POST,shared variable type for production and transport on different arcs
+"u_omega,n,p,t",inflow only on network.external,src/prefab_v25/model.py:26,nodes_inflow excluding BATTERY,item,POST,"nonbattery exogenous supply, no battery protection injection"
+"y_omega,g,t",sum_t y<=|g|; Q=sum timely y,src/prefab_v25/model.py:31,demands+strict group BOM,vehicle,POST,deliveries; late possible but no objective credit
+I_quarantine,b_i*(x_C-K_t),artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:76,RSP-C physical occupancy,component,DERIVED_POST,not separately spendable inventory
+backlog/late penalty,not implemented as decision/objective,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:79,NONE,not defined,ABSENT,can derive counts but no penalty term
+q_pre/tau scheduling,not implemented,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:55,prepositioned endpoints assumed,not defined,ABSENT,not an explicit pre-risk production/transport plan

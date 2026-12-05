@@ -1,0 +1,6 @@
+﻿policy,C_kit_min,C_kit_max,component1_range,component2_range,component3_range,T_range,O_range,N_P_ranges,joint_terminal_projection,unique_temporal_trajectory
+No_buffer,0,0,"[0, 0]","[0, 0]","[0, 0]","[0, 0]","[0, 0]","{'N': [0, 0], 'P': [0, 0]}",SINGLETON_PROVED,False
+Cell,212,212,"[2120, 2120]","[1272, 1272]","[848, 848]","[0, 0]","[0, 0]","{'N': [212, 212], 'P': [0, 0]}",SINGLETON_PROVED,False
+T1,0,0,"[0, 0]","[0, 0]","[0, 0]","[172, 172]","[0, 0]","{'N': [172, 172], 'P': [172, 172]}",SINGLETON_PROVED,False
+OEM,0,0,"[0, 0]","[0, 0]","[0, 0]","[0, 0]","[159, 159]","{'N': [159, 159], 'P': [159, 159]}",SINGLETON_PROVED,False
+Full,0,0,"[0, 0]","[0, 0]","[0, 0]","[172, 172]","[0, 0]","{'N': [172, 172], 'P': [172, 172]}",SINGLETON_PROVED,False

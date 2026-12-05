@@ -1,0 +1,4 @@
+﻿layer,scenario,source,source_policy,new_Q,original_Q,status,changed_periods,positive_flow_in_changed_periods,binding_changed_capacity_periods,locked_Cell_kit_periods,loss_from_exact_fixed_NR,mechanism_scope,new_bound,new_gap,new_status,new_physical_certificate,original_bound,original_gap,original_status,original_physical_certificate
+L1,L1_S3_LONG_GRADUAL,OPT_003 secondary-cost full PRE,"[215,0,0]",104,104,PASS,13,,,1944,111,RHS change / resource use / binding / objective effect reported separately,104.0,0.0,OPTIMAL,True,104.0,0.0,OPTIMAL,True
+L2,L2_S3_LONG_GRADUAL,OPT_003 secondary-cost full PRE,"[215,0,0]",215,215,PASS,13,5,0,,0,RHS change / resource use / binding / objective effect reported separately,215.0,0.0,OPTIMAL,True,215.0,0.0,OPTIMAL,True
+L3,L3_S3_LONG_GRADUAL,OPT_003 secondary-cost full PRE,"[215,0,0]",215,215,PASS,13,3,0,,0,RHS change / resource use / binding / objective effect reported separately,215.0,0.0,OPTIMAL,True,215.0,0.0,OPTIMAL,True

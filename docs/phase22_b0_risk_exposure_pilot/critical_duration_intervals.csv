@@ -1,0 +1,3 @@
+﻿policy,layer,maximum_tested_no_loss,minimum_tested_loss,tolerance_integer_lower,tolerance_integer_upper,status,onset,severity,recovery,grid_results,time_unit
+Cell,production,10,13,10,12,CERTIFIED_GRID_INTERVAL,61,1,ABRUPT_AFTER_FIXED_DURATION,"[(0, '212'), (1, '212'), (4, '212'), (7, '212'), (10, '212'), (13, '0'), (14, '0')]",SOURCE_PERIOD;days=NULL
+T1,transport,10,13,10,12,CERTIFIED_GRID_INTERVAL,61,1,ABRUPT_AFTER_FIXED_DURATION,"[(0, '172'), (1, '172'), (4, '172'), (7, '172'), (10, '172'), (13, '0'), (14, '0')]",SOURCE_PERIOD;days=NULL

@@ -1,0 +1,6 @@
+﻿task,scope,reused,new_calls,new_solver_Runtime,historical_solver_Runtime,variables,constraints,nonzeros,integer_variables,task_wall,model_export_separate,serialization_separate,checkpoint_separate,monitor_separate,scope_note
+OPT_025,BATCH2,True,0,0,5.641000270843506,271323,160832,714996,271323,,,,,,"NULL unseparated phases; function timing in runtime_phase_events.csv, nested not additive"
+OPT_026,BATCH2,False,12,5.592999696731567,,271323,160831,714995,271323,,,,,,"NULL unseparated phases; function timing in runtime_phase_events.csv, nested not additive"
+OPT_027,BATCH2,False,12,5.017999649047852,,271323,160831,714995,271323,,,,,,"NULL unseparated phases; function timing in runtime_phase_events.csv, nested not additive"
+OPT_028,BATCH2,False,12,5.871000051498413,,271323,160831,714995,271323,,,,,,"NULL unseparated phases; function timing in runtime_phase_events.csv, nested not additive"
+OPT_014,REFERENCE_BATCH1,True,0,0,19.67899990081787,271323,160829,714993,271323,,,,,,"NULL unseparated phases; function timing in runtime_phase_events.csv, nested not additive"

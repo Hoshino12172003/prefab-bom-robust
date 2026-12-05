@@ -1,0 +1,22 @@
+{
+  "execution_authorized": false,
+  "scope": "EXPLICIT_USER_AUTHORIZATION_REQUIRED_FOR_FROZEN_ANCHORS_ONLY",
+  "configuration_sha256": "8e557d2539c80a5eacc6e3ee995761c505a151bbef81e6da2f98db8a7b73b7be",
+  "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+  "network_identity": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+  "risk_catalog_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "task_sha256": {
+    "OPT_001": "550b2e97df4cb66d3dc4665d2e70a0e80199ecf896a25682c32eea3d1362a986",
+    "OPT_002": "803f45cd253e3023afb8c0cf796cef755fc2d0700676ae462693e229ce358777",
+    "OPT_003": "462bc675b4049c07690ae146cb086a163ded8905fd56c940e092da204d0ff6d0",
+    "OPT_004": "e79ff38194058dc15b35c9737e1fecff1a9c5e63343aa59bc827edcd65934430",
+    "OPT_025": "d0bd0d02238d8a340046367a0bd02a40538bd83e264c00e78e79015b51654b90",
+    "OPT_006": "bef02700af2dd97a8a9ba753b09fa61c14390f398da3a583ec2e1a62bcdd9f34",
+    "OPT_007": "a92abdfb9b47cab94a368d254468178c10f196c3f4d7c835d47df8a19e3f4de0",
+    "OPT_014": "9f3b3d030e41ea36d03833bdbf772a895ab8c0ff277e9d14ecd20cc043b931cd",
+    "EVAL_166": "841a6cf5c0d65825c684c1beca5125c4c67d1dc0a798abd4f9fe27f7fc5a4c91",
+    "EVAL_167": "d0f21c9ba2e69e1f96047522890254501a3fe948613d159685ffaaaf031a5f81",
+    "LEGACY_NR_FIXED_CROSSCHECK": "92a6e54917ae4c28260272ba2a44c9eccea4366e885eddff432ece515e9471e2"
+  },
+  "formal_solver_execution_authorized": false
+}

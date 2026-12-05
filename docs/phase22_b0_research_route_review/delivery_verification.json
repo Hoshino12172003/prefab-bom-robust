@@ -1,0 +1,30 @@
+{
+  "program_status": "PASS",
+  "required_files": 52,
+  "protected_file_entries_verified": 20332,
+  "certified_new_checkpoints": 21,
+  "certified_stage_records": 54,
+  "actual_new_optimize_calls": 54,
+  "hard_cap": 60,
+  "historical_Full_reference": 1,
+  "historical_reoptimizations": 0,
+  "unused_calls": 6,
+  "failures": 0,
+  "resource_exceptions": 0,
+  "authorization_closed": true,
+  "ascii_staging_empty": true,
+  "ML_GNN_fits": 0,
+  "formal_experiments": 0,
+  "Batch3_executed": false,
+  "U_PARAM_implemented": false,
+  "U2_implemented": false,
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "scientific_claims_separate": "research_route_decision.json",
+  "new_code": [
+    "src/prefab_b0_operating_regime/",
+    "scripts/prepare_b0_operating_regime_pilot.py",
+    "scripts/run_b0_operating_regime_pilot.py",
+    "scripts/report_b0_operating_regime_pilot.py",
+    "tests/test_b0_operating_regime.py"
+  ]
+}

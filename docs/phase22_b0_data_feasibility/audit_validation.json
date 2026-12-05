@@ -1,0 +1,108 @@
+{
+  "checks": [
+    {
+      "name": "all12_original_sheets_read_and_compiler_gates_pass",
+      "result": "PASS"
+    },
+    {
+      "name": "network_and_BOM_exact_source_mapping",
+      "result": "PASS"
+    },
+    {
+      "name": "20_1_1_are_matching_physical_arc_leads",
+      "result": "PASS"
+    },
+    {
+      "name": "capacity_calendar_has_no_pre_tau_records",
+      "result": "PASS"
+    },
+    {
+      "name": "post_production_and_transport_totals_not_residual",
+      "result": "PASS"
+    },
+    {
+      "name": "planned_flow_has_no_battery_quantities",
+      "result": "PASS"
+    },
+    {
+      "name": "demand_has_no_order_release_field",
+      "result": "PASS"
+    },
+    {
+      "name": "all_11_battery_historical_arrivals_strictly_after_boundary",
+      "result": "PASS"
+    },
+    {
+      "name": "ordinary_component_kit_is93_and_OEM52_not_new_purchase",
+      "result": "PASS"
+    },
+    {
+      "name": "BEV_BOM_requirements_exact_but_not_dated_normal_load",
+      "result": "PASS"
+    },
+    {
+      "name": "no_direct_monetary_cost_column_in_any_sheet",
+      "result": "PASS"
+    },
+    {
+      "name": "battery_zero_transport_size_is_not_vehicle_loading",
+      "result": "PASS"
+    },
+    {
+      "name": "B0_zero_opening_chain_H20_targetC",
+      "result": "PASS"
+    },
+    {
+      "name": "B0_zero_opening_chain_H20_targetT",
+      "result": "PASS"
+    },
+    {
+      "name": "B0_zero_opening_chain_H21_targetT",
+      "result": "PASS"
+    },
+    {
+      "name": "B0_zero_opening_chain_H21_targetO",
+      "result": "PASS"
+    },
+    {
+      "name": "B0_zero_opening_chain_H22_targetO",
+      "result": "PASS"
+    },
+    {
+      "name": "five_allowed_parameter_classes_only",
+      "result": "PASS"
+    },
+    {
+      "name": "no_specified_new_H_ratio_or_prices",
+      "result": "PASS"
+    },
+    {
+      "name": "nine_required_deliverables_present",
+      "result": "PASS"
+    },
+    {
+      "name": "all_prior_sources_audits_and_original_excel_unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "preexisting_tracked_modifications_preserved",
+      "result": "PASS"
+    },
+    {
+      "name": "no_solver_module_imported",
+      "result": "PASS"
+    }
+  ],
+  "passed": 23,
+  "failed": 0,
+  "original_sheets_read": 12,
+  "source_trace_rows": 75,
+  "protected_files_unchanged": 1526,
+  "formal_model_changes": 0,
+  "formal_data_changes": 0,
+  "previous_audit_changes": 0,
+  "Gurobi_imports": 0,
+  "Gurobi_calls": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0
+}

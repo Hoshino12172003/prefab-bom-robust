@@ -1,0 +1,5 @@
+﻿environment,S,C,F,W,meaning
+D0,215,215,215,22,"Total research quotas;production/transport <=N<=215;capacity already enough for all215 material units,price matters"
+D0_C108,215,108,215,22,Pack formation competes with Cell purchase under common budget
+DR_C_F_ONLY,215,3003,3003,22,Redundant by material/budget cut;not separately solved
+DB_DR_COMMON_DEMAND_ENVELOPE,3003,3003,3003,22,Explicit Q-only dedicated rates unspecified;can concentrate all work;not implied by post normal294 capacity or enterprise spare resources

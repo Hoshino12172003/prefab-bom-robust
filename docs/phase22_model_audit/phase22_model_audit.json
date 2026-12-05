@@ -1,0 +1,93 @@
+{
+  "statuses": {
+    "MODEL_BASELINE_IDENTITY": "PASS",
+    "TWO_STAGE_NONANTICIPATIVITY": "PASS",
+    "BUFFER_VARIABLE_VALIDITY": "CONDITIONAL",
+    "BOM_MATERIAL_BALANCE": "PASS",
+    "COST_AND_BUDGET_VALIDITY": "CONDITIONAL",
+    "CAPACITY_AND_LEADTIME_VALIDITY": "CONDITIONAL",
+    "UNCERTAINTY_SEMANTICS": "PASS",
+    "OBJECTIVE_VALIDITY": "CONDITIONAL",
+    "MULTIPLE_OPTIMA_RISK": "BLOCK",
+    "OVERALL_MODEL_AUDIT": "BLOCK"
+  },
+  "buffer_mechanism_experiment_admission": "NOT_ADMITTED_PENDING_SCOPE_AND_TIE_RULE_RESOLUTION",
+  "GO": false,
+  "status_encoding": "All requested status fields use PASS/CONDITIONAL/BLOCK; GO is a separate admission boolean",
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "preexisting_tracked_modifications": [
+    " M docs/v25_phase1_certification.md",
+    " M docs/v25_phase1_formal_certification.md",
+    " M examples/run_v25_formal.py",
+    " M src/prefab_v25/data.py",
+    " M src/prefab_v25/model.py",
+    " M src/prefab_v25/source.py",
+    " M tests/test_v25.py"
+  ],
+  "formal_baseline": "artifacts/v25_phase22_20261110_222857/",
+  "frozen_git_sha": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "verified_manifest_entries": 915,
+  "model_source_sha256": {
+    "<REPOSITORY_ROOT>\\examples\\run_v25_formal.py": "7cc29072ea2cbf101793fd5e7536c771f23b27217d401ea829a089430297d985",
+    "<REPOSITORY_ROOT>\\src\\prefab_v25\\data.py": "f1a9601c7ff2ecad262524c6003d3238c36b880cc04d51cb15f5ff31732e0cc4",
+    "<REPOSITORY_ROOT>\\src\\prefab_v25\\model.py": "5ec55de3c7650a6123897c1c5a5dd9c3524166921f4c25af287b91ccbf6fc116",
+    "<REPOSITORY_ROOT>\\src\\prefab_v25\\source.py": "c85d305dd3fb04e7ef3c5d8b650557036b7af519368764d1332a9bb8cbc9b21b",
+    "<REPOSITORY_ROOT>\\src\\prefab_v25\\formal.py": "93f08b270be83f8bcb7f4f16df30470a65540e7b6484efe4f90aebe1c1970d96"
+  },
+  "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "source_zip_sha256": "dec8343a2c63f434452efc3e9ec31fac2f81f508b77baeb9a80b3b8035595ed5",
+  "pure_static_checks": {
+    "scenario_vectors_verified": 55,
+    "shared_x_declared_before_profile_loop": true,
+    "miniature_policy_scenario_matches": 108,
+    "miniature_cover_optima_verified": 2,
+    "archived_direct_cases_verified": 6,
+    "archived_fixed_policy_Q_pairs_verified": 184,
+    "representative_counterexample": {
+      "scenario": "L1_S1_LONG_ABRUPT",
+      "K": "K1",
+      "delta_O": 0,
+      "costs": [
+        "1",
+        "27/19",
+        "27/19"
+      ],
+      "budget": "5805/19",
+      "archived_representative": [
+        304,
+        1,
+        0
+      ],
+      "lexicographically_smaller_feasible_representative": [
+        304,
+        0,
+        1
+      ],
+      "Q_both": 280,
+      "cost_both": "5803/19",
+      "issue": "Documented (C,T,O) lexicographic representative not implemented by exact_cover argmin-C/min-O allocation"
+    }
+  },
+  "budget_utilization_of_min_cost_service_optimal_representatives": {
+    "rows": 1944,
+    "minimum": "6720/6751",
+    "minimum_decimal": 0.9954080876907125,
+    "under_90_percent": 0,
+    "positive_slack": 1876
+  },
+  "formal_model_changes": 0,
+  "formal_data_changes": 0,
+  "uncertainty_changes": 0,
+  "Gurobi_imports": 0,
+  "Gurobi_calls": 0,
+  "optimizer_calls": 0,
+  "ML_fits": 0,
+  "formal_experiments": 0,
+  "PR_merges": 0,
+  "protected_existing_files_unchanged": 1494,
+  "source_readonly_checks_file": "source_readonly_checks.json",
+  "workspace_status_file": "workspace_status.txt",
+  "baseline_git_tracking": "Frozen Phase22 artifact directory is untracked; HEAD alone is insufficient for replay",
+  "stock_capacity_scope": "Source SKU bounds only where present; no T1 BEV SKU upper bound and no shared volume capacity"
+}

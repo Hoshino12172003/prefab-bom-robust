@@ -1,0 +1,35 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "formal_baseline": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+  "verified_frozen_entries": 915,
+  "registered_code_hashes_verified": 5,
+  "upstream_manifest_identities_verified": 4,
+  "previous_data_audit_manifest": "PASS",
+  "original_sheets_read": 12,
+  "network_nodes": 12,
+  "network_arcs": 11,
+  "BOM_records": 87059,
+  "battery_recipe": [
+    10,
+    6,
+    4
+  ],
+  "battery_lead_periods": [
+    20,
+    1,
+    1
+  ],
+  "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "original_parameter_registry_rows": 42,
+  "source_orders": 28000,
+  "BEV_orders": 3003,
+  "BEV_groups": 28,
+  "risk_reveal": "tau0; post t=s-60, s61..74",
+  "risk_semantics": "L1 terminal component cumulative release; L2 production capacity; L3 transport capacity; unchanged",
+  "budget": "Original B=r*K, K215/644/1073; unchanged",
+  "cross_version_inputs_used": false,
+  "Gurobi_imports": 0,
+  "Gurobi_calls": 0,
+  "optimize_calls": 0
+}

@@ -1,0 +1,25 @@
+test_01_old_sources_18 (__main__.CalendarAuditTests.test_01_old_sources_18) ... ok
+test_02_old_evidence_23 (__main__.CalendarAuditTests.test_02_old_evidence_23) ... ok
+test_03_original_parameters_42_unchanged_assignment (__main__.CalendarAuditTests.test_03_original_parameters_42_unchanged_assignment) ... ok
+test_04_new_evidence_counts_and_case_grade (__main__.CalendarAuditTests.test_04_new_evidence_counts_and_case_grade) ... ok
+test_05_evidence_links_and_sources_resolve (__main__.CalendarAuditTests.test_05_evidence_links_and_sources_resolve) ... ok
+test_06_no_invented_numeric_calendar_instances (__main__.CalendarAuditTests.test_06_no_invented_numeric_calendar_instances) ... ok
+test_07_unknown_calendar_does_not_mean_empty_calendar (__main__.CalendarAuditTests.test_07_unknown_calendar_does_not_mean_empty_calendar) ... ok
+test_08_given_window_membership (__main__.CalendarAuditTests.test_08_given_window_membership) ... ok
+test_09_given_jit_sequence_remains_valid (__main__.CalendarAuditTests.test_09_given_jit_sequence_remains_valid) ... ok
+test_10_completed_pack_not_yet_dispatched_stays_t1 (__main__.CalendarAuditTests.test_10_completed_pack_not_yet_dispatched_stays_t1) ... ok
+test_11_incomplete_pack_is_not_t1_stock (__main__.CalendarAuditTests.test_11_incomplete_pack_is_not_t1_stock) ... ok
+test_12_dispatched_pack_not_arrived_is_not_oem (__main__.CalendarAuditTests.test_12_dispatched_pack_not_arrived_is_not_oem) ... ok
+test_13_arrived_but_later_release_is_not_usable_buffer (__main__.CalendarAuditTests.test_13_arrived_but_later_release_is_not_usable_buffer) ... ok
+test_14_unknown_release_not_zero_delay (__main__.CalendarAuditTests.test_14_unknown_release_not_zero_delay) ... ok
+test_15_cannot_dispatch_before_completion (__main__.CalendarAuditTests.test_15_cannot_dispatch_before_completion) ... ok
+test_16_cannot_use_before_arrival (__main__.CalendarAuditTests.test_16_cannot_use_before_arrival) ... ok
+test_17_physical_lead_not_changed_by_calendar_audit (__main__.CalendarAuditTests.test_17_physical_lead_not_changed_by_calendar_audit) ... ok
+test_18_batch_and_release_notice_not_adopted_as_wait (__main__.CalendarAuditTests.test_18_batch_and_release_notice_not_adopted_as_wait) ... ok
+test_19_booking_menu_selection_not_fixed_schedule (__main__.CalendarAuditTests.test_19_booking_menu_selection_not_fixed_schedule) ... ok
+test_20_no_gurobi_import (__main__.CalendarAuditTests.test_20_no_gurobi_import) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.361s
+
+OK

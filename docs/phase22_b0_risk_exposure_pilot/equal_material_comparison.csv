@@ -1,0 +1,7 @@
+﻿policy,N_complete_kit,components_equivalent,terminal,exact_cost,acquisition,processing,transport,node_holding,pipeline_charge,within_original_B215,layer,normal_Q,outage_Q,loss,preparation_certificate,scope
+Equal_Cell,159,"[1590, 954, 636]","[159, 0, 0]",159,159,0,0,0,0,True,production,159,0,159,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure
+Equal_T1,159,"[1590, 954, 636]","[0, 159, 0]",795/4,159,159/4,0,0,0,True,production,159,159,0,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure
+OEM,159,"[1590, 954, 636]","[0, 0, 159]",4293/20,159,159/4,159/10,0,0,True,production,159,159,0,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure
+Equal_Cell,159,"[1590, 954, 636]","[159, 0, 0]",159,159,0,0,0,0,True,transport,159,0,159,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure
+Equal_T1,159,"[1590, 954, 636]","[0, 159, 0]",795/4,159,159/4,0,0,0,True,transport,159,0,159,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure
+OEM,159,"[1590, 954, 636]","[0, 0, 159]",4293/20,159,159/4,159/10,0,0,True,transport,159,159,0,full independent physical/cost certificate in each solved NR/outage,equal physical amount;not equal expenditure

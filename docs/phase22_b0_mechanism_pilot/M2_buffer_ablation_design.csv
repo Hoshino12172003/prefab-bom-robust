@@ -1,0 +1,6 @@
+﻿ablation,terminal_support,task_id,intermediate_flows,risk_set,budget,outputs,control
+Full,"[true, true, true]",OPT_014,"ALL u,p,f retained;only terminalx support constrained",ALL55,215,"V,G,R1_C/T/O_ranges,V_minus_NoBuffer,V_Full_minus_best_single","same resources,costs,risks,post,objectives"
+No_buffer,"[false, false, false]",OPT_025,"ALL u,p,f retained;only terminalx support constrained",ALL55,215,"V,G,R1_C/T/O_ranges,V_minus_NoBuffer,V_Full_minus_best_single","same resources,costs,risks,post,objectives"
+Cell_only,"[true, false, false]",OPT_026,"ALL u,p,f retained;only terminalx support constrained",ALL55,215,"V,G,R1_C/T/O_ranges,V_minus_NoBuffer,V_Full_minus_best_single","same resources,costs,risks,post,objectives"
+T1_only,"[false, true, false]",OPT_027,"ALL u,p,f retained;only terminalx support constrained",ALL55,215,"V,G,R1_C/T/O_ranges,V_minus_NoBuffer,V_Full_minus_best_single","same resources,costs,risks,post,objectives"
+OEM_only,"[false, false, true]",OPT_028,"ALL u,p,f retained;only terminalx support constrained",ALL55,215,"V,G,R1_C/T/O_ranges,V_minus_NoBuffer,V_Full_minus_best_single","same resources,costs,risks,post,objectives"

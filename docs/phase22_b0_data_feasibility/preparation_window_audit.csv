@@ -1,0 +1,12 @@
+﻿item,current_value,unit,source_file,sheet,field,formula_or_interpretation,classification,preparation_window_identified
+Post horizon,61..74 = relative1..14,source period,2020_dataset_OfAutomotiveProductionNetwork.xlsb,capacity_at_arc;demands,period_t,t=s-60,DIRECTLY_AVAILABLE,False
+Reveal point,tau0 at source60/61 boundary,frozen relative period,docs/v25_phase20_prospective_instance_spec.md,NOT_XLSB,tau,"Fixed design, not observed accident timestamp",SCENARIO_PARAMETER,False
+Preparation horizon H,NULL,period,12-sheet schema; extension E01-E08,NONE,NOT_PRESENT,Cannot infer earliest permitted preparation from due dates alone,SCENARIO_PARAMETER,False
+Order release timestamp,NULL,period,2020_dataset_OfAutomotiveProductionNetwork.xlsb,demands,"Fields only node_n,product_p,demand_d_npt,period_t","period_t is due, not release",UNAVAILABLE,False
+Normal battery production schedule,NULL,Pack/period,2020_dataset_OfAutomotiveProductionNetwork.xlsb,max_flow_product_per_arc;max_flow_group_per_arc,planned_flow,"365+20 upper records, zero battery records; not actual booked workload",UNAVAILABLE,False
+Historical dispatch coverage,"39,46,53,59,60; battery46,53,60",source period,2020_dataset_OfAutomotiveProductionNetwork.xlsb,initial_flows,period_t;initial_flow,Sparse pre-window dispatches do not define continuous usable window,DIRECTLY_AVAILABLE,False
+Battery historical arrivals,"61,66,73,80; none<=60",source period,2020_dataset_OfAutomotiveProductionNetwork.xlsb,initial_flows;arcs,period_t+process_lead_time_l_ij,Pack production/transport60+1; components46/53/60+20,DERIVABLE,False
+Components ready by reveal lower lead requirement,20,period,extension E02; raw arcs,arcs,process_lead_time_l_ij,Only if new procurement traverses full source arc and no opening protection,DERIVABLE,False
+T1 Pack ready by reveal lower lead requirement,21,period,extension E02-E03; raw arcs,arcs,20+1,Procurement<=-21 and production<=-1,DERIVABLE,False
+OEM Pack ready by reveal lower lead requirement,22,period,extension E02-E04; raw arcs,arcs,20+1+1,Procurement<=-22; production<=-2; transport<=-1,DERIVABLE,False
+Period duration / real dates,Frozen documents use daily periods; real dates absent,period; NOT_VERIFIED_CALENDAR_DAY,docs/v25_phase20_prospective_instance_spec.md; XLSB,all period fields,period_t,No calendar conversion or annual-cost division without matching convention,UNAVAILABLE,False

@@ -1,0 +1,13 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "frozen_baseline": "artifacts/v25_phase22_20261110_222857",
+  "manifest_entries_verified": 915,
+  "upstream_manifest_identities_verified": 4,
+  "model_code_identities_verified": 5,
+  "prior_audit_hashes_verified": true,
+  "protected_input_count": 1507,
+  "execution_authorized": false,
+  "source_zip_sha256": "dec8343a2c63f434452efc3e9ec31fac2f81f508b77baeb9a80b3b8035595ed5",
+  "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e"
+}

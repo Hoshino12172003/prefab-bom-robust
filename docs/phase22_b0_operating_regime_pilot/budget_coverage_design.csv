@@ -1,0 +1,5 @@
+﻿environment,B,pure_Cell_max,pure_T1_max,pure_OEM_max,source,economic_meaning
+D0,215,215,172,159,frozen input,"normalized resource allocation,not enterprise dollars"
+DB_T_BOUNDARY,1075/4,215,215,199,215*5/4,Dedicated material supply still limits total N215
+DB_FULL_BOUNDARY,1161/4,215,215,215,215*27/20,Budget nonbinding for entire original Q formation simplex
+DB_DR_COMMON_DEMAND_ENVELOPE,81081/20,3003,3003,3003,D*27/20;S=C=F=D,"Design factor,not proof of global service sufficiency"

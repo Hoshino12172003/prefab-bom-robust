@@ -1,0 +1,189 @@
+{
+  "scope": "Given toy algebra witnesses only; not source-instance optimization or an experiment",
+  "checks": [
+    {
+      "window": 0,
+      "state": [
+        0,
+        0,
+        0
+      ],
+      "terminal": [
+        0,
+        0,
+        0
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        0,
+        0,
+        0
+      ],
+      "purchased_kits": 0,
+      "production": 0,
+      "transport": 0
+    },
+    {
+      "window": 20,
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "terminal": [
+        1,
+        0,
+        0
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        20,
+        0,
+        0
+      ],
+      "purchased_kits": 1,
+      "production": 0,
+      "transport": 0
+    },
+    {
+      "window": 21,
+      "state": [
+        0,
+        1,
+        0
+      ],
+      "terminal": [
+        0,
+        1,
+        0
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        20,
+        1,
+        0
+      ],
+      "purchased_kits": 1,
+      "production": 1,
+      "transport": 0
+    },
+    {
+      "window": 21,
+      "state": [
+        2,
+        3,
+        0
+      ],
+      "terminal": [
+        2,
+        3,
+        0
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        100,
+        3,
+        0
+      ],
+      "purchased_kits": 5,
+      "production": 3,
+      "transport": 0
+    },
+    {
+      "window": 22,
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "terminal": [
+        0,
+        0,
+        1
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        20,
+        1,
+        1
+      ],
+      "purchased_kits": 1,
+      "production": 1,
+      "transport": 1
+    },
+    {
+      "window": 22,
+      "state": [
+        2,
+        3,
+        4
+      ],
+      "terminal": [
+        2,
+        3,
+        4
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        180,
+        7,
+        4
+      ],
+      "purchased_kits": 9,
+      "production": 7,
+      "transport": 4
+    },
+    {
+      "window": 23,
+      "state": [
+        2,
+        3,
+        4
+      ],
+      "terminal": [
+        2,
+        3,
+        4
+      ],
+      "site_inventory_periods": [
+        0,
+        0,
+        0
+      ],
+      "pipeline_item_periods": [
+        180,
+        7,
+        4
+      ],
+      "purchased_kits": 9,
+      "production": 7,
+      "transport": 4
+    }
+  ],
+  "fits": 0,
+  "optimize_calls": 0
+}

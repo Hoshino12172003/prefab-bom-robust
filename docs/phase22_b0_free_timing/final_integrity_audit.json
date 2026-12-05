@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "static_checks": 20,
+  "checks": {
+    "nine_required_deliverables_present": true,
+    "prior_six_packages_restored": true,
+    "frozen_915_entries_and_5_code_hashes_verified": true,
+    "all_twelve_source_sheets_read": true,
+    "original_BOM_and_leads_retained": true,
+    "all_source_risk_profiles_retained": true,
+    "tables_have_9_events_8_states_3_forms_3_positions": true,
+    "first_stage_events_common": true,
+    "L1_release_is_post_reveal": true,
+    "qualified_OEM_input_not_silently_certified": true,
+    "new_position_extrema_and_counts_null": true,
+    "no_new_service_values_in_form_table": true,
+    "no_cost_or_capacity_values_assigned": true,
+    "no_new_optimality_results_claimed": true,
+    "optional_stationary_rate_not_authorized": true,
+    "raw_test_log_24_passed": true,
+    "protected_1631_inputs_unchanged": true,
+    "outside_directory_git_state_unchanged": true,
+    "no_solver_import": true,
+    "implementation_block_authorization_false": true
+  },
+  "solver_free_tests": 24,
+  "protected_files": 1631,
+  "changed_protected_files": [],
+  "limitation": "Static checks and supplied-flow witnesses do not certify source-instance optimal values, complete policy sets or implementation readiness"
+}

@@ -1,0 +1,8 @@
+﻿item,formula,code,data_or_evidence,implementation_boundary
+C/T/O physical states,"J01-J03,J10",src/prefab_v25/data.py:5-21,XLSB BOM/arcs;10/6/4;20/1/1,Source semantics exist; new preparation equations not implemented
+Production and transport completion,J01-J04,src/prefab_v25/model.py:35-50,Original post-period t+lead convention,Existing post recourse only; event prep is design
+First-stage boundary,J10,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:55-76,Terminal buffers andL1 cumulative release,Current terminal interface exists; prep plans not implemented
+Preparation exposure,"J05,J08,J09",docs/phase22_b0_jit_identifiability/test_temporal_math.py:ledger,Fixed source leads; derived given-flow integration,Independent audit helper only; no formal feature/model code
+Preparation cost and budget,J06,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:54,Old B=rK and endpoint value proxies; new feesNULL,Old budget exists; J06 not implemented or calibrated
+Objective layers,R0/R1/R2,artifacts/v25_phase22_20261110_222857/direct_diagnostics.py:79,Formal maxZ; frozen documentation cost/lex reporting,Cost/lex not solver objectives in formal code
+Representative mismatch,multiple_optima_implications.md:section3,artifacts/v25_phase22_20261110_222857/design.py:162-182,"Archived pair304,1,0 and304,0,1",Existing issue retained; not fixed

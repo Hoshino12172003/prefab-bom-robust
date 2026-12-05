@@ -1,0 +1,3318 @@
+{
+  "service_scaled": 2,
+  "cost_scaled": 2,
+  "service_scale": 1,
+  "cost_scale": 1,
+  "primary_witness": {
+    "x_C": 0,
+    "x_T": 2,
+    "x_O": 0,
+    "Z": 2,
+    "post|NR|I|battery-supplier_inv|BEV|1": 1,
+    "post|NR|I|battery-supplier_inv|BEV|2": 0,
+    "post|NR|I|battery-supplier_inv|BEV|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|3": 0,
+    "post|NR|I|zp7|BEV|1": 0,
+    "post|NR|I|zp7|BEV|2": 0,
+    "post|NR|I|zp7|BEV|3": 0,
+    "post|NR|I|zp8|G3|1": 0,
+    "post|NR|I|zp8|G3|2": 0,
+    "post|NR|I|zp8|G3|3": 0,
+    "post|NR|q|zp7|zp8|G3|1": 0,
+    "post|NR|q|zp7|zp8|G3|2": 1,
+    "post|NR|q|zp7|zp8|G3|3": 1,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": 0,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|1": 1,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|2": 1,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|3": 0,
+    "post|NR|y|G3|1": 0,
+    "post|NR|y|G3|2": 1,
+    "post|NR|y|G3|3": 1,
+    "post|NR|K|1": 0,
+    "post|NR|K|2": 0,
+    "post|NR|K|3": 0,
+    "H_C": 0,
+    "H_T": 0,
+    "H_O": 0,
+    "H_U": 40,
+    "H_WIP": 2,
+    "H_V": 0
+  },
+  "cost_witness": {
+    "x_C": 0,
+    "x_T": 2,
+    "x_O": 0,
+    "Z": 2,
+    "post|NR|I|battery-supplier_inv|BEV|1": 1,
+    "post|NR|I|battery-supplier_inv|BEV|2": 0,
+    "post|NR|I|battery-supplier_inv|BEV|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery1|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery2|3": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|1": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|2": 0,
+    "post|NR|I|battery-supplier_prod|componment_battery3|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery1|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery2|3": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|1": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|2": 0,
+    "post|NR|I|battery-supplier_trans|componment_battery3|3": 0,
+    "post|NR|I|zp7|BEV|1": 0,
+    "post|NR|I|zp7|BEV|2": 0,
+    "post|NR|I|zp7|BEV|3": 0,
+    "post|NR|I|zp8|G3|1": 0,
+    "post|NR|I|zp8|G3|2": 1,
+    "post|NR|I|zp8|G3|3": 0,
+    "post|NR|q|zp7|zp8|G3|1": 0,
+    "post|NR|q|zp7|zp8|G3|2": 1,
+    "post|NR|q|zp7|zp8|G3|3": 1,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": 0,
+    "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": 0,
+    "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": 0,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|1": 1,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|2": 1,
+    "post|NR|q|battery-supplier_inv|zp7|BEV|3": 0,
+    "post|NR|y|G3|1": 0,
+    "post|NR|y|G3|2": 0,
+    "post|NR|y|G3|3": 2,
+    "post|NR|K|1": 0,
+    "post|NR|K|2": 0,
+    "post|NR|K|3": 0,
+    "H_C": 0,
+    "H_T": 0,
+    "H_O": 0,
+    "H_U": 40,
+    "H_WIP": 2,
+    "H_V": 0
+  },
+  "R0_ranges": {
+    "x_C": [
+      0,
+      0
+    ],
+    "x_T": [
+      2,
+      2
+    ],
+    "x_O": [
+      0,
+      0
+    ]
+  },
+  "R1_ranges": {
+    "x_C": [
+      0,
+      0
+    ],
+    "x_T": [
+      2,
+      2
+    ],
+    "x_O": [
+      0,
+      0
+    ]
+  },
+  "primary_trajectory": {
+    "original_columns": {
+      "x_C": 0,
+      "x_T": 2,
+      "x_O": 0,
+      "Z": 2,
+      "post|NR|I|battery-supplier_inv|BEV|1": 1,
+      "post|NR|I|battery-supplier_inv|BEV|2": 0,
+      "post|NR|I|battery-supplier_inv|BEV|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|3": 0,
+      "post|NR|I|zp7|BEV|1": 0,
+      "post|NR|I|zp7|BEV|2": 0,
+      "post|NR|I|zp7|BEV|3": 0,
+      "post|NR|I|zp8|G3|1": 0,
+      "post|NR|I|zp8|G3|2": 0,
+      "post|NR|I|zp8|G3|3": 0,
+      "post|NR|q|zp7|zp8|G3|1": 0,
+      "post|NR|q|zp7|zp8|G3|2": 1,
+      "post|NR|q|zp7|zp8|G3|3": 1,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": 0,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|1": 1,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|2": 1,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|3": 0,
+      "post|NR|y|G3|1": 0,
+      "post|NR|y|G3|2": 1,
+      "post|NR|y|G3|3": 1,
+      "post|NR|K|1": 0,
+      "post|NR|K|2": 0,
+      "post|NR|K|3": 0,
+      "H_C": 0,
+      "H_T": 0,
+      "H_O": 0,
+      "H_U": 40,
+      "H_WIP": 2,
+      "H_V": 0
+    },
+    "terminal_inventory": {
+      "C": 0,
+      "T": 2,
+      "O": 0
+    },
+    "preparation_flows": [],
+    "preparation_states": [],
+    "component_states": [],
+    "exposures": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 40,
+      "WIP": 2,
+      "V": 0
+    },
+    "recourse": {
+      "NR": [
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "1"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "3"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "1"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "3"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "K",
+          "index": [
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "K",
+          "index": [
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "K",
+          "index": [
+            "3"
+          ],
+          "quantity": 0
+        }
+      ]
+    }
+  },
+  "cost_trajectory": {
+    "original_columns": {
+      "x_C": 0,
+      "x_T": 2,
+      "x_O": 0,
+      "Z": 2,
+      "post|NR|I|battery-supplier_inv|BEV|1": 1,
+      "post|NR|I|battery-supplier_inv|BEV|2": 0,
+      "post|NR|I|battery-supplier_inv|BEV|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery1|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery2|3": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|1": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|2": 0,
+      "post|NR|I|battery-supplier_prod|componment_battery3|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery1|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery2|3": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|1": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|2": 0,
+      "post|NR|I|battery-supplier_trans|componment_battery3|3": 0,
+      "post|NR|I|zp7|BEV|1": 0,
+      "post|NR|I|zp7|BEV|2": 0,
+      "post|NR|I|zp7|BEV|3": 0,
+      "post|NR|I|zp8|G3|1": 0,
+      "post|NR|I|zp8|G3|2": 1,
+      "post|NR|I|zp8|G3|3": 0,
+      "post|NR|q|zp7|zp8|G3|1": 0,
+      "post|NR|q|zp7|zp8|G3|2": 1,
+      "post|NR|q|zp7|zp8|G3|3": 1,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery1|3": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery2|3": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|1": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|2": 0,
+      "post|NR|q|battery-supplier_trans|battery-supplier_prod|componment_battery3|3": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|1": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|2": 0,
+      "post|NR|q|battery-supplier_prod|battery-supplier_inv|BEV|3": 0,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|1": 1,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|2": 1,
+      "post|NR|q|battery-supplier_inv|zp7|BEV|3": 0,
+      "post|NR|y|G3|1": 0,
+      "post|NR|y|G3|2": 0,
+      "post|NR|y|G3|3": 2,
+      "post|NR|K|1": 0,
+      "post|NR|K|2": 0,
+      "post|NR|K|3": 0,
+      "H_C": 0,
+      "H_T": 0,
+      "H_O": 0,
+      "H_U": 40,
+      "H_WIP": 2,
+      "H_V": 0
+    },
+    "terminal_inventory": {
+      "C": 0,
+      "T": 2,
+      "O": 0
+    },
+    "preparation_flows": [],
+    "preparation_states": [],
+    "component_states": [],
+    "exposures": {
+      "C": 0,
+      "T": 0,
+      "O": 0,
+      "U": 40,
+      "WIP": 2,
+      "V": 0
+    },
+    "recourse": {
+      "NR": [
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "1"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_inv",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_prod",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "battery-supplier_trans",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp7",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "I",
+          "index": [
+            "zp8",
+            "G3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "zp7",
+            "zp8",
+            "G3",
+            "3"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery1",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery2",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_trans",
+            "battery-supplier_prod",
+            "componment_battery3",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_prod",
+            "battery-supplier_inv",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "1"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "2"
+          ],
+          "quantity": 1
+        },
+        {
+          "kind": "q",
+          "index": [
+            "battery-supplier_inv",
+            "zp7",
+            "BEV",
+            "3"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "y",
+          "index": [
+            "G3",
+            "3"
+          ],
+          "quantity": 2
+        },
+        {
+          "kind": "K",
+          "index": [
+            "1"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "K",
+          "index": [
+            "2"
+          ],
+          "quantity": 0
+        },
+        {
+          "kind": "K",
+          "index": [
+            "3"
+          ],
+          "quantity": 0
+        }
+      ]
+    }
+  },
+  "R1_policies": [
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "joint_set_complete": true,
+  "representative_policy_selected": false,
+  "records": [
+    {
+      "stage": "primary_service",
+      "objective": {
+        "scale": 1,
+        "constant": 0,
+        "terms": {
+          "v000003": 1
+        },
+        "sense": "max"
+      },
+      "wall_seconds": 0.001563000027090311,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 2,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0010001659393310547,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": -0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 0.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 1.0,
+          "v000051": 1.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 68,
+          "nonzeros": 190
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_C_min",
+      "objective": {
+        "terms": {
+          "v000000": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0008366997353732586,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 0.0,
+        "objective_bound": 0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_C_max",
+      "objective": {
+        "terms": {
+          "v000000": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0008061998523771763,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": -0.0,
+        "objective_bound": -0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_T_min",
+      "objective": {
+        "terms": {
+          "v000001": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0006363000720739365,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_T_max",
+      "objective": {
+        "terms": {
+          "v000001": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0006422000005841255,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_O_min",
+      "objective": {
+        "terms": {
+          "v000002": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0006744000129401684,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 0.0,
+        "objective_bound": 0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R0_x_O_max",
+      "objective": {
+        "terms": {
+          "v000002": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0007031001150608063,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": -0.0,
+        "objective_bound": -0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "secondary_cost",
+      "objective": {
+        "scale": 1,
+        "constant": 0,
+        "terms": {
+          "v000056": 1,
+          "v000000": 1,
+          "v000002": 1,
+          "v000001": 1
+        },
+        "sense": "min"
+      },
+      "wall_seconds": 0.0010142000392079353,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 69,
+          "nonzeros": 191
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_C_min",
+      "objective": {
+        "terms": {
+          "v000000": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0009535001590847969,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 0.0,
+        "objective_bound": 0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_C_max",
+      "objective": {
+        "terms": {
+          "v000000": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0007076999172568321,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": -0.0,
+        "objective_bound": -0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_T_min",
+      "objective": {
+        "terms": {
+          "v000001": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0007274998351931572,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_T_max",
+      "objective": {
+        "terms": {
+          "v000001": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0010770000517368317,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 2.0,
+        "objective_bound": 2.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_O_min",
+      "objective": {
+        "terms": {
+          "v000002": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.000898399855941534,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 0.0,
+        "objective_bound": 0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0010001659393310547,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "R1_x_O_max",
+      "objective": {
+        "terms": {
+          "v000002": 1
+        },
+        "constant": 0,
+        "scale": 1,
+        "sense": "max"
+      },
+      "wall_seconds": 0.0007217000238597393,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": -0.0,
+        "objective_bound": -0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": 1.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 0.0,
+          "v000051": 2.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": 0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 70,
+          "nonzeros": 195
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_0",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005783000960946083,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_1",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005612000823020935,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_2",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0004893997684121132,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_3",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.000609199982136488,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_4",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005565998144447803,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0010001659393310547,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_5",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0013584000989794731,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_6",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0011576996184885502,
+      "snapshot": {
+        "status": "OPTIMAL",
+        "solution_count": 1,
+        "objective_value": 0.0,
+        "objective_bound": 0.0,
+        "gap": 0.0,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {
+          "v000000": -0.0,
+          "v000001": 2.0,
+          "v000002": -0.0,
+          "v000003": 2.0,
+          "v000004": 1.0,
+          "v000005": 0.0,
+          "v000006": 0.0,
+          "v000007": 0.0,
+          "v000008": 0.0,
+          "v000009": 0.0,
+          "v000010": 0.0,
+          "v000011": 0.0,
+          "v000012": 0.0,
+          "v000013": 0.0,
+          "v000014": 0.0,
+          "v000015": 0.0,
+          "v000016": 0.0,
+          "v000017": 0.0,
+          "v000018": 0.0,
+          "v000019": 0.0,
+          "v000020": 0.0,
+          "v000021": 0.0,
+          "v000022": 0.0,
+          "v000023": 0.0,
+          "v000024": 0.0,
+          "v000025": 0.0,
+          "v000026": 0.0,
+          "v000027": 0.0,
+          "v000028": 0.0,
+          "v000029": -0.0,
+          "v000030": 0.0,
+          "v000031": 0.0,
+          "v000032": 1.0,
+          "v000033": 1.0,
+          "v000034": 0.0,
+          "v000035": 0.0,
+          "v000036": -0.0,
+          "v000037": 0.0,
+          "v000038": 0.0,
+          "v000039": -0.0,
+          "v000040": 0.0,
+          "v000041": 0.0,
+          "v000042": -0.0,
+          "v000043": 0.0,
+          "v000044": 0.0,
+          "v000045": 0.0,
+          "v000046": 1.0,
+          "v000047": 1.0,
+          "v000048": -0.0,
+          "v000049": 0.0,
+          "v000050": 1.0,
+          "v000051": 1.0,
+          "v000052": 0.0,
+          "v000053": 0.0,
+          "v000054": 0.0,
+          "v000055": -0.0,
+          "v000056": -0.0,
+          "v000057": -0.0,
+          "v000058": 40.0,
+          "v000059": 2.0,
+          "v000060": 0.0
+        },
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_7",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005544000305235386,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_8",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005650999955832958,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_9",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005371998995542526,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_10",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005279998295009136,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_11",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0006837998516857624,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_12",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0006330995820462704,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_13",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005564000457525253,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_14",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005601998418569565,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_15",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005478998646140099,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_16",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005413000471889973,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0010001659393310547,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_17",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005484996363520622,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_18",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005528000183403492,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_19",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005069002509117126,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_20",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005883998237550259,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_21",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005731000564992428,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0010001659393310547,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_22",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005820002406835556,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_23",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005677998997271061,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_24",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005501997657120228,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0009999275207519531,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_25",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0006030001677572727,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    },
+    {
+      "stage": "joint_26",
+      "objective": {
+        "terms": {},
+        "constant": 0,
+        "scale": 1,
+        "sense": "min"
+      },
+      "wall_seconds": 0.0005848999135196209,
+      "snapshot": {
+        "status": "INFEASIBLE",
+        "solution_count": 0,
+        "objective_value": null,
+        "objective_bound": "inf",
+        "gap": null,
+        "solver_runtime": 0.0,
+        "nodes": 0.0,
+        "values": {},
+        "statistics": {
+          "variables": 61,
+          "constraints": 73,
+          "nonzeros": 198
+        }
+      },
+      "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f"
+    }
+  ],
+  "statistics": {
+    "variables": 61,
+    "constraints": 70,
+    "nonzeros": 195
+  },
+  "certification": "SOLVER_STATUS_PLUS_EXACT_PRIMAL;SYNTHETIC_REFERENCE_MATCH_REQUIRED",
+  "solver_version": [
+    13,
+    0,
+    1
+  ],
+  "model_sha256": "2cd8c65dc86f102a43dccb096235b138dc0fdeff1f87dd75cb9bb71df7b2069f",
+  "real_optimizer_calls": 41,
+  "expected_reference_verified": true
+}

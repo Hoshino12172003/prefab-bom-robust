@@ -1,0 +1,24 @@
+{
+  "Python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+  "executable": "C:\\Program Files\\Python312\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "CPU": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "logical_CPUs": 14,
+  "physical_CPUs": 14,
+  "total_RAM": 33820106752,
+  "available_RAM": 15793328128,
+  "free_disk": 203693662208,
+  "parameters": {
+    "Threads": 1,
+    "Seed": 0,
+    "TimeLimit": 30,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09
+  },
+  "environment_optimize_calls": 0
+}

@@ -1,0 +1,38 @@
+{
+  "run_id": "anchor_20261201_181729",
+  "run_root": "<REPOSITORY_ROOT>\\experiments\\b0_mechanism_anchor_runs\\anchor_20261201_181729",
+  "ascii_stage_root": "D:\\b0_automotive_logs\\anchor_20261201_181729",
+  "authorization_path": "<REPOSITORY_ROOT>\\experiments\\b0_mechanism_anchor_runs\\anchor_20261201_181729\\authorization.json",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "batches": [
+    {
+      "batch": 1,
+      "task_ids": [
+        "OPT_014",
+        "EVAL_166",
+        "LEGACY_NR_FIXED_CROSSCHECK"
+      ],
+      "reason": "latest user prioritizes original/new fixed-policy comparison;OPT_014 is its existing dependency"
+    },
+    {
+      "batch": 2,
+      "task_ids": [
+        "OPT_025",
+        "OPT_001",
+        "OPT_002",
+        "OPT_003",
+        "OPT_004"
+      ],
+      "reason": "No-buffer and NR basic optimizations"
+    },
+    {
+      "batch": 3,
+      "task_ids": [
+        "OPT_006",
+        "OPT_007",
+        "EVAL_167"
+      ],
+      "reason": "staticA/reachability and cross-risk evaluation"
+    }
+  ]
+}

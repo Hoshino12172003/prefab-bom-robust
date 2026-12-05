@@ -1,0 +1,74 @@
+{
+  "P0_P1_PROJECTION_NECESSITY": {
+    "judgment": "PROVED_UNDER_STATED_ASSUMPTIONS",
+    "evidence_source": "P0_P1_projection_proof.md;aggregation_counterexamples.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Q,free timing,all prejobs complete,shared background,zero extra time cost or properly reaggregated charges",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "P0_P1_PROJECTION_SUFFICIENCY": {
+    "judgment": "PROVED_UNDER_STATED_ASSUMPTIONS",
+    "evidence_source": "P0_P1_projection_proof.md;aggregation_counterexamples.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Q,free timing,all prejobs complete,shared background,zero extra time cost or properly reaggregated charges",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "P0_P1_COST_EQUIVALENCE": {
+    "judgment": "PROVED_UNDER_STATED_ASSUMPTIONS",
+    "evidence_source": "P0_P1_projection_proof.md;aggregation_counterexamples.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Q,free timing,all prejobs complete,shared background,zero extra time cost or properly reaggregated charges",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "P0_P1_RECOURSE_EQUIVALENCE": {
+    "judgment": "PROVED_UNDER_STATED_ASSUMPTIONS",
+    "evidence_source": "P0_P1_projection_proof.md;aggregation_counterexamples.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Q,free timing,all prejobs complete,shared background,zero extra time cost or properly reaggregated charges",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "JOINT_CONFIGURATION_THEOREM_STATUS": {
+    "judgment": "CONDITIONAL_SUFFICIENT_CERTIFICATE_AND_SIMPLIFIED_STRICT_GAIN_PROVED",
+    "evidence_source": "conditional_joint_value_theory.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "General min-risk marginal efficiency theorem not claimed",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "RISK_MASKING_THEOREM_STATUS": {
+    "judgment": "PROVED_CONDITIONAL_OPTIMUM_SET_AND_STATIC_CHAIN_PROPERTIES",
+    "evidence_source": "risk_masking_conditions.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "RISK_DOMINANCE_THEOREM_STATUS": {
+    "judgment": "PROVED_SAME_LAYER_POINTWISE;UNIFORM_L2_VS_L3_ORDER_REFUTED_IN_EXPANDED_DOMAIN",
+    "evidence_source": "risk_dominance_analysis.md;risk_order_reversal_certificate.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "L1 full worst identity for expanded Cell remains uncertified;reversal is not a complete global worst-set switch",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "STRUCTURAL_LITERATURE_NOVELTY": {
+    "judgment": "INSUFFICIENT_EVIDENCE_FOR_ORIGINAL_GENERAL_THEOREM",
+    "evidence_source": "structural_literature_comparison.csv;literature_access_and_search.md",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "RMI/reserve capacity complementarity is prior art;Lucker full text still denied",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  },
+  "STRUCTURAL_AGGREGATION_CONTRIBUTION": {
+    "judgment": "PROVED_MODEL_SPECIFIC_PROPERTY;ORIGINALITY_NOT_ESTABLISHED",
+    "evidence_source": "P0_P1_projection_proof.md;T2;literature comparison",
+    "scope": "CURRENT_FROZEN_CASE_AND_DECLARED_Q_PARAMETRIC_DOMAIN",
+    "counterexample": "Center joint value0;different resources may give different result",
+    "unresolved_limitations": "Not an empirical company estimate;formal independent evaluation remains unexecuted",
+    "next_recommendation": "Freeze independent formal parametric protocol before any new solver grant"
+  }
+}

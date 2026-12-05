@@ -1,0 +1,53 @@
+{
+  "source_zip_sha256": "dec8343a2c63f434452efc3e9ec31fac2f81f508b77baeb9a80b3b8035595ed5",
+  "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "source_paths": [
+    "E:\\文献阅读\\论文写作\\prefab\\数据\\Data for Optimisation model for multi-item multi-echelon supply chains with nested multi-level products.zip",
+    "D:\\chatgpt\\供给侧BOM\\2020_dataset_OfAutomotiveProductionNetwork.xlsb"
+  ],
+  "frozen_upstream_manifest_hashes_verified": 4,
+  "source_sheet_rows": {
+    "products": 28049,
+    "nodes": 12,
+    "nodes_inflow": 44,
+    "arcs": 11,
+    "capacity_at_arc": 154,
+    "max_flow_product_per_arc": 365,
+    "max_flow_group_per_arc": 20,
+    "operations": 15,
+    "BOM": 87059,
+    "demands": 28000,
+    "initial_inventories": 82,
+    "initial_flows": 117
+  },
+  "source_order_count": 28000,
+  "source_BEV_count": 3003,
+  "source_BEV_groups": 28,
+  "unit_identity_bom_rows": 49,
+  "prospective_order_count": 3003,
+  "prospective_groups": 28,
+  "battery_initial_all_zero": true,
+  "battery_historical_rows": 0,
+  "battery_external_keys": 0,
+  "battery_stock_bounds": {
+    "('zp7', 'BEV')": [
+      0,
+      99999
+    ],
+    "('battery-supplier_prod', 'componment_battery1')": [
+      0,
+      99999
+    ],
+    "('battery-supplier_prod', 'componment_battery2')": [
+      0,
+      99999
+    ],
+    "('battery-supplier_prod', 'componment_battery3')": [
+      0,
+      99999
+    ]
+  },
+  "Gurobi_imports": 0,
+  "Gurobi_calls": 0,
+  "optimizer_calls": 0
+}

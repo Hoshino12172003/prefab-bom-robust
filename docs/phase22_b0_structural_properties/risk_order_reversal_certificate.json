@@ -1,0 +1,36 @@
+{
+  "status": "COUNTEREXAMPLE_TO_UNIFORM_L2_L3_ORDER",
+  "evidence": [
+    {
+      "policy": "DBDR_CELL",
+      "Q_L2": "854",
+      "Q_L3": "928",
+      "difference": "-74",
+      "policy_sha256": "17948cc79d203d02c0ee7903aa541c5cd698e49e26982539bba778ffafc80912",
+      "network_sha256": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+      "certificates": [
+        "<REPOSITORY_ROOT>\\experiments\\b0_operating_regime_runs\\20261203_143928\\attempts\\DBDR_CELL__L2_56c038056cb54cd7b5f90140406a89e5\\primary_service.certificate.json",
+        "<REPOSITORY_ROOT>\\experiments\\b0_operating_regime_runs\\20261203_143928\\attempts\\DBDR_CELL__L3_394ceeb88d1d4ea3bcd6e8533651b6b1\\primary_service.certificate.json"
+      ]
+    },
+    {
+      "policy": "DBDR_T1",
+      "Q_L2": "2672",
+      "Q_L3": "1001",
+      "difference": "1671",
+      "policy_sha256": "28097a5406cdcdd5346cded219007b873158ee3088c1d96c23c0b02cb2df64d0",
+      "network_sha256": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+      "certificates": [
+        "<REPOSITORY_ROOT>\\experiments\\b0_operating_regime_runs\\20261203_143928\\attempts\\DBDR_T1__L2_bfad1cea4df8494b9c16787f83b8332a\\primary_service.certificate.json",
+        "<REPOSITORY_ROOT>\\experiments\\b0_operating_regime_runs\\20261203_143928\\attempts\\DBDR_T1__L3_126fc411aeb3448085bbb3b618b19da1\\primary_service.certificate.json"
+      ]
+    }
+  ],
+  "common_environment": "DB_DR_COMMON_DEMAND_ENVELOPE",
+  "common_budget": "81081/20",
+  "same_material_N": 3003,
+  "same_network_and_U0": true,
+  "new_solver_calls": 0,
+  "proof": "38 exact vector comparisons establish each selected risk attains its family min for any policy;two exact policies reverse these family minima",
+  "limitation": "Does not certify expanded Cell L1 family or full-U0 worst identity"
+}

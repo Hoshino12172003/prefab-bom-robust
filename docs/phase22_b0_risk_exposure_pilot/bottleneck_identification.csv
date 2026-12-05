@@ -1,0 +1,8 @@
+﻿mechanism,evidence,status,counterexample,causal
+UPSTREAM_MATERIAL_LIMIT,Normal Q=N for sampled policies;material cut N<=215,SUPPORTED_IN_RSP_C,R1 adds2791kits Q2378,True
+POST_CAPACITY_REDUNDANCY,Normal cap294>N<=215;R2/R3 no gain,SUPPORTED_BOUNDED_ORIGINAL_POLICY_DOMAIN,R1 makes downstream capacity and L2/L3 consequential,True
+UPSTREAM_MASKING_L2,D_L2 base0 vsR1 1524 under identical fixed Cell212,MATCHED_INTERACTION_SUPPORTED,T1/OEM buffer avoids post production exposure,True
+UPSTREAM_MASKING_L3,D_L3 base0 vsR1 1450,MATCHED_INTERACTION_SUPPORTED,OEM159 survives full transportation block,True
+JOINT_RESOURCE_BOTTLENECK,R1 alone2378 vsR42658,PARTIAL_NO_UNIQUE_RESOURCE_SET,R1+P andR1+T individual tests not run,PARTIAL
+BOM_COMPONENT_IMBALANCE,all new supply and buffering use complete10/6/4 kits,NOT_IDENTIFIED,Not a raw-enterprise balance proof,False
+TEMPORAL_MISMATCH,lead cutoffs72/73 and duration grid,PARTIAL,No onset re-timing control,False

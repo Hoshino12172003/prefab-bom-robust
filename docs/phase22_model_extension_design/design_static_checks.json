@@ -1,0 +1,99 @@
+{
+  "checks": [
+    {
+      "name": "lead20_purchase_arrives_as_component_at_zero",
+      "result": "PASS"
+    },
+    {
+      "name": "lead21_chain_reaches_T1_not_OEM",
+      "result": "PASS"
+    },
+    {
+      "name": "lead22_complete_chain_reaches_OEM",
+      "result": "PASS"
+    },
+    {
+      "name": "reject_same_period_production_and_transport_credit",
+      "result": "PASS"
+    },
+    {
+      "name": "reject_production_before_component_arrival",
+      "result": "PASS"
+    },
+    {
+      "name": "reject_cross_tau_procurement",
+      "result": "PASS"
+    },
+    {
+      "name": "three_terminal_forms_conserve_all_purchases",
+      "result": "PASS"
+    },
+    {
+      "name": "BOM_10_6_4_component_conservation",
+      "result": "PASS"
+    },
+    {
+      "name": "pipeline_carrying_units_include_20_1_1_occupancy",
+      "result": "PASS"
+    },
+    {
+      "name": "flow_vs_endpoint_cost_bridge_is_algebra_not_new_calibration",
+      "result": "PASS"
+    },
+    {
+      "name": "projected_no_good_exactly_excludes_(1, 1, 1)",
+      "result": "PASS"
+    },
+    {
+      "name": "projected_no_good_exactly_excludes_(0, 0, 0)",
+      "result": "PASS"
+    },
+    {
+      "name": "projected_no_good_exactly_excludes_(2, 2, 2)",
+      "result": "PASS"
+    },
+    {
+      "name": "projected_no_good_exactly_excludes_(1, 0, 2)",
+      "result": "PASS"
+    },
+    {
+      "name": "archived_witness_equality_and_lex_mismatch",
+      "result": "PASS"
+    },
+    {
+      "name": "no_new_cost_values_assigned",
+      "result": "PASS"
+    },
+    {
+      "name": "live_source_zip_sha256",
+      "result": "PASS"
+    },
+    {
+      "name": "live_source_xlsb_sha256",
+      "result": "PASS"
+    },
+    {
+      "name": "all_1507_existing_inputs_and_previous_audit_unchanged",
+      "result": "PASS"
+    },
+    {
+      "name": "nine_required_outputs_present",
+      "result": "PASS"
+    },
+    {
+      "name": "no_solver_package_imported",
+      "result": "PASS"
+    }
+  ],
+  "passed": 21,
+  "failed": 0,
+  "protected_files": 1507,
+  "fixed_archived_policy_values_replayed": 2,
+  "full_policy_enumerations": 0,
+  "formal_model_modifications": 0,
+  "previous_audit_modifications": 0,
+  "Gurobi_imports": 0,
+  "Gurobi_calls": 0,
+  "optimize_calls": 0,
+  "ML_fits": 0
+}

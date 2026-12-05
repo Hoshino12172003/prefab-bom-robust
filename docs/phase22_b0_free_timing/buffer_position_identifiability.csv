@@ -1,0 +1,4 @@
+﻿position,state_coordinate,optimal_objective,R0_min,R0_max,R1_min,R1_max,number_equal_service_equal_cost_policies,unique_policy,substitution_test,theoretical_outer_bound,scope,status
+PROD,C0,NULL_NOT_COMPUTED,NULL,NULL,NULL,NULL,NULL_NOT_COMPUTED,NOT_CERTIFIED,"changeC while preservefullBOM,floorrelease,resource,budgetandV/Gstar",C0<=floor(B/a);sourcebounds andsupply maytighten,NEW_B0_ONLY; notoldarchivedlabels,PROTOCOL_ONLY
+T1,T0,NULL_NOT_COMPUTED,NULL,NULL,NULL,NULL,NULL_NOT_COMPUTED,NOT_CERTIFIED,"T->O needsW,preptransport,qualification,cost andsameoptimalset","T0<=min(C_pre_sum,floor(B/a))","NEW_B0_ONLY; notold(304,1,0)optimality",PROTOCOL_ONLY
+OEM,O0,NULL_NOT_COMPUTED,NULL,NULL,NULL,NULL,NULL_NOT_COMPUTED,NOT_CERTIFIED,samePack earlieravailability notsamepreparationcostorresources,"O0<=min(C_pre_sum,F_pre_sum,floor(B/a))",NEW_B0_ONLY; oldeconomicpairisbackgroundnotnewcertificate,PROTOCOL_ONLY

@@ -1,0 +1,5 @@
+﻿condition,W,S_pre,C_pre,F_pre,budget,one_Cell_kit_reachable,one_T1_Pack_reachable,one_OEM_Pack_reachable,P0_task,P1_task,P0_service,P1_service,P1_cost,P1_R1_ranges,scope
+PRODUCTION_0,22,215,0,215,215,True,False,False,OPT_017,OPT_018,104,104,212,"{""x_C"": [212, 212], ""x_T"": [0, 0], ""x_O"": [0, 0]}",complete10/6/4 kits; Q total quotas; no per-period rate; no real remaining capacity
+PRODUCTION_108,22,215,108,215,215,True,True,True,OPT_019,OPT_020,148,148,215,"{""x_C"": [80, 80], ""x_T"": [108, 108], ""x_O"": [0, 0]}",complete10/6/4 kits; Q total quotas; no per-period rate; no real remaining capacity
+TRANSPORT_0,22,215,215,0,215,True,True,False,OPT_021,OPT_022,172,172,215,"{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}",complete10/6/4 kits; Q total quotas; no per-period rate; no real remaining capacity
+TRANSPORT_108,22,215,215,108,215,True,True,True,OPT_023,OPT_024,172,172,215,"{""x_C"": [0, 0], ""x_T"": [172, 172], ""x_O"": [0, 0]}",complete10/6/4 kits; Q total quotas; no per-period rate; no real remaining capacity

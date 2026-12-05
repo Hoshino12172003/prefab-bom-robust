@@ -1,0 +1,22 @@
+{
+  "execution_authorized": false,
+  "scope": "RISK_RECOURSE_CROSSCHECK_AND_REGRESSION_ONLY",
+  "maximum_total_optimizer_calls": 30,
+  "authorization_source": "USER_ATTACHMENT_ce6d6e47-a487-4007-96a1-35aa6980d4ff",
+  "configuration_sha256": "b06e0492a9cd7ab4bad953aaf9cd34f1fa2de86c00e7d8c2551fa814957689cc",
+  "source_code_sha256": "84d24ef7046f411dc0bfd43dbc00d3d9c641d8c0dfd179af29caeadf8f5c6816",
+  "network_identity": "0a5c147ca9e6322f972bf47bfe1024d5a7a38a22c4d1d3e36afebc9a61e74045",
+  "risk_catalog_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "task_sha256": {
+    "XC_L1_NEW": "41b91c0f6d93a3c507abab34fcd96b5e25fe9c23c3ec9628ee98493422b93102",
+    "XC_L1_LEGACY": "334c6c5b88f24c9c39d57a7f9fce05ab792a14f702aed5bbc6146496f363ba97",
+    "XC_L2_NEW": "f0ca15f777deacb083fae08a7a8928211f296774e36f076ae3e802d9e71e2565",
+    "XC_L2_LEGACY": "48fdeedbaa65e1687ae7375fe844981d19c0e32457be71668085b696822b6994",
+    "XC_L3_NEW": "10ec140ab51ce34aa17e0095b98b598a469bd9a5826a7d8407a586c1f8c2b314",
+    "XC_L3_LEGACY": "c8a0b0d272c65de275f91210fd95618ca962d79240a238c635a1fb43cb4e54e4",
+    "OPT_002": "803f45cd253e3023afb8c0cf796cef755fc2d0700676ae462693e229ce358777",
+    "OPT_003": "462bc675b4049c07690ae146cb086a163ded8905fd56c940e092da204d0ff6d0"
+  },
+  "engineering_code_sha256": "d0f1bdf69ca091c7ebe5fb56e6ece8c9113678b9cd58fc278fe8fb1cd62682e1",
+  "closed_reason": "COMPLETED_OR_STOPPED"
+}

@@ -1,0 +1,9 @@
+﻿state_id,state,meaning,balance_or_definition,unit,exposure,terminal_rule,formula,source,data_or_assumption,status
+S01,C,balanced componentkits atPROD,C_s=C_prev+u_(s-20)-p_s,kit,H_C=sum C_s*Delta_s,physicalC0;usable afterreveal viaL1 only,"F02,F06,F10",source.py batteryBOM;data.py BUFFER_EFFECTS,DESIGN_USING_SOURCE_BOM,CONDITIONAL_DESIGN
+S02,I_C_i,individual componentSKU,"I_C_i=b_i*C;b=(10,6,4)",component units,H_i=b_i*H_C,do not add separately ifsamekit alreadycounted,F02,XLSB BOM;source.py:128-136,SOURCE_COEFFICIENT,PASS_MAPPING_ONLY
+S03,T,completed qualifiedPack atT1,T_s=T_prev+p_(s-1)-f_s,Pack,H_T=sum T_s*Delta_s,T0 entersT1 initialPack,"F03,F06,F10",data.py:8-20;direct_diagnostics.py:55,DESIGN_WITH_A_Q,CONDITIONAL_DESIGN
+S04,O,arrived qualified usablePack atOEM,O_s=O_prev+qualified f_(s-1),Pack,H_O=sum O_s*Delta_s,O0 accepted-ready before0;not intransit/unaccepted,"F04,F06,F10",model.py:48-49;direct_diagnostics.py:55,A_Q_ASSUMPTION_REAL_TIME_UNKNOWN,CONDITIONAL_NOT_EMPIRICAL_CERTIFICATION
+S05,U,upstream components intransit,U_s=sum u_r for r<=s<r+20,kit,H_U=20N,U0=0,"F09,F11",XLSB upstreamlead20,STRICT_DERIVATION,NOT_ADDITIONAL_STOCK
+S06,WIP,processing notcompleted,W_s=sum p_r for r<=s<r+1,Pack-equivalent,H_W=P,WIP0=0;neverinjectasT,"F09,F11",XLSB productionlead1,STRICT_DERIVATION,NOT_FINISHED_PACK
+S07,V,Pack transport intransit,V_s=sum f_r for r<=s<r+1,Pack,H_V=F,V0=0;neverinjectasO,"F09,F11",XLSB transportlead1,STRICT_DERIVATION,NOT_OEM_STOCK
+S08,C_locked_post,unreleased fractionafterreveal,"locked_i,t=b_i*(C0-floor(gamma_t*C0))",component units,not a prepH term,retainphysicalspace;newusable increments only,F16_interface,direct_diagnostics.py:65-76,FROZEN_CODE,KEEP_UNCHANGED

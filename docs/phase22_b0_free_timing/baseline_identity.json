@@ -1,0 +1,46 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "frozen_directory": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857",
+  "frozen_entries": 915,
+  "upstream_manifest_hashes": 4,
+  "code_hashes": 5,
+  "protected_files": 1631,
+  "prior_six_folders_read": 6,
+  "prior_text_tables_json_read": 89,
+  "previous_calendar_package_sha256": "PASS",
+  "source_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "sheets": 12,
+  "nodes": 12,
+  "arcs": 11,
+  "bom_rows": 87059,
+  "battery_recipe": [
+    [
+      "componment_battery1",
+      10
+    ],
+    [
+      "componment_battery2",
+      6
+    ],
+    [
+      "componment_battery3",
+      4
+    ]
+  ],
+  "lead_periods": [
+    20,
+    1,
+    1
+  ],
+  "source_vins": 28000,
+  "bev_demand": 3003,
+  "bev_groups": 28,
+  "frozen_profiles": 55,
+  "reveal": "0- qualified receipts precede tau0; relative post1..14",
+  "cross_version_inputs_used": false,
+  "formal_current_objective": "max worst service only; no pre-period flows or holding cost implemented",
+  "current_case_receipt_qualification_time": "UNKNOWN; qualified-arrival convention is a model assumption",
+  "gurobi_imports": 0,
+  "optimize_calls": 0
+}
