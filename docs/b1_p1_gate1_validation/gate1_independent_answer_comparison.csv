@@ -1,0 +1,13 @@
+﻿instance_id,expected_feasible,actual_feasible,expected_service,actual_service,independent_enumerated_service,expected_cost,actual_cost,independent_enumerated_cost,complete_terminal_projection_match,certified_expected_infeasible,match
+no_risk,True,True,1,1,1,0,0,0,True,False,True
+multilevel,True,True,1,1,1,0,0,0,True,False,True
+shared_component,True,True,1,1,1,0,0,0,True,False,True
+multi_input_output,True,True,2,2,2,0,0,0,True,False,True
+window_0,True,True,0,0,0,0,0,0,True,False,True
+window_1,True,True,1,1,1,1,1,1,True,False,True
+T1_base,True,True,1,1,1,4,4,4,True,False,True
+BTO_release,True,True,1,1,1,0,0,0,True,False,True
+locked_release,True,True,1,1,1,1,1,1,True,False,True
+hard_storage_infeasible,False,False,,,,,,,False,True,True
+plan_FIXED,False,False,,,,,,,False,True,True
+plan_UPPER,True,True,0,0,0,0,0,0,True,False,True

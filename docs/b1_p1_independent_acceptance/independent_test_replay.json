@@ -1,0 +1,27 @@
+{
+  "pytest_exit_code": 0,
+  "B1_tests": 86,
+  "B0_tests": 54,
+  "B1R_tests": 30,
+  "pytest_collected": 140,
+  "unique_pytest_node_ids": 140,
+  "pytest_skipped": 0,
+  "pytest_failures": 0,
+  "unittest_skipped": 0,
+  "unittest_failures": 0,
+  "unittest_errors": 0,
+  "original_node_ids_match": true,
+  "finite_check_counts": {
+    "T1_base_target_checks": 10080,
+    "T1_budget_inverse_checks": 69888,
+    "T1_general_resource_target_checks": 25200,
+    "T1_star_target_checks": 3024,
+    "T3_network_policy_capacity_checks": 6400
+  },
+  "blocked_Gurobi_imports": [],
+  "Gurobi_module_loaded": false,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "passed": true
+}

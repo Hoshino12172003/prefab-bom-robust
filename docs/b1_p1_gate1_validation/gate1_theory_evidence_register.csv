@@ -1,0 +1,4 @@
+﻿theory,mechanism,Gate1_instances,observed_evidence,status,not_certified
+T1,共享组件与专用总成的联合准备,T1_base,"service=1; cost=4; terminal C=1,A=1,B=0; full terminal range/member matches independent enumeration",PARTIAL_NUMERICAL_EVIDENCE,general thresholds/resource intervals/star extensions/novelty
+T2,BOM多投入多产出、齐套与共享资源竞争,multilevel;shared_component;multi_input_output,"services1,1,2; original rows and independent replay agree; no duplicated shared input",BASIC_FLOW_RESOURCE_NUMERICAL_EVIDENCE,T2 integer inequality strength/LP improvement/new algorithm
+T3,风险遮蔽、第三物料截断与严格排序翻转,NONE_OF_THE_FOUR_T3_EXACT_Q_WITNESSES,T1_base adaptive recourse is not independently certified Q or a strict reversal,PENDING,all8 supplemental fixed-full-PRE Q queries remain unauthorized and unexecuted

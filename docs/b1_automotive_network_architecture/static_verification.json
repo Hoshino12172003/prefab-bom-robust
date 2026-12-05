@@ -1,0 +1,48 @@
+{
+  "protected_files_verified": 20779,
+  "protected_mismatches": 0,
+  "raw_workbook_hash_verified": true,
+  "physical_nodes": 12,
+  "physical_arcs": 11,
+  "legal_nonVIN_activity_state_keys": 135,
+  "configuration_pooled_state_keys": 239,
+  "proof_example": "SYNTHETIC_PROOF_EXAMPLE_ONLY",
+  "enumerated_policies": 9,
+  "mixed_worst": 1,
+  "mixed_min_cost": 4,
+  "mixed_optimal_policies": [
+    {
+      "common": 1,
+      "intermediate_A": 1,
+      "intermediate_B": 0,
+      "cost": 4,
+      "Q_w1": 1,
+      "Q_w2": 1,
+      "worst": 1
+    }
+  ],
+  "pure_worst": {
+    "common_only": 0,
+    "A_only": 0,
+    "B_only": 0
+  },
+  "non_submodular_counterexample": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "non_supermodular_counterexample": [
+    0,
+    1,
+    1,
+    1
+  ],
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "Gurobi_imports": 0,
+  "Gurobi_environment_initializations": 0,
+  "new_optimize_calls": 0,
+  "ML_fits": 0,
+  "B1_solver_implemented": false,
+  "formal_experiments": 0
+}

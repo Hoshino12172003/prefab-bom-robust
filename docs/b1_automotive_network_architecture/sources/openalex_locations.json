@@ -1,0 +1,813 @@
+[
+  {
+    "doi": "10.1016/j.ejor.2020.08.005",
+    "status": 200,
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0377221720306950/pdf",
+      "any_repository_has_fulltext": true
+    },
+    "best": {
+      "id": "doi:10.1016/j.ejor.2020.08.005",
+      "doi": "https://doi.org/10.1016/j.ejor.2020.08.005",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.ejor.2020.08.005",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377221720306950/pdf",
+      "source": {
+        "id": "https://openalex.org/S103321696",
+        "display_name": "European Journal of Operational Research",
+        "issn_l": "0377-2217",
+        "issn": [
+          "0377-2217",
+          "1872-6860"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "abdc-a-star",
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "fnege-1",
+          "jufo-2",
+          "ki-jl-2",
+          "norway-2",
+          "poland-140",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320990",
+        "host_organization_name": "Elsevier BV",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320990"
+        ],
+        "host_organization_lineage_names": [
+          "Elsevier BV"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "European Journal of Operational Research",
+      "raw_type": "journal-article"
+    },
+    "locations": [
+      {
+        "id": "doi:10.1016/j.ejor.2020.08.005",
+        "doi": "https://doi.org/10.1016/j.ejor.2020.08.005",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.ejor.2020.08.005",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0377221720306950/pdf",
+        "source": {
+          "id": "https://openalex.org/S103321696",
+          "display_name": "European Journal of Operational Research",
+          "issn_l": "0377-2217",
+          "issn": [
+            "0377-2217",
+            "1872-6860"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-1",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "European Journal of Operational Research",
+        "raw_type": "journal-article"
+      },
+      {
+        "id": "pmh:oai:RePEc:eee:ejores:v:290:y:2021:i:1:p:144-158",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0377221720306950",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306401271",
+          "display_name": "RePEc: Research Papers in Economics",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I77793887",
+          "host_organization_name": "Federal Reserve Bank of St. Louis",
+          "host_organization_lineage": [
+            "https://openalex.org/I77793887"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article"
+      },
+      {
+        "id": "pmh:oai:fraunhofer.de:N-614970",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://publica.fraunhofer.de/documents/N-614970.html",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400801",
+          "display_name": "Publikationsdatenbank der Fraunhofer-Gesellschaft (Fraunhofer-Gesellschaft)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4923324",
+          "host_organization_name": "Fraunhofer-Gesellschaft",
+          "host_organization_lineage": [
+            "https://openalex.org/I4923324"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Fraunhofer ISST",
+        "raw_type": "Journal Article"
+      },
+      {
+        "id": "pmh:oai:publica.fraunhofer.de:publica/265373",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://publica.fraunhofer.de/handle/publica/265373",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400318",
+          "display_name": "Fraunhofer-Publica (Fraunhofer-Gesellschaft)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4923324",
+          "host_organization_name": "Fraunhofer-Gesellschaft",
+          "host_organization_lineage": [
+            "https://openalex.org/I4923324"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "journal article"
+      }
+    ]
+  },
+  {
+    "doi": "10.1111/poms.13286",
+    "status": 200,
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://openaccess.city.ac.uk/id/eprint/25072/1/Mitigating_product_shortages_vf_with_authors.pdf",
+      "any_repository_has_fulltext": true
+    },
+    "best": {
+      "id": "pmh:oai:openaccess.city.ac.uk:25072",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://openaccess.city.ac.uk/id/eprint/25072/",
+      "pdf_url": "https://openaccess.city.ac.uk/id/eprint/25072/1/Mitigating_product_shortages_vf_with_authors.pdf",
+      "source": {
+        "id": "https://openalex.org/S4306401940",
+        "display_name": "City Research Online (City University London)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I180825142",
+        "host_organization_name": "City, University of London",
+        "host_organization_lineage": [
+          "https://openalex.org/I180825142"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Article"
+    },
+    "locations": [
+      {
+        "id": "doi:10.1111/poms.13286",
+        "doi": "https://doi.org/10.1111/poms.13286",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1111/poms.13286",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S149070780",
+          "display_name": "Production and Operations Management",
+          "issn_l": "1059-1478",
+          "issn": [
+            "1059-1478",
+            "1937-5956"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-1",
+            "ft50",
+            "jufo-3",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "utd24",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320017",
+          "host_organization_name": "SAGE Publishing",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320017"
+          ],
+          "host_organization_lineage_names": [
+            "SAGE Publishing"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Production and Operations Management",
+        "raw_type": "journal-article"
+      },
+      {
+        "id": "doi:10.2139/ssrn.3072382",
+        "doi": "https://doi.org/10.2139/ssrn.3072382",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2139/ssrn.3072382",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210172589",
+          "display_name": "SSRN Electronic Journal",
+          "issn_l": "1556-5068",
+          "issn": [
+            "1556-5068"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I1318003438",
+          "host_organization_name": "RELX Group (Netherlands)",
+          "host_organization_lineage": [
+            "https://openalex.org/I1318003438"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      },
+      {
+        "id": "pmh:oai:openaccess.city.ac.uk:25072",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openaccess.city.ac.uk/id/eprint/25072/",
+        "pdf_url": "https://openaccess.city.ac.uk/id/eprint/25072/1/Mitigating_product_shortages_vf_with_authors.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306401940",
+          "display_name": "City Research Online (City University London)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I180825142",
+          "host_organization_name": "City, University of London",
+          "host_organization_lineage": [
+            "https://openalex.org/I180825142"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "acceptedVersion",
+        "is_accepted": true,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Article"
+      },
+      {
+        "id": "pmh:oai:infoscience.epfl.ch:282287",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://infoscience.epfl.ch/record/282287",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400487",
+          "display_name": "Infoscience (Ecole Polytechnique F\u00e9d\u00e9rale de Lausanne)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I5124864",
+          "host_organization_name": "\u00c9cole Polytechnique F\u00e9d\u00e9rale de Lausanne",
+          "host_organization_lineage": [
+            "https://openalex.org/I5124864"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "research article"
+      }
+    ]
+  },
+  {
+    "doi": "10.1080/00207543.2021.1975058",
+    "status": 200,
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "oa_url": "https://doi.org/10.1080/00207543.2021.1975058",
+      "any_repository_has_fulltext": true
+    },
+    "best": {
+      "id": "doi:10.1080/00207543.2021.1975058",
+      "doi": "https://doi.org/10.1080/00207543.2021.1975058",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1080/00207543.2021.1975058",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S65690446",
+        "display_name": "International Journal of Production Research",
+        "issn_l": "0020-7543",
+        "issn": [
+          "0020-7543",
+          "1366-588X"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "abdc-a",
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "fnege-2",
+          "jufo-2",
+          "ki-jl-2",
+          "norway-2",
+          "poland-140",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320547",
+        "host_organization_name": "Taylor & Francis",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320547",
+          "https://openalex.org/P4310320449"
+        ],
+        "host_organization_lineage_names": [
+          "Taylor & Francis",
+          "Informa"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by-nc-nd",
+      "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "International Journal of Production Research",
+      "raw_type": "journal-article"
+    },
+    "locations": [
+      {
+        "id": "doi:10.1080/00207543.2021.1975058",
+        "doi": "https://doi.org/10.1080/00207543.2021.1975058",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1080/00207543.2021.1975058",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S65690446",
+          "display_name": "International Journal of Production Research",
+          "issn_l": "0020-7543",
+          "issn": [
+            "0020-7543",
+            "1366-588X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-2",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320547",
+          "host_organization_name": "Taylor & Francis",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320547",
+            "https://openalex.org/P4310320449"
+          ],
+          "host_organization_lineage_names": [
+            "Taylor & Francis",
+            "Informa"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Journal of Production Research",
+        "raw_type": "journal-article"
+      },
+      {
+        "id": "pmh:oai:RePEc:taf:tprsxx:v:60:y:2022:i:19:p:5956-5976",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "http://hdl.handle.net/10.1080/00207543.2021.1975058",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306401271",
+          "display_name": "RePEc: Research Papers in Economics",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I77793887",
+          "host_organization_name": "Federal Reserve Bank of St. Louis",
+          "host_organization_lineage": [
+            "https://openalex.org/I77793887"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article"
+      },
+      {
+        "id": "pmh:oai:figshare.com:article/16670974",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://figshare.com/articles/journal_contribution/Mitigation_strategies_against_supply_disruption_risk_a_case_study_at_the_Ford_Motor_Company/16670974",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4377196282",
+          "display_name": "Figshare",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4210132348",
+          "host_organization_name": "Figshare (United Kingdom)",
+          "host_organization_lineage": [
+            "https://openalex.org/I4210132348"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "",
+        "raw_type": "Text"
+      },
+      {
+        "id": "doi:10.6084/m9.figshare.16670974",
+        "doi": "https://doi.org/10.6084/m9.figshare.16670974",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.6084/m9.figshare.16670974",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4377196282",
+          "display_name": "Figshare",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4210132348",
+          "host_organization_name": "Figshare (United Kingdom)",
+          "host_organization_lineage": [
+            "https://openalex.org/I4210132348"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article-journal"
+      },
+      {
+        "id": "doi:10.6084/m9.figshare.16670974.v1",
+        "doi": "https://doi.org/10.6084/m9.figshare.16670974.v1",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.6084/m9.figshare.16670974.v1",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4377196282",
+          "display_name": "Figshare",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I4210132348",
+          "host_organization_name": "Figshare (United Kingdom)",
+          "host_organization_lineage": [
+            "https://openalex.org/I4210132348"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article-journal"
+      }
+    ]
+  },
+  {
+    "doi": "10.1016/j.cie.2024.110170",
+    "status": 200,
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "green",
+      "oa_url": "https://doi.org/10.2139/ssrn.4516180",
+      "any_repository_has_fulltext": true
+    },
+    "best": {
+      "id": "doi:10.2139/ssrn.4516180",
+      "doi": "https://doi.org/10.2139/ssrn.4516180",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.2139/ssrn.4516180",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4210172589",
+        "display_name": "SSRN Electronic Journal",
+        "issn_l": "1556-5068",
+        "issn": [
+          "1556-5068"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I1318003438",
+        "host_organization_name": "RELX Group (Netherlands)",
+        "host_organization_lineage": [
+          "https://openalex.org/I1318003438"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "posted-content"
+    },
+    "locations": [
+      {
+        "id": "doi:10.1016/j.cie.2024.110170",
+        "doi": "https://doi.org/10.1016/j.cie.2024.110170",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.cie.2024.110170",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S196821226",
+          "display_name": "Computers & Industrial Engineering",
+          "issn_l": "0360-8352",
+          "issn": [
+            "0360-8352",
+            "1879-0550"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "fnege-3",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computers &amp; Industrial Engineering",
+        "raw_type": "journal-article"
+      },
+      {
+        "id": "doi:10.2139/ssrn.4516180",
+        "doi": "https://doi.org/10.2139/ssrn.4516180",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.2139/ssrn.4516180",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210172589",
+          "display_name": "SSRN Electronic Journal",
+          "issn_l": "1556-5068",
+          "issn": [
+            "1556-5068"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I1318003438",
+          "host_organization_name": "RELX Group (Netherlands)",
+          "host_organization_lineage": [
+            "https://openalex.org/I1318003438"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "posted-content"
+      }
+    ]
+  },
+  {
+    "doi": "10.1016/j.ejor.2025.09.008",
+    "status": 200,
+    "open_access": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    },
+    "best": null,
+    "locations": [
+      {
+        "id": "doi:10.1016/j.ejor.2025.09.008",
+        "doi": "https://doi.org/10.1016/j.ejor.2025.09.008",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.ejor.2025.09.008",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S103321696",
+          "display_name": "European Journal of Operational Research",
+          "issn_l": "0377-2217",
+          "issn": [
+            "0377-2217",
+            "1872-6860"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-1",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "European Journal of Operational Research",
+        "raw_type": "journal-article"
+      }
+    ]
+  }
+]

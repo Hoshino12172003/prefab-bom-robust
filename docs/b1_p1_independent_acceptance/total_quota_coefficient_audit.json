@@ -1,0 +1,9 @@
+{
+  "implemented_relation": "bar_k_hat=sum_offset k",
+  "formal_relation": "B1R.07 allows independently specified bar_k",
+  "all_frozen_pre_kernels_single_offset": true,
+  "kernel_records": 38,
+  "restriction": "Current35 fit; general occupation-time vs throughput quota requires declared equality or audited auxiliary encoding",
+  "symbolic_counterexample": "k0=k1=1;dailyC=1;formal bar_k=1,total=1 allows1job; tied coefficient2 with same total excludes1job",
+  "existing_inputs_modified": false
+}

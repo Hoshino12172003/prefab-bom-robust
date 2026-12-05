@@ -1,0 +1,41 @@
+[
+  {
+    "id": "POM21_author",
+    "URL": "https://openaccess.city.ac.uk/id/eprint/25072/1/Mitigating_product_shortages_vf_with_authors.pdf",
+    "status": 200,
+    "bytes": 715754,
+    "pdf": true,
+    "path": "docs\\b1_architecture_refinement\\sources\\POM21_author.pdf",
+    "sha256": "bf090d545222aeea7c1d5040b1bb409d1548e657bbc2dbc76f331e48b5be5560"
+  },
+  {
+    "id": "MPC26",
+    "URL": "https://link.springer.com/content/pdf/10.1007/s12532-025-00300-3.pdf",
+    "status": 200,
+    "bytes": 772952,
+    "pdf": true,
+    "path": "docs\\b1_architecture_refinement\\sources\\MPC26.pdf",
+    "sha256": "b1a8a8c1aaf9eba8e3923fa32cdc336d13069239fdee3c7377e5adfcff419957"
+  },
+  {
+    "id": "FORD22_main",
+    "URL": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2021.1975058",
+    "status": 403,
+    "bytes": 5595,
+    "pdf": false
+  },
+  {
+    "id": "CIE24_main",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0360835224002912/pdfft",
+    "status": 403,
+    "bytes": 832980,
+    "pdf": false
+  },
+  {
+    "id": "EJOR26_main",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0377221725007258/pdfft",
+    "status": 403,
+    "bytes": 832980,
+    "pdf": false
+  }
+]

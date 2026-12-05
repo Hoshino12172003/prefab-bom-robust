@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "scope": "delivery",
+      "entries": 193,
+      "unique_entries": 193,
+      "mismatches": []
+    },
+    {
+      "scope": "historical",
+      "entries": 20884,
+      "unique_entries": 20884,
+      "mismatches": []
+    }
+  ],
+  "missing_from_delivery_manifest": [],
+  "listed_but_outside_expected_scope": [],
+  "manifest_sha256": "0a53f459d5a222d692f5aac6c2fe6e1653aeadd33bb154d1d50901676767c592",
+  "authorization_sha256": "8a724f67728a65942fab3ebd6232d982aeec6d9d556af125f43063b69d27bebe",
+  "seconds": 302.749,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "passed": true
+}

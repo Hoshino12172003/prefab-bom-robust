@@ -1,0 +1,2 @@
+# 物理模型冻结准入建议
+规定35个小实例与8次精确Q认证通过，可提交人工审查其声明BTO/有限事件域的物理实现准入；状态CONDITIONAL_FOR_HUMAN_REVIEW，不自动冻结B1-R。真实汽车案例静态编译不等于真实参数/运营认证；REAL_CASE_PARAMETER_STATUS=BLOCK。MTS、一般时间资源核等未支持接口不得包装成已认证。一般理论证明、文献边际贡献和算法原创性仍NOVELTY_UNKNOWN。没有正式汽车实验或新决策方法开发。

@@ -1,0 +1,477 @@
+{
+  "source_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "sheet_rows": {
+    "products": 28049,
+    "nodes": 12,
+    "nodes_inflow": 44,
+    "arcs": 11,
+    "capacity_at_arc": 154,
+    "max_flow_product_per_arc": 365,
+    "max_flow_group_per_arc": 20,
+    "operations": 15,
+    "BOM": 87059,
+    "demands": 28000,
+    "initial_inventories": 82,
+    "initial_flows": 117
+  },
+  "BEV_orders": 3003,
+  "BEV_aggregate_groups": 28,
+  "battery_capacity_rows": [
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 61.0,
+      "capacity": 294.0,
+      "source_row": 30
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 62.0,
+      "capacity": 294.0,
+      "source_row": 31
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 63.0,
+      "capacity": 294.0,
+      "source_row": 32
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 64.0,
+      "capacity": 294.0,
+      "source_row": 33
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 65.0,
+      "capacity": 294.0,
+      "source_row": 34
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 66.0,
+      "capacity": 294.0,
+      "source_row": 35
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 67.0,
+      "capacity": 294.0,
+      "source_row": 36
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 68.0,
+      "capacity": 294.0,
+      "source_row": 37
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 69.0,
+      "capacity": 294.0,
+      "source_row": 38
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 70.0,
+      "capacity": 294.0,
+      "source_row": 39
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 71.0,
+      "capacity": 294.0,
+      "source_row": 40
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 72.0,
+      "capacity": 294.0,
+      "source_row": 41
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 73.0,
+      "capacity": 294.0,
+      "source_row": 42
+    },
+    {
+      "origin": "battery-supplier_inv",
+      "destination": "zp7",
+      "period": 74.0,
+      "capacity": 294.0,
+      "source_row": 43
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 61.0,
+      "capacity": 294.0,
+      "source_row": 100
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 62.0,
+      "capacity": 294.0,
+      "source_row": 101
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 63.0,
+      "capacity": 294.0,
+      "source_row": 102
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 64.0,
+      "capacity": 294.0,
+      "source_row": 103
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 65.0,
+      "capacity": 294.0,
+      "source_row": 104
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 66.0,
+      "capacity": 294.0,
+      "source_row": 105
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 67.0,
+      "capacity": 294.0,
+      "source_row": 106
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 68.0,
+      "capacity": 294.0,
+      "source_row": 107
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 69.0,
+      "capacity": 294.0,
+      "source_row": 108
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 70.0,
+      "capacity": 294.0,
+      "source_row": 109
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 71.0,
+      "capacity": 294.0,
+      "source_row": 110
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 72.0,
+      "capacity": 294.0,
+      "source_row": 111
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 73.0,
+      "capacity": 294.0,
+      "source_row": 112
+    },
+    {
+      "origin": "battery-supplier_prod",
+      "destination": "battery-supplier_inv",
+      "period": 74.0,
+      "capacity": 294.0,
+      "source_row": 113
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 61.0,
+      "capacity": 0.0,
+      "source_row": 128
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 62.0,
+      "capacity": 0.0,
+      "source_row": 129
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 63.0,
+      "capacity": 0.0,
+      "source_row": 130
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 64.0,
+      "capacity": 0.0,
+      "source_row": 131
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 65.0,
+      "capacity": 0.0,
+      "source_row": 132
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 66.0,
+      "capacity": 0.0,
+      "source_row": 133
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 67.0,
+      "capacity": 2058.0,
+      "source_row": 134
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 68.0,
+      "capacity": 0.0,
+      "source_row": 135
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 69.0,
+      "capacity": 0.0,
+      "source_row": 136
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 70.0,
+      "capacity": 0.0,
+      "source_row": 137
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 71.0,
+      "capacity": 0.0,
+      "source_row": 138
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 72.0,
+      "capacity": 0.0,
+      "source_row": 139
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 73.0,
+      "capacity": 0.0,
+      "source_row": 140
+    },
+    {
+      "origin": "battery-supplier_trans",
+      "destination": "battery-supplier_prod",
+      "period": 74.0,
+      "capacity": 2058.0,
+      "source_row": 141
+    }
+  ],
+  "battery_BOM": [
+    [
+      "BEV",
+      1.0
+    ],
+    [
+      "componment_battery1",
+      10.0
+    ],
+    [
+      "componment_battery2",
+      6.0
+    ],
+    [
+      "componment_battery3",
+      4.0
+    ]
+  ],
+  "arcs": [
+    [
+      "zp7",
+      "zp8",
+      0.0,
+      "car"
+    ],
+    [
+      "gear-supplier_inv",
+      "zp7",
+      2.0,
+      "gear"
+    ],
+    [
+      "engine-supplier_inv",
+      "zp7",
+      1.0,
+      "engine"
+    ],
+    [
+      "gear-supplier_prod",
+      "gear-supplier_inv",
+      2.0,
+      "gear"
+    ],
+    [
+      "engine-supplier_prod",
+      "engine-supplier_inv",
+      1.0,
+      "engine"
+    ],
+    [
+      "battery-supplier_inv",
+      "zp7",
+      1.0,
+      "battery"
+    ],
+    [
+      "seat-supplier_inv",
+      "zp7",
+      0.0,
+      "seat"
+    ],
+    [
+      "battery-supplier_prod",
+      "battery-supplier_inv",
+      1.0,
+      "battery"
+    ],
+    [
+      "seat-supplier_prod",
+      "seat-supplier_inv",
+      0.0,
+      "seat"
+    ],
+    [
+      "seat-supplier_trans",
+      "seat-supplier_prod",
+      23.0,
+      "seat_componment"
+    ],
+    [
+      "battery-supplier_trans",
+      "battery-supplier_prod",
+      20.0,
+      "battery_componment"
+    ]
+  ],
+  "raw_rows": 143928,
+  "raw_field_headers": {
+    "products": [
+      "product_p",
+      "group_g",
+      "transportation_size_s"
+    ],
+    "nodes": [
+      "node_n"
+    ],
+    "nodes_inflow": [
+      "node_n",
+      "product_p"
+    ],
+    "arcs": [
+      "starting_node_i",
+      "ending_node_j",
+      "process_lead_time_l_ij",
+      "group_g"
+    ],
+    "capacity_at_arc": [
+      "starting_node_i",
+      "ending_node_j",
+      "period_t",
+      "capacity_c_ijt"
+    ],
+    "max_flow_product_per_arc": [
+      "starting_node_i",
+      "ending_node_j",
+      "product_p",
+      "period_t",
+      "planned_flow"
+    ],
+    "max_flow_group_per_arc": [
+      "starting_node_i",
+      "ending_node_j",
+      "group_g",
+      "period_t",
+      "planned_flow"
+    ],
+    "operations": [
+      "node_n",
+      "input_product_group_x",
+      "output_product_group_y",
+      "input_quantity_in_nxy",
+      "output_quantity_out_nxy",
+      "alpha_nxy",
+      "beta_nxy"
+    ],
+    "BOM": [
+      "mother",
+      "child",
+      "individual_input_quantity_q_mc"
+    ],
+    "demands": [
+      "node_n",
+      "product_p",
+      "demand_d_npt",
+      "period_t"
+    ],
+    "initial_inventories": [
+      "node_n",
+      "product_p",
+      "initial_inventory_I_np0",
+      "safety_stock",
+      "max_inventory",
+      "period_t"
+    ],
+    "initial_flows": [
+      "starting_node_i",
+      "ending_node_j",
+      "product_p",
+      "period_t",
+      "initial_flow"
+    ]
+  }
+}

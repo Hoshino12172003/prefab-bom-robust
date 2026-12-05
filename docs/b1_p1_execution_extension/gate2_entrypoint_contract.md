@@ -1,0 +1,3 @@
+# Gate2契约
+stage=GATE2，23任务169次。以原call_id扣除Gate1实际账本44次，禁止重做历史任务。保留原顺序、目标、独立答案和资源参数。原169次中163次预期OPTIMAL，6次预期INFEASIBLE是T1_equal_cost_multiopt的联合成员排除，不是整个实例不可行。
+真实入口prefab_b1_execution_v2.cli.run，经StageController绑定后执行execution.execute_authorized。原最坏服务认证后固定eta、再认证最小准备费用、再固定两层目标求终端投影。成员检查不能当作固定完整PRE。范围值或任一调用预期不符立即停止；不扩展额度。原Gate1只读沿用。Gate2完成并独立验收之前不得激活T3。

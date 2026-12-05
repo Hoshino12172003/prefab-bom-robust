@@ -1,0 +1,21 @@
+{
+  "required_solver_version": [
+    13,
+    0,
+    1
+  ],
+  "gurobi_parameters": {
+    "Threads": 1,
+    "Seed": 0,
+    "TimeLimit": 30,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09
+  },
+  "max_calls_per_instance": 1,
+  "expected_Q": 1
+}

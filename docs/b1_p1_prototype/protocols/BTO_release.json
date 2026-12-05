@@ -1,0 +1,40 @@
+{
+  "protocol_version": "B1-P1-SYNTHETIC-VALIDATION-0.1",
+  "scope": "SYNTHETIC_VERIFICATION_ONLY",
+  "execution_authorized": false,
+  "required_solver_version": [
+    13,
+    0,
+    1
+  ],
+  "gurobi_parameters": {
+    "Threads": 1,
+    "Seed": 0,
+    "TimeLimit": 30,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09
+  },
+  "max_calls_per_instance": 3,
+  "joint_policy_set_required": true,
+  "expected": {
+    "feasible": true,
+    "service": 1,
+    "cost": 0,
+    "reference_method": "HAND_CALCULATION",
+    "derivation": "final assembly day1 absent; day2 zero-lead assembly/delivery allowed",
+    "terminal_policies": [
+      {}
+    ],
+    "terminal_ranges": {},
+    "range_justification": "Independent endpoint enumeration for T1; fixed terminal constraints for T3; otherwise positive incremental cost, source bounds and hand resource/demand proof in derivation. Timing schedules are not claimed unique."
+  },
+  "time_limit_scope": "PER_OPTIMIZE_NOT_TOTAL_TASK",
+  "memory_limit_scope": "GUROBI_ENVIRONMENT_NOT_PYTHON_PROCESS_GUARANTEE",
+  "stop_on_any_uncertified_or_mismatch": true,
+  "no_automatic_retry": true
+}

@@ -1,0 +1,91 @@
+﻿module_id,model_module,mathematical_relation,code,implementation_status,independent_evidence,assumptions_and_limitations
+M01,多产品多级BOM,"one q consumes full b- vector, completion produces full b+ vector",src/prefab_b1_p1/direct.py:89,PASS_IN_DECLARED_DOMAIN,multi_input_output;multilevel,No output duplication; zero cycles excluded
+M02,共享组件与专用用途,scenario-specific consumption of common free stock; fixed transformation output classes,src/prefab_b1_p1/direct.py:93,PASS_IN_DECLARED_DOMAIN,shared_component;T1_*;T3_*,Actual raw case lacks bottom common-to-multiple-assembly mapping
+M03,正常与准备生产资源竞争,PRE dedicated/net C and quota; no endogenous normal preparation schedule,src/prefab_b1_p1/direct.py:51,CONDITIONAL_DEDICATED_RESOURCE_ASSUMPTION,T1_base;unit shared-resource tests,Do not call gross normal capacity residual capacity
+M04,MTS分配,BTO-only schema rejects MTS,src/prefab_b1_p1/schema.py:69,NOT_IMPLEMENTED_EXPLICIT_SCOPE,test_MTS_rejected,No MTS allocation proof; not a bug in approved BTO scope
+M05,共同库容,physical group sum F+locked; reveal N+X; PRE J dedicated,src/prefab_b1_p1/direct.py:140,PASS_IN_DECLARED_DOMAIN,hard_storage_infeasible;locked common-cap unit tests,Fixed intra-day event order matters with tight storage
+M06,准备窗口,-W..0; complete operation/resource support before reveal,src/prefab_b1_p1/direct.py:42,PASS_IN_DECLARED_DOMAIN,window_0/1/2;B0_map_*,W elapsed time; W+1 labels; not real enterprise W
+M07,计划模式,sum same-day flow =plan or <=plan by global mode,src/prefab_b1_p1/direct.py:169,PASS_MODES_SEPARATE,plan_FIXED;plan_UPPER,Raw planned_flow meaning still unknown
+M08,提前期和拓扑,completion=start+lead; arrivals before zero DAG; explicit PRE/POST order,src/prefab_b1_p1/direct.py:7,CONDITIONAL_FIXED_EVENT_DOMAIN,multilevel;B0_map_*;positive-lead unit tests,No complete equivalence to arbitrary intraday split-batch scheduling
+M09,库存守恒,J and F equal previous+arrivals-input-delivery,src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+M10,预算费用,PRE flow cost +h*J*delta +g*q*lead; same secondary cost,src/prefab_b1_p1/direct.py:121,PASS_NORMALIZED_ACCOUNTING_ONLY,T1_*;pipeline_cost;legal_JIT,Unknown real case economic costs remain BLOCK
+M11,累计释放,floor rho X and increment Kt-Kt-1; boundary K0 once,src/prefab_b1_p1/direct.py:134,PASS_PROTECTED_COHORT_DOMAIN,locked_release,Normal locked cohorts unsupported; B0 whole-kit floor is different
+M12,信息结构,"one common PRE block, POST block per scenario; whole path revealed at tau",src/prefab_b1_p1/direct.py:84,PASS_TWO_STAGE_NOT_MULTISTAGE,T1_base;nonanticipativity unit test,Not rolling observation of an unknown future risk trajectory
+M13,不完全追索,all scenario recourse blocks must be feasible; infeasible is NULL,src/prefab_b1_p1/execution.py:59,PASS_STATUS_LOGIC_WITH_MOCK_ONLY,hard_storage_infeasible;plan_FIXED,Real SDK status and infeasibility certification untested
+M14,词典序目标,max eta then exact fixed eta min same cost; fix cost for ranges,src/prefab_b1_p1/execution.py:53,PASS_LOGIC_UNTESTED_REAL_SDK,exact-certificate and objective-lock tests,No epsilon weighted objective; mocks do not test actual SDK fix
+M15,固定政策入口,optional fixed_terminal accepted by schema but ignored by raw build_direct,src/prefab_b1_p1/synthetic.py:314,INTERFACE_DEFECT_WRAPPER_ONLY_SAFE,contract_counterexamples.json,General entry gives feasible service3 for requested fixed service2 policy
+M16,逐场景精确Q,eta<=S does not imply S=max_y S for nonworst risk,src/prefab_b1_p1/direct.py:170,MISSING_IN_213_SCENARIO_Q_CERTIFICATE,T3_*; exact slack witness,"Achieved(2,2) can be lex-optimal while true Q=(2,3)"
+M17,最优集合,coordinate min/max plus exact joint membership under two optimal-value equalities,src/prefab_b1_p1/execution.py:94,PASS_PROJECTION_LOGIC_WITH_PROTOCOL_CONDITION,T1_equal_cost_multiopt;independent35,No full timing-trajectory uniqueness; mismatch check occurs after membership
+M18,结构化风险,exact finite event image with source incidence and cumulative lags,src/prefab_b1_p1/risk.py:39,CONDITIONAL_SMALL_EVENT_SCHEMA,risk unit tests,"35 execution instances supply explicit finite profiles, not full B1 numeric calibration"
+M19,安全去重,hash all rational capacity/release/delay profiles,src/prefab_b1_p1/risk.py:21,PASS_SUFFICIENT_PARAMETER_EQUALITY,alias/dedup unit tests,Not a complete general feasible-set-equivalence oracle
+M20,订单聚合,"raw VIN partition by full BOM,node,due; release NULL",src/prefab_b1_p1/automotive.py:29,CONDITIONAL_SOURCE_ONLY,independent_automotive_raw_comparison.json,Need release and all future VIN-specific terms before exact BTO pooling
+M21,总配额系数与占用核,implemented bar_k = sum_offsets k; B1R.07 permits separately declared bar_k,src/prefab_b1_p1/direct.py:65,CONDITIONAL_COEFFICIENT_TIE_OR_EXACT_AUXILIARY_ENCODING,all frozen PRE activity/resource kernels are single-offset,Independent throughput quota under multi-day occupation is not a native schema field; extra audited encoding or future interface needed
+B1R.01,活动完成与零日拓扑,"\theta_{\kappa(a,e)}=\theta_e+\ell_a,\quad \kappa(a,e)>e;\quad
+\ell_a=0\Rightarrow \operatorname{rank}(\mathrm{consume}(a,e))<\operatorname{rank}(\mathrm{produce}(a,e)).\tag{B1R.01}",src/prefab_b1_p1/direct.py:7,CONDITIONAL_FIXED_EVENT_DOMAIN,multilevel;B0_map_*;positive-lead unit tests,No complete equivalence to arbitrary intraday split-batch scheduling
+B1R.02,合法准备/追索索引,"\mathcal Q^- =\{(a,e):a\in A^-,\ -W\le\theta_e,\ \theta_{\kappa(a,e)}\le0\},\qquad
+\mathcal Q^+ =\{(a,e):a\in A^+,\ 1\le\theta_e\le H\}.\tag{B1R.02}",src/prefab_b1_p1/direct.py:42,PASS_IN_DECLARED_DOMAIN,window_0/1/2;B0_map_*,W elapsed time; W+1 labels; not real enterprise W
+B1R.03,保护期初,"J_{l,e^-_0}=0.\tag{B1R.03}",src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.04,准备物料平衡,"J_{le}=J_{l,e-1}+\sum_{(a,j)\in\mathcal Q^-:\kappa(a,j)=e}b^+_{la}q^-_{aj}
+-\sum_{a:(a,e)\in\mathcal Q^-}b^-_{la}q^-_{ae}.\tag{B1R.04}",src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.05,终端保护资格,"J_{le}\ge0,\quad X_l=J_{l,0^-};\qquad X_l=0\quad(l\notin\mathcal L_B).\tag{B1R.05}",src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.06,逐日准备资源,"\sum_{d\in\mathcal D^-}\sum_{e\in E_d^-}\sum_{a:(a,e)\in\mathcal Q^-}
+k^-_{ha,t-d}q^-_{ae}\le C^-_{ht}\qquad\forall h,t.\tag{B1R.06}",src/prefab_b1_p1/direct.py:51,CONDITIONAL_DEDICATED_RESOURCE_ASSUMPTION,T1_base;unit shared-resource tests,Do not call gross normal capacity residual capacity
+B1R.07,窗口准备配额,"\sum_{(a,e)\in\mathcal Q^-}\bar k^-_{ha}q^-_{ae}\le\bar C^-_h.\tag{B1R.07}",src/prefab_b1_p1/direct.py:65,CONDITIONAL_COEFFICIENT_TIE_OR_EXACT_AUXILIARY_ENCODING,all frozen PRE activity/resource kernels are single-offset,Independent throughput quota under multi-day occupation is not a native schema field; extra audited encoding or future interface needed
+B1R.08,准备仓储,"\sum_{l:s(l)=s}J_{le}\le U^-_{se},\qquad
+\sum_{l:n(s(l))=n}v_{s(l)}J_{le}\le V^-_{ne}.\tag{B1R.08}",src/prefab_b1_p1/direct.py:140,PASS_IN_DECLARED_DOMAIN,hard_storage_infeasible;locked common-cap unit tests,Fixed intra-day event order matters with tight storage
+B1R.09,库存暴露,H_l=\sum_{e\in\mathcal E^-\setminus\{0^-\}}J_{le}(\theta_{e+1}-\theta_e).\tag{B1R.09},src/prefab_b1_p1/direct.py:121,PASS_NORMALIZED_ACCOUNTING_ONLY,T1_*;pipeline_cost;legal_JIT,Unknown real case economic costs remain BLOCK
+B1R.10,管道状态,"Z^-_{ae}=q^-_{ae}(\theta_{\kappa(a,e)}-\theta_e),\quad
+P^\pm_{a,e}=\sum_{j\le e<\kappa(a,j)}q^\pm_{aj},\quad P^-_{a,0^-}=0.\tag{B1R.10}",src/prefab_b1_p1/direct.py:121,PASS_NORMALIZED_ACCOUNTING_ONLY,T1_*;pipeline_cost;legal_JIT,Unknown real case economic costs remain BLOCK
+B1R.11,准备费用,"C_{\rm prep}=\sum_{(a,e)\in\mathcal Q^-}
+(c^u_a+c^p_a+c^f_a)q^-_{ae}+\sum_l h_lH_l+\sum_{(a,e)\in\mathcal Q^-}g_aZ^-_{ae}.\tag{B1R.11}",src/prefab_b1_p1/direct.py:121,PASS_NORMALIZED_ACCOUNTING_ONLY,T1_*;pipeline_cost;legal_JIT,Unknown real case economic costs remain BLOCK
+B1R.12,准备预算,C_{\rm prep}\le B.\tag{B1R.12},src/prefab_b1_p1/direct.py:121,PASS_NORMALIZED_ACCOUNTING_ONLY,T1_*;pipeline_cost;legal_JIT,Unknown real case economic costs remain BLOCK
+B1R.13,锁定归属,"X_l^L=\zeta_l X_l,\quad X_l^F=(1-\zeta_l)X_l,\quad
+K_{lt}(X_l,\omega)=\lfloor\rho_{lt}(\omega)X_l^L\rfloor.\tag{B1R.13}",src/prefab_b1_p1/direct.py:134,PASS_PROTECTED_COHORT_DOMAIN,locked_release,Normal locked cohorts unsupported; B0 whole-kit floor is different
+B1R.14,累计释放,"R_{le\omega}=K_{l,e,\omega}-K_{l,e-1,\omega}\ge0,\quad
+L_{le\omega}=X_l^L-K_{l,e,\omega},\quad 0\le K_{le\omega}\le X_l^L.\tag{B1R.14}",src/prefab_b1_p1/direct.py:134,PASS_PROTECTED_COHORT_DOMAIN,locked_release,Normal locked cohorts unsupported; B0 whole-kit floor is different
+B1R.15,tau共同库容,"F_{s,0,\omega}=N_s+\sum_{l:s(l)=s}(X_l^F+K_{l0\omega}),\quad
+\sum_{s\in c}\left(N_s+\sum_{l:s(l)=s}X_l\right)\le U_{c0}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(N_s+\sum_{l:s(l)=s}X_l\right)\le V_{n0}.\tag{B1R.15}",src/prefab_b1_p1/direct.py:140,PASS_IN_DECLARED_DOMAIN,hard_storage_infeasible;locked common-cap unit tests,Fixed intra-day event order matters with tight storage
+B1R.16,追索物料平衡,"F_{se\omega}=F_{s,e-1,\omega}+H^N_{se}(\omega)+\sum_{l:s(l)=s}R_{le\omega}
++\sum_{(a,j)\in\mathcal Q^+:\kappa(a,j)=e}b^+_{sa}q^+_{aj\omega}
+-\sum_{a:(a,e)\in\mathcal Q^+}b^-_{sa}q^+_{ae\omega}-\sum_o\chi_{so}y_{oe\omega}.\tag{B1R.16}",src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.17,逐事件非负,F_{se\omega}\ge0.\tag{B1R.17},src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.18,逐日风险后资源,"O^N_{ht}(\omega)+\sum_{d\in\mathcal D^+}\sum_{e\in E_d^+}\sum_{a:(a,e)\in\mathcal Q^+}
+k^+_{ha,t-d}q^+_{ae\omega}\le C^+_{ht}(\omega)\qquad\forall h,t.\tag{B1R.18}",src/prefab_b1_p1/direct.py:51,CONDITIONAL_DEDICATED_RESOURCE_ASSUMPTION,T1_base;unit shared-resource tests,Do not call gross normal capacity residual capacity
+B1R.19,运营资格,"q^+_{ae\omega}=0\quad((a,e)\notin\mathcal Q^+_{\rm qualified});\quad
+b^\pm\text{、资格及数量单位在各风险中保持同一物理定义}.\tag{B1R.19}",src/prefab_b1_p1/direct.py:89,PASS_IN_DECLARED_DOMAIN,multi_input_output;multilevel,No output duplication; zero cycles excluded
+B1R.20,揭示及追索物理库容,"\sum_{s\in c}\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le U_{ce}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le V_{ne},\quad e\in\{0\}\cup\mathcal E^+.\tag{B1R.20}",src/prefab_b1_p1/direct.py:140,PASS_IN_DECLARED_DOMAIN,hard_storage_infeasible;locked common-cap unit tests,Fixed intra-day event order matters with tight storage
+B1R.21,需求和交付释放,"\sum_e y_{oe\omega}\le D_o,\quad y_{oe\omega}=0\ (\theta_e<r_o),\quad y_{oe\omega}\in\mathbb Z_+.\tag{B1R.21}",src/prefab_b1_p1/direct.py:165,PASS_BTO_ONLY_MTS_EXPLICITLY_UNSUPPORTED,test_MTS_rejected,No MTS allocation proof; not a bug in approved BTO scope
+B1R.22,BTO装配资格,"u_{aoe\omega}=0\quad\text{若 }(a,o)\notin\mathcal C\text{ 或 }\theta_e<r_o;\quad
+b^+_{s_o,a^o}=1,\quad \chi_{s_o,o}=1,\quad
+\chi_{s_o,o'}=0\ (o'\ne o),\quad\sum_{a,e}u_{aoe\omega}\le D_o.\tag{B1R.22}",src/prefab_b1_p1/direct.py:165,PASS_BTO_ONLY_MTS_EXPLICITLY_UNSUPPORTED,test_MTS_rejected,No MTS allocation proof; not a bug in approved BTO scope
+B1R.23,按期服务,S_\omega=\sum_o w_o\sum_{e:r_o\le\theta_e\le d_o}y_{oe\omega}.\tag{B1R.23},src/prefab_b1_p1/execution.py:53,PASS_LOGIC_UNTESTED_REAL_SDK,exact-certificate and objective-lock tests,No epsilon weighted objective; mocks do not test actual SDK fix
+B1R.24,积压记录,B_{ot\omega}=D_o-\sum_{e:\theta_e\le t}y_{oe\omega}\ge0\quad(t\ge r_o).\tag{B1R.24},src/prefab_b1_p1/replay.py:74,DERIVED_EXACT_DELIVERY_RECORDS_NOT_NEW_DECISION_COLUMNS,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.25,迟交和未交,"\operatorname{Late}_{o\omega}=\sum_{e:\theta_e>d_o}y_{oe\omega},\quad
+\operatorname{Unmet}_{o\omega}=D_o-\sum_e y_{oe\omega}.\tag{B1R.25}",src/prefab_b1_p1/replay.py:74,DERIVED_EXACT_DELIVERY_RECORDS_NOT_NEW_DECISION_COLUMNS,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.26,正常计划模式,"\sum_{e\in E_t}\sum_a\mu_{ja}q^+_{ae\omega}
+\begin{cases}=\bar f_{jt},&\mathsf{PLAN}=\mathsf{FIXED},\\\le\bar f_{jt},&\mathsf{PLAN}=\mathsf{UPPER}.\end{cases}\tag{B1R.26}",src/prefab_b1_p1/direct.py:169,PASS_MODES_SEPARATE,plan_FIXED;plan_UPPER,Raw planned_flow meaning still unknown
+B1R.27,历史批次到货,"\tilde t_\ell(\omega)=t^0_\ell+\ell_{a(\ell)}+\Delta_\ell(\omega),\quad
+H^N_{se}(\omega)=\sum_{\ell:s_\ell=s}v_\ell\,1\{e=\operatorname{arrival}(\tilde t_\ell(\omega))\}.\tag{B1R.27}",src/prefab_b1_p1/direct.py:161,PASS_IN_DECLARED_DOMAIN,all independent35 plus negative tests,No evidence of repeated material within approved cases
+B1R.28,非预见性与充分状态,"q^-_{ae\omega}=q^-_{ae},\quad J_{le\omega}=J_{le},\quad X_{l\omega}=X_l;\quad
+\xi=(X_l)_{l\in\mathcal L}\text{ 为批次充分状态候选}.\tag{B1R.28}",src/prefab_b1_p1/direct.py:84,PASS_TWO_STAGE_NOT_MULTISTAGE,T1_base;nonanticipativity unit test,Not rolling observation of an unknown future risk trajectory
+B1R.29,不完全追索值,"Q(\xi,\omega)=\begin{cases}\max_{y,q^+,F\in\mathcal Y(\xi,\omega)}S_\omega,&\mathcal Y(\xi,\omega)\ne\varnothing,\\-\infty,&\mathcal Y(\xi,\omega)=\varnothing.\end{cases}\tag{B1R.29}",src/prefab_b1_p1/direct.py:170,MISSING_IN_213_SCENARIO_Q_CERTIFICATE,T3_*; exact slack witness,"Achieved(2,2) can be lex-optimal while true Q=(2,3)"
+B1R.30,鲁棒可行域,"\mathcal P_R=\{p\in\mathcal P^-:\mathcal Y(\xi(p),\omega)\ne\varnothing\ \forall\omega\in\Omega\},\quad
+V^*=\max_{p\in\mathcal P_R}\min_{\omega\in\Omega}Q(\xi(p),\omega).\tag{B1R.30}",src/prefab_b1_p1/execution.py:59,PASS_STATUS_LOGIC_WITH_MOCK_ONLY,hard_storage_infeasible;plan_FIXED,Real SDK status and infeasibility certification untested
+B1R.31,Direct有限场景,"\max\eta:\ p\in\mathcal P^-,\quad
+y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega),\quad\eta\le S_\omega\quad\forall\omega\in\Omega.\tag{B1R.31}",src/prefab_b1_p1/execution.py:53,PASS_LOGIC_UNTESTED_REAL_SDK,exact-certificate and objective-lock tests,No epsilon weighted objective; mocks do not test actual SDK fix
+B1R.32,二级费用,"C^*=\min C_{\rm prep}(p):\ p\in\mathcal P_R,\quad
+\exists y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega): S_\omega\ge V^*\quad\forall\omega.\tag{B1R.32}",src/prefab_b1_p1/execution.py:53,PASS_LOGIC_UNTESTED_REAL_SDK,exact-certificate and objective-lock tests,No epsilon weighted objective; mocks do not test actual SDK fix
+B1R.33,完整最优政策集,"\mathcal P^*=\{p\in\mathcal P_R:\min_\omega Q(\xi(p),\omega)=V^*,\ C_{\rm prep}(p)=C^*\}.\tag{B1R.33}",src/prefab_b1_p1/execution.py:94,PASS_PROJECTION_LOGIC_WITH_PROTOCOL_CONDITION,T1_equal_cost_multiopt;independent35,No full timing-trajectory uniqueness; mismatch check occurs after membership
+B1R.34,位置范围,"\underline X_s=\min_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l,\quad
+\overline X_s=\max_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l.\tag{B1R.34}",src/prefab_b1_p1/execution.py:94,PASS_PROJECTION_LOGIC_WITH_PROTOCOL_CONDITION,T1_equal_cost_multiopt;independent35,No full timing-trajectory uniqueness; mismatch check occurs after membership
+B1R.35,风险组合,"z_\nu\in\{0,1\},\quad\sum_{\nu\in\mathcal R_k}z_\nu\le1,\quad Az\le b,\quad
+\sum_\nu\varpi_\nu z_\nu\le\Gamma\quad\text{仅启用预算模式时}.\tag{B1R.35}",src/prefab_b1_p1/risk.py:39,CONDITIONAL_SMALL_EVENT_SCHEMA,risk unit tests,"35 execution instances supply explicit finite profiles, not full B1 numeric calibration"
+B1R.36,风险完整参数映射,"\omega=\Phi(z)=\bigl(C^{\rm supply}(z),C^{\rm prod}(z),C^{\rm depart}(z),
+(\tilde t_\ell(z))_\ell,(\rho_{lt}(z))_{l,t},(O^N_{ht}(z))_{h,t},\mathcal Q^+_{qualified}\bigr).\tag{B1R.36}",src/prefab_b1_p1/risk.py:39,CONDITIONAL_SMALL_EVENT_SCHEMA,risk unit tests,"35 execution instances supply explicit finite profiles, not full B1 numeric calibration"
+B1R.37,等价与安全压缩,"\Omega_F=\{\Phi(z):z\in\mathcal Z\}/\sim,\quad
+\omega\sim\omega'\iff\mathcal Y(\xi,\omega)=\mathcal Y(\xi,\omega')\ \forall\xi\in\operatorname{proj}\mathcal P^- .\tag{B1R.37}",src/prefab_b1_p1/risk.py:21,PASS_SUFFICIENT_PARAMETER_EQUALITY,alias/dedup unit tests,Not a complete general feasible-set-equivalence oracle
+B1R.38,BOM时空资源界,"\sum_{o,e:\theta_e\le d_o}\gamma_{oe}y_{oe\omega}\le A_\pi(\xi,\omega).\tag{B1R.38}",tests/test_b1_p1.py:294,THEORETICAL_VALID_BOUND_NOT_IMPLEMENTED_AS_CUT; INTENTIONAL_NO_ALGORITHM_SCOPE,multi_input_output;multilevel,"B1R potential bound remains theoretical; classical integer witness only, no separation or new algorithm"
+B1R.39,精确聚合,"y_{ge\omega}=\sum_{o\in g}y_{oe\omega}\in\mathbb Z_+\quad
+\text{仅当完整BOM、物理与订单资格、release/due、风险、费用和身份限制均同质}.\tag{B1R.39}",src/prefab_b1_p1/automotive.py:29,CONDITIONAL_SOURCE_ONLY,independent_automotive_raw_comparison.json,Need release and all future VIN-specific terms before exact BTO pooling

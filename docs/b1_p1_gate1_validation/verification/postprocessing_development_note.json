@@ -1,0 +1,10 @@
+{
+  "scope": "new read-only report script only",
+  "issue": "Duplicate call_id keyword while merging an existing audit record into CSV output",
+  "resolution": "Merge the existing dictionary and append only instance_id and solver_status",
+  "prototype_model_or_runner_modified": false,
+  "frozen_inputs_or_expected_answers_modified": false,
+  "additional_solver_initializations": 0,
+  "additional_optimize_calls": 0,
+  "existing_raw_results_unchanged": true
+}

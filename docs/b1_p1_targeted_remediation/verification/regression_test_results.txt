@@ -1,0 +1,41 @@
+........................................................................ [ 40%]
+........................................................................ [ 80%]
+..................................                                       [100%]
+178 passed in 184.67s (0:03:04)
+
+B1-R:
+test_MPC_noninterdiction_counterexample (b1r_math_unchanged.TheoryTests.test_MPC_noninterdiction_counterexample) ... ok
+test_T1_base_cost_and_closed_form (b1r_math_unchanged.TheoryTests.test_T1_base_cost_and_closed_form) ... ok
+test_T1_budget_capacity_joint_effect (b1r_math_unchanged.TheoryTests.test_T1_budget_capacity_joint_effect) ... ok
+test_T1_counterexamples (b1r_math_unchanged.TheoryTests.test_T1_counterexamples) ... ok
+test_T1_flat_optimal_set (b1r_math_unchanged.TheoryTests.test_T1_flat_optimal_set) ... ok
+test_T1_general_resources_all_cost_orders (b1r_math_unchanged.TheoryTests.test_T1_general_resources_all_cost_orders) ... ok
+test_T1_multiple_families (b1r_math_unchanged.TheoryTests.test_T1_multiple_families) ... ok
+test_T2_embedded_material_and_lock (b1r_math_unchanged.TheoryTests.test_T2_embedded_material_and_lock) ... ok
+test_T2_gcd_and_cover (b1r_math_unchanged.TheoryTests.test_T2_gcd_and_cover) ... ok
+test_T2_projection_cut_small_network (b1r_math_unchanged.TheoryTests.test_T2_projection_cut_small_network) ... ok
+test_T2_time_reachability (b1r_math_unchanged.TheoryTests.test_T2_time_reachability) ... ok
+test_T2_triangle_integer_and_fractional (b1r_math_unchanged.TheoryTests.test_T2_triangle_integer_and_fractional) ... ok
+test_T2_unallocated_joint_output_not_a_valid_potential (b1r_math_unchanged.TheoryTests.test_T2_unallocated_joint_output_not_a_valid_potential) ... ok
+test_T3_formula_against_integer_recourse_enumeration (b1r_math_unchanged.TheoryTests.test_T3_formula_against_integer_recourse_enumeration) ... ok
+test_T3_switch_and_mask (b1r_math_unchanged.TheoryTests.test_T3_switch_and_mask) ... ok
+test_T3_unique_static_counterexample (b1r_math_unchanged.TheoryTests.test_T3_unique_static_counterexample) ... ok
+test_closure_BTO_no_relabel (b1r_math_unchanged.TheoryTests.test_closure_BTO_no_relabel) ... ok
+test_closure_boundary_storage (b1r_math_unchanged.TheoryTests.test_closure_boundary_storage) ... ok
+test_closure_cross_stage_resource_period (b1r_math_unchanged.TheoryTests.test_closure_cross_stage_resource_period) ... ok
+test_closure_daily_all_subevents (b1r_math_unchanged.TheoryTests.test_closure_daily_all_subevents) ... ok
+test_closure_fixed_lock_class (b1r_math_unchanged.TheoryTests.test_closure_fixed_lock_class) ... ok
+test_closure_incomplete_recourse (b1r_math_unchanged.TheoryTests.test_closure_incomplete_recourse) ... ok
+test_closure_physical_capacity_across_order_tags (b1r_math_unchanged.TheoryTests.test_closure_physical_capacity_across_order_tags) ... ok
+test_closure_zero_lead_order (b1r_math_unchanged.TheoryTests.test_closure_zero_lead_order) ... ok
+test_closure_zero_terminal (b1r_math_unchanged.TheoryTests.test_closure_zero_terminal) ... ok
+test_terminal_cost_not_determined_by_stock (b1r_math_unchanged.TheoryTests.test_terminal_cost_not_determined_by_stock) ... ok
+test_terminal_physical_total_not_sufficient (b1r_math_unchanged.TheoryTests.test_terminal_physical_total_not_sufficient) ... ok
+test_uncertainty_common_source_and_disabled_history (b1r_math_unchanged.TheoryTests.test_uncertainty_common_source_and_disabled_history) ... ok
+test_uncertainty_historical_lot_once (b1r_math_unchanged.TheoryTests.test_uncertainty_historical_lot_once) ... ok
+test_uncertainty_release_monotone_and_alias (b1r_math_unchanged.TheoryTests.test_uncertainty_release_monotone_and_alias) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.724s
+
+OK

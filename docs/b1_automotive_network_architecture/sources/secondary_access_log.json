@@ -1,0 +1,49 @@
+[
+  {
+    "id": "Q21_REPO",
+    "error": "HTTPSConnectionPool(host='publica.fraunhofer.de', port=443): Max retries exceeded with url: /handle/publica/265373 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))"
+  },
+  {
+    "id": "POM21_REPO",
+    "status": 200,
+    "url": "https://infoscience.epfl.ch/entities/publication/1601ca88-56ba-4e9f-a8e0-d65524233a9c",
+    "path": "docs\\b1_automotive_network_architecture\\sources\\POM21_REPO.html",
+    "links": [],
+    "text": null
+  },
+  {
+    "id": "FORD22_API",
+    "status": 200,
+    "url": "https://api.figshare.com/v2/articles/16670974",
+    "path": "docs\\b1_automotive_network_architecture\\sources\\FORD22_API.json",
+    "links": [
+      {
+        "id": 30867721,
+        "name": "tprs_a_1975058_sm0345.pdf",
+        "size": 713453,
+        "is_link_only": false,
+        "download_url": "https://ndownloader.figshare.com/files/30867721",
+        "supplied_md5": "bd8a1997916de23453d8b7a5d393b6ff",
+        "computed_md5": "bd8a1997916de23453d8b7a5d393b6ff",
+        "mimetype": "application/pdf"
+      }
+    ],
+    "text": null
+  },
+  {
+    "id": "CIE24_SSRN",
+    "status": 403,
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4516180",
+    "path": null,
+    "links": [],
+    "text": null
+  },
+  {
+    "id": "EJOR26_HAL",
+    "status": 200,
+    "url": "https://api.archives-ouvertes.fr/search/?q=doiId_s:10.1016%2Fj.ejor.2025.09.008&wt=json&fl=title_s,uri_s,fileMain_s,docid",
+    "path": "docs\\b1_automotive_network_architecture\\sources\\EJOR26_HAL.json",
+    "links": [],
+    "text": "{\n  \"response\":{\n    \"numFound\":0,\n    \"start\":0,\n    \"maxScore\":0.0,\n    \"numFoundExact\":true,\n    \"docs\":[ ]\n  }\n}"
+  }
+]

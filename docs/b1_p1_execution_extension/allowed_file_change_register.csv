@@ -1,0 +1,6 @@
+﻿scope,classification,action,constraint
+src/prefab_b1_p1/,A_PLUS_ORIGINAL_B,READ_ONLY,all original bytes unchanged
+src/prefab_b1_execution_v2/,B,ADD_ONLY,stage execution/auth/ledger/SDK adapter; frozen builders reused
+tests/test_b1_execution_v2.py,B_TEST,ADD_ONLY,no frozen expected answers modified
+docs/b1_p1_execution_extension/,B_AUDIT,ADD_ONLY,independent identity/protection/test reports
+experiments/b1_p1/execution_v2/,B_RESULT,ADD_ONLY_AFTER_AUTHORIZATION,169/8 isolated; no Gate1 replay

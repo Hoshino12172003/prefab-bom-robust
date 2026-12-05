@@ -1,0 +1,75 @@
+{
+  "orders": {
+    "R1": {
+      "a": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 0,
+        "backlog": {
+          "1": 0
+        }
+      },
+      "b": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      }
+    },
+    "R2": {
+      "a": {
+        "delivered": 0,
+        "ontime": 0,
+        "late": 0,
+        "unmet": 1,
+        "backlog": {
+          "1": 1
+        }
+      },
+      "b": {
+        "delivered": 1,
+        "ontime": 1,
+        "late": 0,
+        "unmet": 0,
+        "backlog": {
+          "1": 0
+        }
+      }
+    }
+  },
+  "pre_pipeline_batches": {
+    "purchase": {
+      "0": 0
+    },
+    "preA": {
+      "0": 0
+    },
+    "preB": {
+      "0": 0
+    }
+  },
+  "post_terminal_pipeline": {
+    "R1": {
+      "new_batches_by_activity": {
+        "postA": 0,
+        "postB": 0,
+        "finalA": 0,
+        "finalB": 0
+      },
+      "historical_lot_ids": []
+    },
+    "R2": {
+      "new_batches_by_activity": {
+        "postA": 0,
+        "postB": 0,
+        "finalA": 0,
+        "finalB": 0
+      },
+      "historical_lot_ids": []
+    }
+  }
+}

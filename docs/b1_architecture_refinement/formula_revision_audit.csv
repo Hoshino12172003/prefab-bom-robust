@@ -1,0 +1,98 @@
+﻿old_formula,new_formula,module,before_expression,after_expression,mathematical_reason,applicable_conditions,review_status,closure_scope,original_source,original_line,refined_source,refined_line
+B1.01,B1R.01,活动完成与零日拓扑,"\theta_{\kappa(a,e)}\ge\theta_e+\ell_a,\qquad\kappa(a,e)>e.\tag{B1.01}","\theta_{\kappa(a,e)}=\theta_e+\ell_a,\quad \kappa(a,e)>e;\quad
+\ell_a=0\Rightarrow \operatorname{rank}(\mathrm{consume}(a,e))<\operatorname{rank}(\mathrm{produce}(a,e)).\tag{B1R.01}",提前期从下界改为固定完成映射，并严格规定零日消耗先于产出,固定lead；零日依赖DAG,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,34,02_refined_complete_model.md,21
+B1.02,B1R.02,合法准备/追索索引,"\mathcal L^- =\{(a,e):a\in A^-,\ e\in\mathcal E^-,\ \theta_{\kappa(a,e)}\le0\};\quad
+\mathcal L^+ =\{(a,e):e\in\mathcal E^+,\ \kappa(a,e)\in\mathcal E^+\}.\tag{B1.02}","\mathcal Q^- =\{(a,e):a\in A^-,\ -W\le\theta_e,\ \theta_{\kappa(a,e)}\le0\},\qquad
+\mathcal Q^+ =\{(a,e):a\in A^+,\ 1\le\theta_e\le H\}.\tag{B1R.02}",全部保护作业在tau前完成；保留风险后必要期末管道；跨日资源期不重复,tau位于两个资源期之间；资源尾部有定义,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,38,02_refined_complete_model.md,26
+B1.03,B1R.03,保护期初,"J^-_{s,e_0^-}=0.\tag{B1.03}","J_{l,e^-_0}=0.\tag{B1R.03}",保留零保护期初，明确物理状态和固定批次资格,正常库存单独在tau给定,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,47,02_refined_complete_model.md,33
+B1.04,B1R.04,准备物料平衡,"J^-_{se}=J^-_{s,e-1}+\sum_{(a,j):\kappa(a,j)=e}b^+_{sa}q^-_{aj}
+-\sum_{a:(a,e)\in\mathcal L^-}b^-_{sa}q^-_{ae}.\tag{B1.04}","J_{le}=J_{l,e-1}+\sum_{(a,j)\in\mathcal Q^-:\kappa(a,j)=e}b^+_{la}q^-_{aj}
+-\sum_{a:(a,e)\in\mathcal Q^-}b^-_{la}q^-_{ae}.\tag{B1R.04}",固定类投入产出替代可任意重贴标签的物理总量,预先给定合法类转换，无免费免疫转换,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,49,02_refined_complete_model.md,35
+B1.05,B1R.05,终端保护资格,"J^-_{se}\ge0,\qquad X_s=J^-_{s,e_\tau^-}.\tag{B1.05}","J_{le}\ge0,\quad X_l=J_{l,0^-};\qquad X_l=0\quad(l\notin\mathcal L_B).\tag{B1R.05}",显式加入非保护资格状态终端X=0，而非只靠文字索引,中间状态可用但终端归零,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,52,02_refined_complete_model.md,38
+B1.06,B1R.06,逐日准备资源,"\sum_{(a,e)\in\mathcal L^-}k_{ha,t-\theta_e}q^-_{ae}\le C^-_{ht}
+\quad(h,t\text{ 有有效资源行}).\tag{B1.06}","\sum_{d\in\mathcal D^-}\sum_{e\in E_d^-}\sum_{a:(a,e)\in\mathcal Q^-}
+k^-_{ha,t-d}q^-_{ae}\le C^-_{ht}\qquad\forall h,t.\tag{B1R.06}",对全部同日子事件和跨日占用核统一求和,核支持外为0；日资源不得逐子事件复制,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,54,02_refined_complete_model.md,44
+B1.07,B1R.07,窗口准备配额,"\sum_{(a,e)\in\mathcal L^-}\bar k_{ha}q^-_{ae}\le\bar C^-_h
+\quad(h\text{ 采用窗口总配额时}).\tag{B1.07}","\sum_{(a,e)\in\mathcal Q^-}\bar k^-_{ha}q^-_{ae}\le\bar C^-_h.\tag{B1R.07}",保留总量配额，区分逐日能力与专用准备资源,不是企业真实剩余能力,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,57,02_refined_complete_model.md,47
+B1.08,B1R.08,准备仓储,"J^-_{se}\le\bar I^-_{se},\quad
+\sum_{s:n(s)=n}V_{ns}J^-_{se}\le\bar V^-_{ne}.\tag{B1.08}","\sum_{l:s(l)=s}J_{le}\le U^-_{se},\qquad
+\sum_{l:n(s(l))=n}v_{s(l)}J_{le}\le V^-_{ne}.\tag{B1R.08}",按同物理位置跨类聚合；专用/净准备库容明确,正常准备轨迹缺失时不能宣称不挤占,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,62,02_refined_complete_model.md,51
+B1.09,B1R.09,库存暴露,H^-_s=\sum_{e\in\mathcal E^-}J^-_{se}(\theta_{e+1}-\theta_e).\tag{B1.09},H_l=\sum_{e\in\mathcal E^-\setminus\{0^-\}}J_{le}(\theta_{e+1}-\theta_e).\tag{B1R.09},排除最后事件以免e+1未定义；零日子事件delta=0,无最低持有时间,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,69,02_refined_complete_model.md,54
+B1.10,B1R.10,管道状态,"Z^-_{ae}=q^-_{ae}(\theta_{\kappa(a,e)}-\theta_e).\tag{B1.10}","Z^-_{ae}=q^-_{ae}(\theta_{\kappa(a,e)}-\theta_e),\quad
+P^\pm_{a,e}=\sum_{j\le e<\kappa(a,j)}q^\pm_{aj},\quad P^-_{a,0^-}=0.\tag{B1R.10}",显式记录在制/在途，保护管道tau为0，风险后期末管道不可履约,历史在途不混入新启动,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,71,02_refined_complete_model.md,56
+B1.11,B1R.11,准备费用,"C_{\rm prep}(q^-,J^-)=\sum_{A_u}c^u_aq^-_{ae}+\sum_{A_p}c^p_aq^-_{ae}
++\sum_{A_f}c^f_aq^-_{ae}+\sum_s h_sH^-_s+\sum_{a,e}g_aZ^-_{ae}.\tag{B1.11}","C_{\rm prep}=\sum_{(a,e)\in\mathcal Q^-}
+(c^u_a+c^p_a+c^f_a)q^-_{ae}+\sum_l h_lH_l+\sum_{(a,e)\in\mathcal Q^-}g_aZ^-_{ae}.\tag{B1R.11}",补齐活动-事件求和并分取得/加工/运输/节点与管道费用,不适用结构零与未知数值区别,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,75,02_refined_complete_model.md,61
+B1.12,B1R.12,准备预算,C_{\rm prep}\le B.\tag{B1.12},C_{\rm prep}\le B.\tag{B1R.12},保持同口径预算与二级费用,透明归一化不等于企业货币预算,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,78,02_refined_complete_model.md,66
+B1.13,B1R.13,锁定归属,"X_s^{\rm free}+X_s^{\rm lock}=X_s,\qquad
+K_{st}(\omega)=\lfloor\rho_{st}(\omega)X_s^{\rm lock}\rfloor,
+\quad0\le\rho_{s,t-1}\le\rho_{st}\le1.\tag{B1.13}","X_l^L=\zeta_l X_l,\quad X_l^F=(1-\zeta_l)X_l,\quad
+K_{lt}(X_l,\omega)=\lfloor\rho_{lt}(\omega)X_l^L\rfloor.\tag{B1R.13}",固定zeta与批次类，X_L=zeta X、X_F=(1-zeta)X,不同释放属性必须分批次；资格为数据,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,86,02_refined_complete_model.md,72
+B1.14,B1R.14,累计释放,"R_{st}(\omega)=K_{st}(\omega)-K_{s,t-1}(\omega),\quad
+L_{st}(\omega)=X_s^{\rm lock}-K_{st}(\omega).\tag{B1.14}","R_{le\omega}=K_{l,e,\omega}-K_{l,e-1,\omega}\ge0,\quad
+L_{le\omega}=X_l^L-K_{l,e,\omega},\quad 0\le K_{le\omega}\le X_l^L.\tag{B1R.14}",各事件非递减K与余量L，禁止用即时容量曲线重锁,floor精确；释放与原物料总量守恒,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,90,02_refined_complete_model.md,77
+B1.15,B1R.15,tau共同库容,I^+_{s0}(\omega)=I^N_s+X_s^{\rm free}+K_{s0}(\omega).\tag{B1.15},"F_{s,0,\omega}=N_s+\sum_{l:s(l)=s}(X_l^F+K_{l0\omega}),\quad
+\sum_{s\in c}\left(N_s+\sum_{l:s(l)=s}X_l\right)\le U_{c0}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(N_s+\sum_{l:s(l)=s}X_l\right)\le V_{n0}.\tag{B1R.15}",显式N+X物理总量，含自由与锁定，物料和共同上界,正常合格边界固定；数值库容待冻结,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,95,02_refined_complete_model.md,82
+B1.16,B1R.16,追索物料平衡,"I^+_{se\omega}=I^+_{s,e-1,\omega}+H^N_{se\omega}+R_{se\omega}
++\sum_{(a,j):\kappa(a,j)=e}b^+_{sa}q^+_{aj\omega}
+-\sum_{a:(a,e)\in\mathcal L^+}b^-_{sa}q^+_{ae\omega}
+-\sum_o\chi_{so}y_{oe\omega}.\tag{B1.16}","F_{se\omega}=F_{s,e-1,\omega}+H^N_{se}(\omega)+\sum_{l:s(l)=s}R_{le\omega}
++\sum_{(a,j)\in\mathcal Q^+:\kappa(a,j)=e}b^+_{sa}q^+_{aj\omega}
+-\sum_{a:(a,e)\in\mathcal Q^+}b^-_{sa}q^+_{ae\omega}-\sum_o\chi_{so}y_{oe\omega}.\tag{B1R.16}",可用F与锁定L分开；唯一历史到货和释放只计一次,完整BOM在活动消耗，交付只扣整车,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,103,02_refined_complete_model.md,92
+B1.17,B1R.17,逐事件非负,I^+_{se\omega}\ge0.\tag{B1.17},F_{se\omega}\ge0.\tag{B1R.17},把时间余额定义到每个子事件而非仅日净值,不允许先消耗后以同日产出补平,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,110,02_refined_complete_model.md,98
+B1.18,B1R.18,逐日风险后资源,"\sum_{(a,e)\in\mathcal L^+}k_{ha,t-\theta_e}q^+_{ae\omega}
+\le C^+_{ht}(\omega).\tag{B1.18}","O^N_{ht}(\omega)+\sum_{d\in\mathcal D^+}\sum_{e\in E_d^+}\sum_{a:(a,e)\in\mathcal Q^+}
+k^+_{ha,t-d}q^+_{ae\omega}\le C^+_{ht}(\omega)\qquad\forall h,t.\tag{B1R.18}",统一全部同日子事件及资源尾部占用,资源单位及消耗日按接口明确,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,112,02_refined_complete_model.md,100
+B1.19,B1R.19,运营资格,q^+_{ae\omega}=0\quad\text{若活动、物料或节点资格在该事件无效}.\tag{B1.19},"q^+_{ae\omega}=0\quad((a,e)\notin\mathcal Q^+_{\rm qualified});\quad
+b^\pm\text{、资格及数量单位在各风险中保持同一物理定义}.\tag{B1R.19}",只允许预先有物理依据的资格/掩码，配方单位不随风险任意变,不以同物料组推断替代,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,115,02_refined_complete_model.md,105
+B1.20,B1R.20,揭示及追索物理库容,"I^+_{se\omega}+L_{se\omega}\le\bar I^+_{se},\qquad
+\sum_{s:n(s)=n}V_{ns}(I^+_{se\omega}+L_{se\omega})\le\bar V^+_{ne}.\tag{B1.20}","\sum_{s\in c}\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le U_{ce}\ (c\in\mathcal C_{phys}),\quad
+\sum_{s:n(s)=n}v_s\left(F_{se\omega}+\sum_{l:s(l)=s}L_{le\omega}\right)\le V_{ne},\quad e\in\{0\}\cup\mathcal E^+.\tag{B1R.20}",覆盖e=0及所有到货峰值，自由+锁定共同计占,日内峰值/交叉装卸口径需声明,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,119,02_refined_complete_model.md,108
+B1.21,B1R.21,需求和交付释放,"\sum_e y_{oe\omega}\le D_o,\qquad
+y_{oe\omega}=0\ (\theta_e<r_o).\tag{B1.21}","\sum_e y_{oe\omega}\le D_o,\quad y_{oe\omega}=0\ (\theta_e<r_o),\quad y_{oe\omega}\in\mathbb Z_+.\tag{B1R.21}",保持整数完整车辆、需求上限和release,聚合类部分交付不是分数车辆,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,124,02_refined_complete_model.md,113
+B1.22,B1R.22,BTO装配资格,"\mathcal L^+_{o,\mathrm{final}}=\{(a,e):\theta_e\ge r_o\}\quad
+\text{若订单释放禁止提前BTO最终装配}.\tag{B1.22}","u_{aoe\omega}=0\quad\text{若 }(a,o)\notin\mathcal C\text{ 或 }\theta_e<r_o;\quad
+b^+_{s_o,a^o}=1,\quad \chi_{s_o,o}=1,\quad
+\chi_{s_o,o'}=0\ (o'\ne o),\quad\sum_{a,e}u_{aoe\omega}\le D_o.\tag{B1R.22}",建立order-tagged最终活动、成车状态与唯一兼容交付连接,BTO与MTS独立；无早产后换标签,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,127,02_refined_complete_model.md,117
+B1.23,B1R.23,按期服务,S_\omega=\sum_o w_o\sum_{e:r_o\le\theta_e\le d_o}y_{oe\omega}.\tag{B1.23},S_\omega=\sum_o w_o\sum_{e:r_o\le\theta_e\le d_o}y_{oe\omega}.\tag{B1R.23},保持完整车辆按各订单release/due计量,w默认1；不把中间件计交付,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,132,02_refined_complete_model.md,123
+B1.24,B1R.24,积压记录,"B_{ot\omega}=D_o\,1_{t\ge r_o}-\sum_{e:\theta_e\le t}y_{oe\omega}
+\quad(t\ge r_o),\quad B_{ot\omega}\ge0.\tag{B1.24}",B_{ot\omega}=D_o-\sum_{e:\theta_e\le t}y_{oe\omega}\ge0\quad(t\ge r_o).\tag{B1R.24},仅对已释放订单定义未完成量,不叠加为主目标重复惩罚,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,134,02_refined_complete_model.md,125
+B1.25,B1R.25,迟交和未交,"\mathrm{Late}_{o\omega}=\sum_{e:\theta_e>d_o}y_{oe\omega},\quad
+\mathrm{Unmet}_{o\omega}=D_o-\sum_e y_{oe\omega}.\tag{B1.25}","\operatorname{Late}_{o\omega}=\sum_{e:\theta_e>d_o}y_{oe\omega},\quad
+\operatorname{Unmet}_{o\omega}=D_o-\sum_e y_{oe\omega}.\tag{B1R.25}",分别记录期后交付和期末未交,需求上限保证非负,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,137,02_refined_complete_model.md,127
+B1.26,B1R.26,正常计划模式,"\sum_{a\in A(i,j,m)}q^+_{at\omega}\le\bar f_{ijmt},\quad
+\sum_{a\in A(i,j,g)}q^+_{at\omega}\le\bar f_{ijgt}.\tag{B1.26}","\sum_{e\in E_t}\sum_a\mu_{ja}q^+_{ae\omega}
+\begin{cases}=\bar f_{jt},&\mathsf{PLAN}=\mathsf{FIXED},\\\le\bar f_{jt},&\mathsf{PLAN}=\mathsf{UPPER}.\end{cases}\tag{B1R.26}",FIXED等式与UPPER上界独立，所有同日活动统一计量,实际planned_flow含义仍UNKNOWN,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,144,02_refined_complete_model.md,136
+B1.27,B1R.27,历史批次到货,"H^N_{s,e}=\sum_{\substack{\text{历史行 }(i,j,m,t_0,f_0)\\ j=n(s),m=m(s),\ t_0+\ell_{ij}=\theta_e+60}} f_0.\tag{B1.27}","\tilde t_\ell(\omega)=t^0_\ell+\ell_{a(\ell)}+\Delta_\ell(\omega),\quad
+H^N_{se}(\omega)=\sum_{\ell:s_\ell=s}v_\ell\,1\{e=\operatorname{arrival}(\tilde t_\ell(\omega))\}.\tag{B1R.27}",唯一批次、明确延迟接口及H外余额，不重复tau前已完成流,纯发运启动中断不自动影响历史在途,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,149,02_refined_complete_model.md,141
+B1.28,B1R.28,非预见性与充分状态,"q^-_{ae}(\omega)=q^-_{ae},\quad J^-_{se}(\omega)=J^-_{se},\quad
+X_s(\omega)=X_s\qquad\forall\omega.\tag{B1.28}","q^-_{ae\omega}=q^-_{ae},\quad J_{le\omega}=J_{le},\quad X_{l\omega}=X_l;\quad
+\xi=(X_l)_{l\in\mathcal L}\text{ 为批次充分状态候选}.\tag{B1R.28}",第一阶段仅一份，使用批次xi而非物理SKU总量,全轨迹揭示；无跨界作业/资源或额外状态,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,155,02_refined_complete_model.md,148
+B1.29,B1R.29,不完全追索值,"Q(X,\omega)=\max_{(q^+,I^+,y)\in\mathcal Y(X,\omega)}S_\omega.\tag{B1.29}","Q(\xi,\omega)=\begin{cases}\max_{y,q^+,F\in\mathcal Y(\xi,\omega)}S_\omega,&\mathcal Y(\xi,\omega)\ne\varnothing,\\-\infty,&\mathcal Y(\xi,\omega)=\varnothing.\end{cases}\tag{B1R.29}",Y为空时为负无穷，不能记0服务,未知/超时不是不可行认证,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,160,02_refined_complete_model.md,153
+B1.30,B1R.30,鲁棒可行域,"V^*=\max_{(q^-,J^-,X)\in\mathcal X}\min_{\omega\in\Omega_{B1}}Q(X,\omega).\tag{B1.30}","\mathcal P_R=\{p\in\mathcal P^-:\mathcal Y(\xi(p),\omega)\ne\varnothing\ \forall\omega\in\Omega\},\quad
+V^*=\max_{p\in\mathcal P_R}\min_{\omega\in\Omega}Q(\xi(p),\omega).\tag{B1R.30}",显式P_R对所有场景存在追索；空域报告不可行,有界输入和有限整数变量保证可达性,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,162,02_refined_complete_model.md,155
+B1.31,B1R.31,Direct有限场景,"\max\eta\quad\text{s.t.}\quad\eta\le S_\omega\quad\forall\omega,\quad
+(q^-,J^-,X)\in\mathcal X,\ (q^+_\omega,I^+_\omega,y_\omega)\in\mathcal Y(X,\omega).\tag{B1.31}","\max\eta:\ p\in\mathcal P^-,\quad
+y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega),\quad\eta\le S_\omega\quad\forall\omega\in\Omega.\tag{B1R.31}",每场景完整硬追索块，服务eta约束,没有虚拟松弛来掩盖不可行,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,166,02_refined_complete_model.md,160
+B1.32,B1R.32,二级费用,"\min C_{\rm prep}\quad\text{s.t.同一物理与预算约束},\quad
+S_\omega\ge V^*\quad\forall\omega.\tag{B1.32}","C^*=\min C_{\rm prep}(p):\ p\in\mathcal P_R,\quad
+\exists y_\omega,q^+_\omega,F_\omega\in\mathcal Y(\xi(p),\omega): S_\omega\ge V^*\quad\forall\omega.\tag{B1R.32}",固定认证V星且全部场景可行后最小同口径费用,无epsilon或只用子集成本认证,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,169,02_refined_complete_model.md,163
+B1.33,B1R.33,完整最优政策集,"\mathcal X^*=\{(q^-,J^-,X):\min_\omega Q(X,\omega)=V^*,\ C_{\rm prep}=C^*\}.\tag{B1.33}","\mathcal P^*=\{p\in\mathcal P_R:\min_\omega Q(\xi(p),\omega)=V^*,\ C_{\rm prep}(p)=C^*\}.\tag{B1R.33}",保留轨迹费用与批次状态，而非只定义物理库存,费用不一定由终端数量确定,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,174,02_refined_complete_model.md,166
+B1.34,B1R.34,位置范围,"\underline X_s=\min_{\mathcal X^*}X_s,\qquad
+\overline X_s=\max_{\mathcal X^*}X_s.\tag{B1.34}","\underline X_s=\min_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l,\quad
+\overline X_s=\max_{p\in\mathcal P^*}\sum_{l:s(l)=s}X_l.\tag{B1R.34}",在完整二级最优集合中跨批次汇总物理位置范围,上下界不能任意同时拼接,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,176,02_refined_complete_model.md,168
+B1.35,B1R.35,风险组合,"z_e\in\{0,1\},\quad\sum_{e\in E_k}z_e\le1,\quad
+\sum_e w_e z_e\le\Gamma\quad\text{仅当该预算设计被采用}.\tag{B1.35}","z_\nu\in\{0,1\},\quad\sum_{\nu\in\mathcal R_k}z_\nu\le1,\quad Az\le b,\quad
+\sum_\nu\varpi_\nu z_\nu\le\Gamma\quad\text{仅启用预算模式时}.\tag{B1R.35}",风险事件nu与物料事件e分开；可选预算单位明确,保留共同源；不重定义B0 Gamma,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,183,02_refined_complete_model.md,175
+B1.36,B1R.36,风险完整参数映射,"a_{ht}(z)=\min\bigl(\{1\}\cup\{1-M_{hk(e)}d_e(t):z_e=1\}\bigr),\quad
+C^+_{ht}(z)=\lfloor\bar C_{ht}a_{ht}(z)\rfloor.\tag{B1.36}","\omega=\Phi(z)=\bigl(C^{\rm supply}(z),C^{\rm prod}(z),C^{\rm depart}(z),
+(\tilde t_\ell(z))_\ell,(\rho_{lt}(z))_{l,t},(O^N_{ht}(z))_{h,t},\mathcal Q^+_{qualified}\bigr).\tag{B1R.36}",分供给、加工、发运、历史延迟、锁定及资格接口,同源同z；未启用保持名义,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,186,02_refined_complete_model.md,178
+B1.37,B1R.37,等价与安全压缩,"\Omega_{B1}=\{\omega(z):z\in\mathcal Z\}/\sim,\quad
+\omega\sim\omega'\Longrightarrow\mathcal Y(X,\omega)=\mathcal Y(X,\omega')\ \forall X.\tag{B1.37}","\Omega_F=\{\Phi(z):z\in\mathcal Z\}/\sim,\quad
+\omega\sim\omega'\iff\mathcal Y(\xi,\omega)=\mathcal Y(\xi,\omega')\ \forall\xi\in\operatorname{proj}\mathcal P^- .\tag{B1R.37}",比较所有可行xi的完整追索及硬可行性,单政策相等Q/RHS不足以压缩,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,191,02_refined_complete_model.md,183
+B1.38,B1R.38,BOM时空资源界,"\sum_o a_{mo}\sum_{e:\theta_e\le d_o}y_{oe\omega}
+\le A_m^{N,\mathrm{reachable}}(\omega)+A_m^{\mathrm{prep,reachable}}(X,\omega).\tag{B1.38}","\sum_{o,e:\theta_e\le d_o}\gamma_{oe}y_{oe\omega}\le A_\pi(\xi,\omega).\tag{B1R.38}",用可验证势及唯一外部来源定义右端，计嵌入总成、释放、历史与可达性,单产出固定BOM可专门化；联产/替代需另证,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,200,02_refined_complete_model.md,190
+B1.39,B1R.39,精确聚合,"\sum_{o\in g}y_{oe\omega}=y_{ge\omega},\quad y_{ge\omega}\in\mathbb Z_+\quad
+\text{仅对完全同质订单类 }g.\tag{B1.39}","y_{ge\omega}=\sum_{o\in g}y_{oe\omega}\in\mathbb Z_+\quad
+\text{仅当完整BOM、物理与订单资格、release/due、风险、费用和身份限制均同质}.\tag{B1R.39}",BTO活动和成车身份同步聚合，批次属性进入签名,不是按group或相同BOM单独合并,REVIEWED_EXPLICIT_SPECIFICATION,MATHEMATICAL_NOT_EMPIRICAL_OR_SOLVER_ACCEPTANCE,docs/b1_automotive_network_architecture/07_B1_complete_mathematical_model.md,205,02_refined_complete_model.md,194

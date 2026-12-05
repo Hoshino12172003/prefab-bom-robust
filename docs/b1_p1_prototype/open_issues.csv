@@ -1,0 +1,11 @@
+﻿issue_id,severity,scope,issue,required_action,status
+P01,BLOCKER,ACTUAL_SOLVER_ACCEPTANCE,"No Gurobi initialization, license test or optimize; all matrix/backend exact numerical certification still pending",Explicit separate authorization and independent small-case acceptance,OPEN
+P02,HIGH,B0_FULL_EQUIVALENCE,"Kit-floor vs component-floor, W endpoint, event peaks and BTO differ; no complete bidirectional state proof",Review cohort-kit mapping and full domain before claiming equality,OPEN
+P03,HIGH,REAL_CASE_INSTANCE,"Release, plan meaning, prep resources/costs/storage units/supply bounds and numerical B1 risks missing",Separate explicit case-derived assumptions; no automatic imputation,OPEN
+P04,BLOCKER,NOVELTY_ACCEPTANCE,Ford/CIE/EJOR main text missing; T1/T3 novelty unknown; T2 integer witness known,Keep UNKNOWN; use lawful source channels,OPEN
+P05,MEDIUM,SUPPORTED_DOMAIN,"MTS, normally locked stocks, cross-reveal protective pipeline and zero-day cycles unsupported",Reject instances activating unsupported fields; do not silently relax,OPEN
+P06,HIGH,FORMAL_EXPERIMENT,Synthetic examples are not evidence of automotive economic calibration or full-network runtime,No formal experiment or algorithm claims,OPEN
+P07,MEDIUM,EXECUTION_INFRASTRUCTURE,Real SDK logging/resource/status behavior untested; prototype is not previously certified pilot runner,Future authorized environment preflight and result retention review,OPEN
+P08,MEDIUM,AGGREGATION,1286 groups lack source release and future VIN-specific terms,Keep conditional and retain all VIN identities,OPEN
+P09,MEDIUM,SCENARIO_EQUIVALENCE,"Dedup hashes exact physical parameter functions, not a complete oracle for arbitrary feasible-set equivalence",Safe alias merging only; no unproved dominance deletion,OPEN
+P10,HIGH,INTRADAY_DOMAIN,Fixed ex-ante event order may differ from arbitrary split-batch intraday scheduling under tight storage,Review event convention; do not claim complete free-timing projection or physical position advantage,OPEN

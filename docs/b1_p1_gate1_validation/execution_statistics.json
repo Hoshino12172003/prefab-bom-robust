@@ -1,0 +1,21 @@
+{
+  "actual_optimize_calls": 44,
+  "OPTIMAL_calls": 42,
+  "expected_INFEASIBLE_calls": 2,
+  "GUROBI_INITIALIZATIONS": 12,
+  "ML_FITS": 0,
+  "certified_instances": 12,
+  "feasible_lexicographic_instances": 10,
+  "expected_infeasible_instances": 2,
+  "solver_runtime_seconds": 0.10800004005432129,
+  "wall_seconds": 18.239048700314015,
+  "max_solver_environment_memory_GB": 0.000371704,
+  "Python_process_peak_memory": null,
+  "Python_process_peak_memory_note": "NOT_MEASURED; Gurobi memory is not process-wide memory",
+  "all_material_balance_residuals_zero": true,
+  "all_constraint_residuals_zero": true,
+  "call_status_counts": {
+    "OPTIMAL": 42,
+    "INFEASIBLE": 2
+  }
+}

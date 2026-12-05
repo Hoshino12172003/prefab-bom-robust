@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "module": "prefab_b1_p1.gate1",
+      "arguments": [
+        "dry-run",
+        "--root",
+        ".",
+        "--protocol",
+        "docs/b1_p1_targeted_remediation/gate1_protocol.json",
+        "--authorization",
+        "docs/b1_p1_targeted_remediation/gate1_authorization.json"
+      ],
+      "output": "{\n  \"stage\": \"GATE_1\",\n  \"instances\": 12,\n  \"planned_optimize_limit\": 44,\n  \"execution_authorized\": false,\n  \"Gurobi_initializations\": 0,\n  \"optimize_calls\": 0,\n  \"automatic_gate2\": false\n}\n",
+      "authorization_denied": false,
+      "error": null
+    },
+    {
+      "module": "prefab_b1_p1.cli",
+      "arguments": [
+        "dry-run",
+        "--directory",
+        "docs/b1_p1_targeted_remediation/gate1"
+      ],
+      "output": "{\n  \"status\": \"READY_FOR_REVIEW_NO_OPTIMIZATION\",\n  \"tasks\": 12,\n  \"optimize_calls\": 0,\n  \"Gurobi_initializations\": 0,\n  \"authorization\": false,\n  \"proposed_max_calls\": 44\n}\n",
+      "authorization_denied": false,
+      "error": null
+    },
+    {
+      "module": "prefab_b1_p1.gate1",
+      "arguments": [
+        "status",
+        "--protocol",
+        "docs/b1_p1_targeted_remediation/gate1_protocol.json",
+        "--run-directory",
+        "experiments/b1_p1/gate1_runs/B1-P1-R1-GATE1-001"
+      ],
+      "output": "{\n  \"stage\": \"GATE_1\",\n  \"status\": \"NOT_STARTED\",\n  \"charged_optimize_slots\": 0,\n  \"remaining_slots\": 44\n}\n",
+      "authorization_denied": false,
+      "error": null
+    },
+    {
+      "module": "prefab_b1_p1.gate1",
+      "arguments": [
+        "run",
+        "--root",
+        ".",
+        "--protocol",
+        "docs/b1_p1_targeted_remediation/gate1_protocol.json",
+        "--authorization",
+        "docs/b1_p1_targeted_remediation/gate1_authorization.json",
+        "--run-directory",
+        "experiments/b1_p1/gate1_runs/B1-P1-R1-GATE1-001"
+      ],
+      "output": "",
+      "authorization_denied": true,
+      "error": "explicit code/protocol/task/budget/run-path-bound Gate 1 authorization required"
+    }
+  ],
+  "real_run_directory_created": false,
+  "SDK_import_attempts": [],
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "execution_authorized": false
+}

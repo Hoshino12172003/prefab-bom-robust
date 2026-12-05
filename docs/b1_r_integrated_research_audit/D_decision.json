@@ -1,0 +1,74 @@
+{
+  "LITERATURE_SEARCH_COUNT": 19,
+  "LITERATURE_FULLTEXT_REVIEW_COUNT": 6,
+  "ABSTRACT_ONLY_COUNT": 5,
+  "fulltext_review_unit": "one unique PDF with explicitly reviewed model/theorem/empirical-design sections; NOT every page/appendix",
+  "fulltext_reviewed_ids": [
+    "COMMON04",
+    "POM21",
+    "MPC26",
+    "DELAGE22",
+    "DELAGE24",
+    "DURACH24"
+  ],
+  "abstract_only_ids": [
+    "DECROIX13",
+    "FORD15",
+    "CIE24",
+    "EJOR26",
+    "IFAC22"
+  ],
+  "html_target_formula_review_ids": [
+    "PROBUST19"
+  ],
+  "registered_sources": 17,
+  "CLOSEST_PAPER_COMPARISON_STATUS": "TARGET_FORMULA_REVIEW_6_PDFS_PLUS_HTML; CORE_MAIN_TEXT_GAPS_RETAINED",
+  "T1_NOVELTY_STATUS": "NOVELTY_UNKNOWN",
+  "T2_NOVELTY_STATUS": "KNOWN_RESULT_OR_DIRECT_COROLLARY",
+  "T3_NOVELTY_STATUS": "STRUCTURAL_EXTENSION_CANDIDATE_NOVELTY_UNKNOWN",
+  "CANDIDATE_T4_NOVELTY_STATUS": "NOT_ESTABLISHED",
+  "REGRET_METHOD_NOVELTY_STATUS": "KNOWN_METHOD_APPLICATION_EXTENSION",
+  "CONTRIBUTION_BOUNDARY_STATUS": "AUDITED_NOT_ALL_NOVEL",
+  "contribution_classification": {
+    "C1": "INHERITED",
+    "C2": "STRUCTURAL_EXTENSION",
+    "C3": "NOT_SUPPORTED",
+    "C4": "KNOWN_RESULT",
+    "C5": "NOVELTY_UNKNOWN",
+    "C6": "KNOWN_RESULT",
+    "C7": "DIRECT_COROLLARY",
+    "C8": "STRUCTURAL_EXTENSION",
+    "C9": "KNOWN_RESULT",
+    "C10": "APPLICATION_EXTENSION",
+    "C11": "NOVELTY_UNKNOWN",
+    "C12": "NOVELTY_UNKNOWN"
+  },
+  "RETAINED_CONTRIBUTIONS": [
+    "C2",
+    "C5",
+    "C8",
+    "C11",
+    "C12 conditional"
+  ],
+  "DOWNGRADED_CONTRIBUTIONS": [
+    "C1",
+    "C3",
+    "C4",
+    "C6",
+    "C7",
+    "C10"
+  ],
+  "REJECTED_CONTRIBUTIONS": [
+    "C9 standalone theorem",
+    "first regret supply chain",
+    "budget implies public-budget innovation"
+  ],
+  "PUBLIC_BUDGET_SCOPE_STATUS": "ENTERPRISE_PREPARATION_BUDGET_ONLY",
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "EXECUTION_AUTHORIZED": false,
+  "metadata_request_count": 14,
+  "prior_internal_regret_metric": "docs/v25_phase22_formal_experiment_freeze.md:27",
+  "fulltext_access_failures_retained": true
+}

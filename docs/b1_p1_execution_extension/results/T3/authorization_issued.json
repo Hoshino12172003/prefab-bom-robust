@@ -1,0 +1,23 @@
+{
+  "execution_authorized": true,
+  "stage": "T3",
+  "protocol_sha256": "4bfb80fe2462dcea72b187feef52e35bd5077b6b898933da617bf1174a6142ea",
+  "code_sha256": "232e407c5d69c0b8c08f63dd5825c26a892fccecf3b8bcc087ee68121a845740",
+  "max_optimize_calls": 8,
+  "task_ids": [
+    "T3Q-001",
+    "T3Q-002",
+    "T3Q-003",
+    "T3Q-004",
+    "T3Q-005",
+    "T3Q-006",
+    "T3Q-007",
+    "T3Q-008"
+  ],
+  "grant_id": "USER-20261205-T3",
+  "run_id": "B1-EXEC-V2-T3-001",
+  "run_directory": "<REPOSITORY_ROOT>\\experiments\\b1_p1\\execution_v2\\T3",
+  "authorized_by": "USER_CONDITIONAL_AUTHORIZATION_AFTER_INDEPENDENT_ACCEPTANCE",
+  "authorized_at": "2026-12-05T05:09:25.236511+00:00",
+  "independent_review_sha256": "ad0bc4372b4c2186238b950c25ddcf1ac07f54cf8d64daecfa444ba360920889"
+}

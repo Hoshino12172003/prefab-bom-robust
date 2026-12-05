@@ -1,0 +1,53 @@
+{
+  "execution_authorized": true,
+  "stage": "GATE_1",
+  "protocol_sha256": "adffa8d393783ae72880ec55306fb260c3027b73e02f54395e154ba182aa1dbd",
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "task_ids": [
+    "no_risk",
+    "multilevel",
+    "shared_component",
+    "multi_input_output",
+    "window_0",
+    "window_1",
+    "T1_base",
+    "BTO_release",
+    "locked_release",
+    "hard_storage_infeasible",
+    "plan_FIXED",
+    "plan_UPPER"
+  ],
+  "max_optimize_calls": 44,
+  "grant_id": "B1-P1-GATE1-USER-20261204-001",
+  "authorized_by": "USER_EXPLICIT_CONDITIONAL_INSTRUCTION_AFTER_INDEPENDENT_REVIEW",
+  "authorized_at": "2026-12-04T14:39:32.709899+00:00",
+  "run_id": "B1-P1-R1-GATE1-001",
+  "run_directory": "<REPOSITORY_ROOT>\\experiments\\b1_p1\\gate1_runs\\B1-P1-R1-GATE1-001",
+  "review_sha256": "bb8c793cd3734ed2da5578e5b512632180916c7299ae0e7efd439586efb9d2ae",
+  "configuration_files": {
+    "no_risk": "55bdb456a2861763af6606cc5ba428193cb9848a6c3cb40a55337c5bcb7dd22d",
+    "multilevel": "b081369f0f6b492ffdcc389ea6077cc1c5c2748fa288d46c4dab30fa84846da3",
+    "shared_component": "0d27fc3e9f0552d45c03886fa98e5b7fe07edd73e76ac5e36975487e6bddbc91",
+    "multi_input_output": "4335c1793771e4e2d0e8321141f29c76a7d390f11cf0c988ddf615e9ee14b475",
+    "window_0": "9b192b9eaf8e573acf4957d942d52f4c405f4b8618fdafb5a9f736d1ffa1823f",
+    "window_1": "c0352a52b232f0d48650a1eaa789baef13a5d7fd8286f7bc6bad15dc4a867114",
+    "T1_base": "16f292aed93f59d12d47fea3f2e4710bee2343a2fe20d1b6996fed7c10c01d14",
+    "BTO_release": "ef3d3e27ae9f013742e682eab67c73da0376477924161152ff66184060a2773a",
+    "locked_release": "61f7c61d29020c427a9843919d87970aa55a027cd51b1878ebc9dce6f985071b",
+    "hard_storage_infeasible": "c471430c2e97c9ca6dee501b1ba7abfe250738ffcd88fd29f34ff96ead51a5c4",
+    "plan_FIXED": "17f45cecdee020e52d3af37001ab6a540482ef1b51dc6bec98a55ec1618cbedf",
+    "plan_UPPER": "063017de58ea0c8408b7e1f34c1672dd4d10f8ef61726ae05966b00003326a5a"
+  },
+  "configuration_sha256": "1e31d61a11372087a5b65425ac4d7f5e9ec04d0f0276f494c064791f37be25e2",
+  "task_manifest_sha256": "9f77a5f8bf37991f108b4c3eec6abff6dfee31833b9bb3d06a86e02571e1f2f4",
+  "authority_scope": "12 frozen Gate 1 instances / at most44 optimize calls; stop on any frozen failure; no other stage",
+  "excludes": [
+    "GATE_2",
+    "T3_EXACT_Q_SUPPLEMENT",
+    "AUTOMOTIVE_SOLVE",
+    "ML",
+    "REGRET",
+    "BENDERS",
+    "CCG"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "GATE_COMPLETE",
+  "started_at": "2026-12-04T14:39:42.450907+00:00",
+  "authorization_issued_sha256": "b663ac12d2adbeb26226f542ad830fd096c5ab8e1eeb3c2664e40d4ce75db046",
+  "executor": "unchanged prefab_b1_p1.gate1.run_gate1 -> execution.execute_authorized",
+  "controller_status": {
+    "stage": "GATE_1",
+    "charged_optimize_slots": 44,
+    "accepted_calls": 44,
+    "remaining_slots": 0,
+    "completed_tasks": [
+      "no_risk",
+      "multilevel",
+      "shared_component",
+      "multi_input_output",
+      "window_0",
+      "window_1",
+      "T1_base",
+      "BTO_release",
+      "locked_release",
+      "hard_storage_infeasible",
+      "plan_FIXED",
+      "plan_UPPER"
+    ],
+    "uncertain_reserved_call": null,
+    "stopped": false,
+    "paused": false,
+    "gate_complete": true,
+    "automatic_gate2": false
+  },
+  "finished_at": "2026-12-04T14:40:00.690152+00:00",
+  "task_entries": [
+    "no_risk",
+    "multilevel",
+    "shared_component",
+    "multi_input_output",
+    "window_0",
+    "window_1",
+    "T1_base",
+    "BTO_release",
+    "locked_release",
+    "hard_storage_infeasible",
+    "plan_FIXED",
+    "plan_UPPER"
+  ],
+  "wall_seconds": 18.239048700314015,
+  "execution_authorized": false
+}

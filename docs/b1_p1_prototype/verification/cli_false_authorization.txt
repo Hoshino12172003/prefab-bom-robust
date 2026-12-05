@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<REPOSITORY_ROOT>\src\prefab_b1_p1\cli.py", line 35, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<REPOSITORY_ROOT>\src\prefab_b1_p1\cli.py", line 32, in main
+    execute_authorized(model,args.directory/'execution_authorization.json',args.output,args.directory/task['protocol_file'])
+  File "<REPOSITORY_ROOT>\src\prefab_b1_p1\execution.py", line 135, in execute_authorized
+    raise PermissionError('explicit authorization and frozen code/model/protocol identities required; SDK not loaded')
+PermissionError: explicit authorization and frozen code/model/protocol identities required; SDK not loaded

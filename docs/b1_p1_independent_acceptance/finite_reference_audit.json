@@ -1,0 +1,1323 @@
+{
+  "scope": "INDEPENDENT_FINITE_MICRO_AUDIT_NOT_FORMAL_EXPERIMENT",
+  "instances": [
+    {
+      "instance_id": "no_risk",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 12
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0003
+    },
+    {
+      "instance_id": "multilevel",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 20
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0003
+    },
+    {
+      "instance_id": "shared_component",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 26
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0006
+    },
+    {
+      "instance_id": "multi_input_output",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 49
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0007
+    },
+    {
+      "instance_id": "window_0",
+      "computed": {
+        "feasible": true,
+        "service": 0,
+        "cost": "0",
+        "terminal_policies": [
+          {
+            "raw": 0
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            0,
+            0
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 4,
+          "POST": 6
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0002
+    },
+    {
+      "instance_id": "window_1",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 12,
+          "POST": 18
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0003
+    },
+    {
+      "instance_id": "window_2",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 4,
+        "terminal_states": 3,
+        "branches": {
+          "PRE": 28,
+          "POST": 30
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0008
+    },
+    {
+      "instance_id": "T1_base",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "4",
+        "terminal_policies": [
+          {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 9,
+        "terminal_states": 9,
+        "branches": {
+          "PRE": 53,
+          "POST": 549
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0081
+    },
+    {
+      "instance_id": "T1_piecewise",
+      "computed": {
+        "feasible": true,
+        "service": 3,
+        "cost": "8",
+        "terminal_policies": [
+          {
+            "A": 3,
+            "B": 2,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            3,
+            3
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 60,
+        "terminal_states": 60,
+        "branches": {
+          "PRE": 240,
+          "POST": 7992
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0854
+    },
+    {
+      "instance_id": "T1_equal_cost_multiopt",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "8",
+        "terminal_policies": [
+          {
+            "A": 2,
+            "B": 0,
+            "C": 2
+          },
+          {
+            "A": 2,
+            "B": 1,
+            "C": 1
+          },
+          {
+            "A": 2,
+            "B": 2,
+            "C": 0
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            2
+          ],
+          "C": [
+            0,
+            2
+          ]
+        },
+        "pre_traces": 27,
+        "terminal_states": 27,
+        "branches": {
+          "PRE": 117,
+          "POST": 2971
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0418
+    },
+    {
+      "instance_id": "T1_budget_only",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 7,
+        "terminal_states": 7,
+        "branches": {
+          "PRE": 41,
+          "POST": 377
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0066
+    },
+    {
+      "instance_id": "T1_capacity_only",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 15,
+        "terminal_states": 15,
+        "branches": {
+          "PRE": 81,
+          "POST": 1368
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0183
+    },
+    {
+      "instance_id": "T1_joint_resources",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "5",
+        "terminal_policies": [
+          {
+            "A": 2,
+            "B": 1,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            1,
+            1
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 27,
+        "terminal_states": 27,
+        "branches": {
+          "PRE": 125,
+          "POST": 2491
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0383
+    },
+    {
+      "instance_id": "T1_general_resource_interval",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "A": 1,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 18,
+        "terminal_states": 18,
+        "branches": {
+          "PRE": 82,
+          "POST": 1313
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.015
+    },
+    {
+      "instance_id": "BTO_release",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 17
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0005
+    },
+    {
+      "instance_id": "history",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 35
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0005
+    },
+    {
+      "instance_id": "locked_release",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 8,
+          "POST": 28
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0003
+    },
+    {
+      "instance_id": "hard_storage_infeasible",
+      "computed": {
+        "feasible": false,
+        "service": null,
+        "cost": null,
+        "terminal_policies": null,
+        "terminal_ranges": null,
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0001
+    },
+    {
+      "instance_id": "plan_FIXED",
+      "computed": {
+        "feasible": false,
+        "service": null,
+        "cost": null,
+        "terminal_policies": null,
+        "terminal_ranges": null,
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 5
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0002
+    },
+    {
+      "instance_id": "plan_UPPER",
+      "computed": {
+        "feasible": true,
+        "service": 0,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 6
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0002
+    },
+    {
+      "instance_id": "legal_JIT",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 4,
+        "terminal_states": 3,
+        "branches": {
+          "PRE": 22,
+          "POST": 30
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0009
+    },
+    {
+      "instance_id": "nonzero_exposure",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 16,
+          "POST": 18
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0004
+    },
+    {
+      "instance_id": "pipeline_cost",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "raw": 1
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 12,
+          "POST": 18
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0003
+    },
+    {
+      "instance_id": "zero_budget",
+      "computed": {
+        "feasible": true,
+        "service": 0,
+        "cost": "0",
+        "terminal_policies": [
+          {
+            "raw": 0
+          }
+        ],
+        "terminal_ranges": {
+          "raw": [
+            0,
+            0
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 5,
+          "POST": 6
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0002
+    },
+    {
+      "instance_id": "T1_star",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "A": 1,
+            "B": 0,
+            "C": 1,
+            "D": 0
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ],
+          "D": [
+            0,
+            0
+          ]
+        },
+        "pre_traces": 30,
+        "terminal_states": 30,
+        "branches": {
+          "PRE": 168,
+          "POST": 6094
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0947
+    },
+    {
+      "instance_id": "T2_integer_triangle",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "0",
+        "terminal_policies": [
+          {}
+        ],
+        "terminal_ranges": {},
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 3,
+          "POST": 45
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0005
+    },
+    {
+      "instance_id": "T3_flip_left",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "A": 0,
+            "B": 2,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            0,
+            0
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 76,
+          "POST": 148
+        },
+        "scenario_Q": [
+          2,
+          3
+        ]
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true,
+        "scenario_Q": true
+      },
+      "passed": true,
+      "seconds": 0.0032
+    },
+    {
+      "instance_id": "T3_flip_right",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "A": 2,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 76,
+          "POST": 174
+        },
+        "scenario_Q": [
+          3,
+          2
+        ]
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true,
+        "scenario_Q": true
+      },
+      "passed": true,
+      "seconds": 0.0026
+    },
+    {
+      "instance_id": "T3_shared_mask",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "A": 0,
+            "B": 0,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            0,
+            0
+          ],
+          "B": [
+            0,
+            0
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 76,
+          "POST": 63
+        },
+        "scenario_Q": [
+          1,
+          1
+        ]
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true,
+        "scenario_Q": true
+      },
+      "passed": true,
+      "seconds": 0.0022
+    },
+    {
+      "instance_id": "T3_third_cap",
+      "computed": {
+        "feasible": true,
+        "service": 2,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "A": 0,
+            "B": 2,
+            "C": 1
+          }
+        ],
+        "terminal_ranges": {
+          "A": [
+            0,
+            0
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 1,
+        "terminal_states": 1,
+        "branches": {
+          "PRE": 76,
+          "POST": 132
+        },
+        "scenario_Q": [
+          2,
+          2
+        ]
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true,
+        "scenario_Q": true
+      },
+      "passed": true,
+      "seconds": 0.0023
+    },
+    {
+      "instance_id": "B0_map_Cell",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "1",
+        "terminal_policies": [
+          {
+            "c1": 10,
+            "c2": 6,
+            "c3": 4
+          }
+        ],
+        "terminal_ranges": {
+          "c1": [
+            10,
+            10
+          ],
+          "c2": [
+            6,
+            6
+          ],
+          "c3": [
+            4,
+            4
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 210,
+          "POST": 101
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0066
+    },
+    {
+      "instance_id": "B0_map_T1",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "T": 1
+          }
+        ],
+        "terminal_ranges": {
+          "T": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 444,
+          "POST": 114
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0147
+    },
+    {
+      "instance_id": "B0_map_OEM",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "3",
+        "terminal_policies": [
+          {
+            "O": 1
+          }
+        ],
+        "terminal_ranges": {
+          "O": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 950,
+          "POST": 123
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0228
+    },
+    {
+      "instance_id": "L3_T1",
+      "computed": {
+        "feasible": true,
+        "service": 0,
+        "cost": "0",
+        "terminal_policies": [
+          {
+            "T": 0
+          }
+        ],
+        "terminal_ranges": {
+          "T": [
+            0,
+            0
+          ]
+        },
+        "pre_traces": 4,
+        "terminal_states": 3,
+        "branches": {
+          "PRE": 39,
+          "POST": 39
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0019
+    },
+    {
+      "instance_id": "L3_OEM",
+      "computed": {
+        "feasible": true,
+        "service": 1,
+        "cost": "2",
+        "terminal_policies": [
+          {
+            "O": 1
+          }
+        ],
+        "terminal_ranges": {
+          "O": [
+            1,
+            1
+          ]
+        },
+        "pre_traces": 2,
+        "terminal_states": 2,
+        "branches": {
+          "PRE": 39,
+          "POST": 54
+        },
+        "scenario_Q": null
+      },
+      "comparison": {
+        "feasibility": true,
+        "service": true,
+        "cost": true,
+        "terminal_ranges": true,
+        "terminal_policies": true
+      },
+      "passed": true,
+      "seconds": 0.0015
+    }
+  ],
+  "all_passed": true,
+  "uses_prototype_builder": false,
+  "uses_prototype_replay": false,
+  "uses_prototype_reference_generator": false,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0
+}

@@ -1,0 +1,1357 @@
+[
+  {
+    "instance": "T3_flip_left",
+    "source": "docs/b1_p1_prototype/synthetic_instances/T3_flip_left.json",
+    "sha256": "95fcff340fb71a7111a0a3314004b38eacd5425c4524fe04ecb6e99adc319d32",
+    "W": 0,
+    "H": 1,
+    "budget": 3,
+    "fixed_terminal": {
+      "C": 1,
+      "A": 0,
+      "B": 2,
+      "carA": 0,
+      "carB": 0
+    },
+    "initial": {
+      "C": 0,
+      "A": 0,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "orders": [
+      {
+        "id": "a",
+        "state": "carA",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "state": "carB",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "C": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A": 1
+        },
+        "outputs": {
+          "carA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishA": {
+            "0": 1
+          }
+        },
+        "order": "a",
+        "max_batch": 2
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B": 1
+        },
+        "outputs": {
+          "carB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishB": {
+            "0": 1
+          }
+        },
+        "order": "b",
+        "max_batch": 2
+      }
+    ],
+    "resources": [
+      {
+        "id": "pre_process",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 6
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "R1",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 0
+          },
+          "convB": {
+            "1": 1
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "R2",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 1
+          },
+          "convB": {
+            "1": 0
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ],
+    "NR_reference": "ABSENT_FROM_FROZEN_SCENARIO_CATALOG"
+  },
+  {
+    "instance": "T3_flip_right",
+    "source": "docs/b1_p1_prototype/synthetic_instances/T3_flip_right.json",
+    "sha256": "22c531d50f1a14e26884bae55a6fa0a5a24b1f456a62431178b0965bc6ca8572",
+    "W": 0,
+    "H": 1,
+    "budget": 3,
+    "fixed_terminal": {
+      "C": 1,
+      "A": 2,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "initial": {
+      "C": 0,
+      "A": 0,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "orders": [
+      {
+        "id": "a",
+        "state": "carA",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "state": "carB",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "C": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A": 1
+        },
+        "outputs": {
+          "carA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishA": {
+            "0": 1
+          }
+        },
+        "order": "a",
+        "max_batch": 2
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B": 1
+        },
+        "outputs": {
+          "carB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishB": {
+            "0": 1
+          }
+        },
+        "order": "b",
+        "max_batch": 2
+      }
+    ],
+    "resources": [
+      {
+        "id": "pre_process",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 6
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "R1",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 0
+          },
+          "convB": {
+            "1": 1
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "R2",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 1
+          },
+          "convB": {
+            "1": 0
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ],
+    "NR_reference": "ABSENT_FROM_FROZEN_SCENARIO_CATALOG"
+  },
+  {
+    "instance": "T3_shared_mask",
+    "source": "docs/b1_p1_prototype/synthetic_instances/T3_shared_mask.json",
+    "sha256": "a839afc974ca0cad6fcd06008adbc25fb61fa35f3b9a864c77513ee3c8134727",
+    "W": 0,
+    "H": 1,
+    "budget": 3,
+    "fixed_terminal": {
+      "C": 1,
+      "A": 0,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "initial": {
+      "C": 0,
+      "A": 0,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "orders": [
+      {
+        "id": "a",
+        "state": "carA",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "state": "carB",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "C": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A": 1
+        },
+        "outputs": {
+          "carA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishA": {
+            "0": 1
+          }
+        },
+        "order": "a",
+        "max_batch": 2
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B": 1
+        },
+        "outputs": {
+          "carB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishB": {
+            "0": 1
+          }
+        },
+        "order": "b",
+        "max_batch": 2
+      }
+    ],
+    "resources": [
+      {
+        "id": "pre_process",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 6
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "R1",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 0
+          },
+          "convB": {
+            "1": 1
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "R2",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 1
+          },
+          "convB": {
+            "1": 0
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ],
+    "NR_reference": "ABSENT_FROM_FROZEN_SCENARIO_CATALOG"
+  },
+  {
+    "instance": "T3_third_cap",
+    "source": "docs/b1_p1_prototype/synthetic_instances/T3_third_cap.json",
+    "sha256": "0f0d1321ba2b553107cfe4525cfac8de678e5c65896ae2159826f05e586f4cc6",
+    "W": 0,
+    "H": 1,
+    "budget": 3,
+    "fixed_terminal": {
+      "C": 1,
+      "A": 0,
+      "B": 2,
+      "carA": 0,
+      "carB": 0
+    },
+    "initial": {
+      "C": 0,
+      "A": 0,
+      "B": 0,
+      "carA": 0,
+      "carB": 0
+    },
+    "orders": [
+      {
+        "id": "a",
+        "state": "carA",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "state": "carB",
+        "demand": 2,
+        "release": 1,
+        "due": 1,
+        "weight": 1
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "C": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "pre_process": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "A": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "C": 1
+        },
+        "outputs": {
+          "B": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "convB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A": 1
+        },
+        "outputs": {
+          "carA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishA": {
+            "0": 1
+          },
+          "third": {
+            "0": 1
+          }
+        },
+        "order": "a",
+        "max_batch": 2
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B": 1
+        },
+        "outputs": {
+          "carB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "finishB": {
+            "0": 1
+          },
+          "third": {
+            "0": 1
+          }
+        },
+        "order": "b",
+        "max_batch": 2
+      }
+    ],
+    "resources": [
+      {
+        "id": "pre_process",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 6
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "convB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 1
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "finishB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      },
+      {
+        "id": "third",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "0": 2
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2
+        },
+        "past_occupation": {
+          "1": 0
+        }
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "R1",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 0
+          },
+          "convB": {
+            "1": 1
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          },
+          "third": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "R2",
+        "capacity": {
+          "pre_process": {
+            "1": 2
+          },
+          "source": {
+            "1": 6
+          },
+          "convA": {
+            "1": 1
+          },
+          "convB": {
+            "1": 0
+          },
+          "finishA": {
+            "1": 2
+          },
+          "finishB": {
+            "1": 2
+          },
+          "third": {
+            "1": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ],
+    "NR_reference": "ABSENT_FROM_FROZEN_SCENARIO_CATALOG"
+  }
+]

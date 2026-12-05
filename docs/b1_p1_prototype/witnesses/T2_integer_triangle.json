@@ -1,0 +1,51 @@
+{
+  "status": "HAND_SCHEDULE_EXACT_MATRIX_CHECK_NOT_SOLVER_CERTIFICATION",
+  "assignment": {
+    "X|m1": 0,
+    "X|m2": 0,
+    "X|m3": 0,
+    "X|carA": 0,
+    "X|carB": 0,
+    "X|carC": 0,
+    "eta": 1,
+    "q|POST|NR|finalA|1": 1,
+    "q|POST|NR|finalB|1": 0,
+    "q|POST|NR|finalC|1": 0,
+    "F|NR|m1|1": 0,
+    "F|NR|m3|1": 0,
+    "F|NR|carA|2": 1,
+    "F|NR|m1|3": 0,
+    "F|NR|m2|3": 1,
+    "F|NR|carB|4": 0,
+    "F|NR|m2|5": 1,
+    "F|NR|m3|5": 0,
+    "F|NR|carC|6": 0,
+    "y|NR|A|1": 1,
+    "F|NR|carA|7": 0,
+    "y|NR|B|1": 0,
+    "F|NR|carB|8": 0,
+    "y|NR|C|1": 0,
+    "F|NR|carC|9": 0
+  },
+  "exact_service": 1,
+  "exact_cost": "0",
+  "matrix_residual": "ALL_ORIGINAL_RATIONAL_ROWS_SATISFIED",
+  "exposure_item_days": {
+    "m1": "0",
+    "m2": "0",
+    "m3": "0",
+    "carA": "0",
+    "carB": "0",
+    "carC": "0"
+  },
+  "new_terminal_pipeline_batches_by_activity": {
+    "NR": {
+      "finalA": "0",
+      "finalB": "0",
+      "finalC": "0"
+    }
+  },
+  "historical_terminal_lot_ids": {
+    "NR": []
+  }
+}

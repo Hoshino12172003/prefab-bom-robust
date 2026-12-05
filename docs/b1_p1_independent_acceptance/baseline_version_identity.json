@@ -1,0 +1,44 @@
+{
+  "branch": "v2.5-phase1-numerical-certification",
+  "HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "identity_type": "CONTENT_HASH_PINNED_UNCOMMITTED_CANDIDATE_NOT_GIT_FROZEN_RELEASE",
+  "schema_version": "B1-P1-0.1",
+  "formula_version": "B1R.01-B1R.39",
+  "code_sha256": "d1a7d6bdf89a35d6cf92cedb1b23a73f72e429273e9245c0856d594fd13d0278",
+  "sources": [
+    {
+      "path": "docs/b1_architecture_refinement/02_refined_complete_model.md",
+      "sha256": "0f7466bf05476ab6b227480f3dc99f4f757b9c2c1a6ffa483da6a52621f2877d"
+    },
+    {
+      "path": "docs/b1_architecture_refinement/03_symbols_and_formula_index.md",
+      "sha256": "5fcdd14f06aea7bcc77f9a17b7c75db2b9704f7ad8bd0e923e45119a7a476812"
+    },
+    {
+      "path": "docs/b1_architecture_refinement/04_T1_inventory_resource_thresholds.md",
+      "sha256": "73fc96c289706fd70731ff863a94cb807ca568c7137beb93ab34f7d1c923b54a"
+    },
+    {
+      "path": "docs/b1_architecture_refinement/05_T2_BOM_spatiotemporal_bounds.md",
+      "sha256": "3e00617e7aaec8b0e1400ac89b4dc6769b02ef0502d3c5ea5ac561e6dfa6e509"
+    },
+    {
+      "path": "docs/b1_architecture_refinement/06_T3_risk_criticality_migration.md",
+      "sha256": "d285354ba4223bda8927181cb8f0805c634d8629ca3ecc1b89945e89a26ada43"
+    },
+    {
+      "path": "docs/b1_architecture_refinement/07_complete_uncertainty_interface.md",
+      "sha256": "1c83e12d147db8a2f2ee1cd387af612089e22894493374eeced5ff1b97f3613b"
+    },
+    {
+      "path": "docs/b1_p1_prototype/validation_task_manifest.json",
+      "sha256": "245eb663ae6084c51a3ab0d197270234d5b046407274dff86f116ef81c7d4d60"
+    },
+    {
+      "path": "docs/b1_p1_prototype/execution_authorization.json",
+      "sha256": "8a724f67728a65942fab3ebd6232d982aeec6d9d556af125f43063b69d27bebe"
+    }
+  ],
+  "case_protocol_model_identities_checked": 35,
+  "source_changed": false
+}

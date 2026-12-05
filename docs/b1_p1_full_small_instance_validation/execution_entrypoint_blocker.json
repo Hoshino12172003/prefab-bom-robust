@@ -1,0 +1,21 @@
+{
+  "blocker": "FROZEN_EXECUTION_CONTROL_SUPPORTS_GATE1_ONLY",
+  "severity": "EXECUTION_BLOCKER",
+  "Gate2_calls_derived_from_original_manifest": 169,
+  "Gate2_instances": 23,
+  "existing_controller_rejection": "Gate 1 scope must remain12 tasks/44 calls",
+  "T3_live_entry_not_enabled": true,
+  "prohibited_workarounds": [
+    "change frozen source",
+    "subclass or monkey-patch gate restrictions",
+    "use a raw SDK session bypassing the authorization ledger",
+    "rename Gate2 as Gate1",
+    "reissue exhausted Gate1 grant"
+  ],
+  "required_resolution": "separate authorization for a versioned execution-control extension and independent zero-solver acceptance",
+  "core_physical_model_change_required": false,
+  "original213_change_required": false,
+  "new_authorization_issued": false,
+  "GUROBI_INITIALIZATIONS_ADDED": 0,
+  "OPTIMIZE_CALLS_ADDED": 0
+}

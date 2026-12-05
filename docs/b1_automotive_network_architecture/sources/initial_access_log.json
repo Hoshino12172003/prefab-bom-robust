@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q21",
+    "URL": "https://api.elsevier.com/content/article/pii/S0377221720306950?httpAccept=application/pdf",
+    "status": 406,
+    "content_type": "text/xml",
+    "bytes": 162,
+    "path": null
+  },
+  {
+    "id": "Q21_XML",
+    "URL": "https://api.elsevier.com/content/article/pii/S0377221720306950?httpAccept=text/xml",
+    "status": 200,
+    "content_type": "text/xml;charset=UTF-8",
+    "bytes": 2032,
+    "path": "docs\\b1_automotive_network_architecture\\sources\\Q21_XML.xml"
+  },
+  {
+    "id": "Q21_HTML",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0377221720306950",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 832980,
+    "path": null
+  },
+  {
+    "id": "POM21_HTML",
+    "URL": "https://onlinelibrary.wiley.com/doi/10.1111/poms.13286",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 5554,
+    "path": null
+  },
+  {
+    "id": "CIE24_HTML",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0360835224002912",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 832980,
+    "path": null
+  },
+  {
+    "id": "EJOR26_HTML",
+    "URL": "https://www.sciencedirect.com/science/article/pii/S0377221725007258",
+    "status": 403,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 832980,
+    "path": null
+  }
+]

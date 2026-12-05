@@ -1,0 +1,176 @@
+{
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "locked_release",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 0,
+    "H": 2,
+    "budget": 20,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Synthetic explicit state/activity qualification table",
+    "zero_event_order": {
+      "PRE": [
+        "purchase"
+      ],
+      "POST": [
+        "assemble"
+      ]
+    },
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "item"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "batch/day or dedicated batch quota"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "normalized reference kit cost"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "dimensionless cumulative fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:locked_release",
+        "unit": "complete vehicle"
+      }
+    },
+    "nodes": [
+      {
+        "id": "N",
+        "pre_capacity": 100000,
+        "capacity": 100000
+      }
+    ],
+    "states": [
+      {
+        "id": "raw",
+        "node": "N",
+        "material": "raw",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": true,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      },
+      {
+        "id": "car",
+        "node": "N",
+        "material": "car",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10000,
+        "pre_capacity": 10000,
+        "capacity": 10000
+      }
+    ],
+    "activities": [
+      {
+        "id": "purchase",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "raw": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "assemble",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "raw": 1
+        },
+        "outputs": {
+          "car": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "o",
+        "max_batch": 1
+      }
+    ],
+    "orders": [
+      {
+        "id": "o",
+        "state": "car",
+        "demand": 1,
+        "release": 1,
+        "due": 2,
+        "weight": 1
+      }
+    ],
+    "resources": [],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "NR",
+        "capacity": {},
+        "history_delay": {},
+        "release": {
+          "raw": {
+            "0": "1/2",
+            "1": "1/2",
+            "2": "1"
+          }
+        }
+      }
+    ]
+  },
+  "expected": {
+    "feasible": true,
+    "service": 1,
+    "cost": 1,
+    "reference_method": "HAND_CALCULATION",
+    "derivation": "floor(1/2*1)=0 at boundary and day1; only day2 releases one",
+    "terminal_policies": [
+      {
+        "raw": 1
+      }
+    ],
+    "terminal_ranges": {
+      "raw": [
+        1,
+        1
+      ]
+    },
+    "range_justification": "Independent endpoint enumeration for T1; fixed terminal constraints for T3; otherwise positive incremental cost, source bounds and hand resource/demand proof in derivation. Timing schedules are not claimed unique."
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "source": "<REPOSITORY_ROOT>\\artifacts\\v25_phase22_20261110_222857\\formal_managerial_scenario_grid.csv",
+  "source_sha256": "37fcbe0b806f5bdce3a17e318c77e4ec436069c3c142e79f92b7697fba403d0e",
+  "frozen_U0_trajectories": 55,
+  "tested_kit_values": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "independent_material_vs_kit_floor_differences": 400,
+  "examples": [
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 1,
+      "period": 1,
+      "rho": "3/4",
+      "B0_released": [
+        0,
+        0,
+        0
+      ],
+      "B1_independent_material_release": [
+        7,
+        4,
+        3
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 1,
+      "period": 2,
+      "rho": "3/4",
+      "B0_released": [
+        0,
+        0,
+        0
+      ],
+      "B1_independent_material_release": [
+        7,
+        4,
+        3
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 1,
+      "period": 3,
+      "rho": "3/4",
+      "B0_released": [
+        0,
+        0,
+        0
+      ],
+      "B1_independent_material_release": [
+        7,
+        4,
+        3
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 1,
+      "period": 4,
+      "rho": "3/4",
+      "B0_released": [
+        0,
+        0,
+        0
+      ],
+      "B1_independent_material_release": [
+        7,
+        4,
+        3
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 2,
+      "period": 1,
+      "rho": "3/4",
+      "B0_released": [
+        10,
+        6,
+        4
+      ],
+      "B1_independent_material_release": [
+        15,
+        9,
+        6
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 2,
+      "period": 2,
+      "rho": "3/4",
+      "B0_released": [
+        10,
+        6,
+        4
+      ],
+      "B1_independent_material_release": [
+        15,
+        9,
+        6
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 2,
+      "period": 3,
+      "rho": "3/4",
+      "B0_released": [
+        10,
+        6,
+        4
+      ],
+      "B1_independent_material_release": [
+        15,
+        9,
+        6
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 2,
+      "period": 4,
+      "rho": "3/4",
+      "B0_released": [
+        10,
+        6,
+        4
+      ],
+      "B1_independent_material_release": [
+        15,
+        9,
+        6
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 3,
+      "period": 1,
+      "rho": "3/4",
+      "B0_released": [
+        20,
+        12,
+        8
+      ],
+      "B1_independent_material_release": [
+        22,
+        13,
+        9
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 3,
+      "period": 2,
+      "rho": "3/4",
+      "B0_released": [
+        20,
+        12,
+        8
+      ],
+      "B1_independent_material_release": [
+        22,
+        13,
+        9
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 3,
+      "period": 3,
+      "rho": "3/4",
+      "B0_released": [
+        20,
+        12,
+        8
+      ],
+      "B1_independent_material_release": [
+        22,
+        13,
+        9
+      ]
+    },
+    {
+      "scenario": "L1_S1_SHORT_ABRUPT",
+      "kits": 3,
+      "period": 4,
+      "rho": "3/4",
+      "B0_released": [
+        20,
+        12,
+        8
+      ],
+      "B1_independent_material_release": [
+        22,
+        13,
+        9
+      ]
+    }
+  ],
+  "status": "FULL_STATE_EQUIVALENCE_NOT_ESTABLISHED",
+  "B1_default_risk_catalog_inherits_U0": false
+}

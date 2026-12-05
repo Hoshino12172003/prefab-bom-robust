@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "controller": {
+    "stage": "T3",
+    "charged_optimize_slots": 8,
+    "accepted_calls": 8,
+    "remaining_slots": 0,
+    "completed_tasks": [
+      "T3Q-001",
+      "T3Q-002",
+      "T3Q-003",
+      "T3Q-004",
+      "T3Q-005",
+      "T3Q-006",
+      "T3Q-007",
+      "T3Q-008"
+    ],
+    "uncertain_reserved_call": null,
+    "stopped": false,
+    "paused": false,
+    "gate_complete": true,
+    "automatic_gate2": false
+  },
+  "stage": "T3",
+  "wall_seconds": 8.828396199736744,
+  "execution_authorized": false,
+  "protocol_sha256": "4bfb80fe2462dcea72b187feef52e35bd5077b6b898933da617bf1174a6142ea",
+  "observed_tasks": 8,
+  "observed_calls": 8,
+  "ML_FITS": 0
+}

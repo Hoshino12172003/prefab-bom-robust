@@ -1,0 +1,6 @@
+﻿pilot_id,physical_definition,comparison,independent_expected,parameter_source,proposed_future_optimize_cap,admission,failure_stop
+FLEX1,one C -> A or B; each demand1; onlyA/onlyB risk,same physical policy; adaptive vsfixed,hand V1 vs0,1 shared PRE unit; no normal stock; enough surviving process,4,static/finite enum before request solver,stop on changed source/BOM/normal quotas
+FLIP0,"common parent of frozen flip policies; a+b<=2, acquisition<=3",M0 vsM2 vsM3,"Q*3,3; optimum1,1,1; no regret gain",normalized unit acquisition; zero incremental processing,6,must preserve same parentdomain,do not claim fixed policy cases are freely optimized models
+CRIT1,prepare A/B; demand3/1; budget3; surviving product specific,M0 vsM2 vsM3 epsilon0/1,"M0(1,1),R2; M2 minR1",SYNTHETIC_VERIFICATION_ONLY,8,Q* must independently certified in future,failure if resource relaxations differ
+FACE1,onekit; recipe2A orA+B; finalriskAonly/totalcap1,exactM3 on M0 face,sameV1C1; R0 or1,explicit synthetic co-production not automotive realBOM,6,label face-screening only,no arbitrary representative as negativebaseline
+ABLATE,oneproduct/multilevel/no-sharing/shared/fixed/adaptive,matched deletion/parameterfreeze,not predetermined,same budget demand mass and normal resources,NULL,derive exact matching and expected answers first,no useful standalone numeric quota until specifications complete

@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "conclusion": "PASS_T3_EXACT_Q",
+  "reviewer": "independent_reviewer",
+  "code_sha256": "232e407c5d69c0b8c08f63dd5825c26a892fccecf3b8bcc087ee68121a845740",
+  "T3_protocol_sha256": "4bfb80fe2462dcea72b187feef52e35bd5077b6b898933da617bf1174a6142ea",
+  "result_outcome_sha256": "c30a13288937d320e2b683e718f0ab577aff9f887b28e76293b200f294d1876c",
+  "calls": 8,
+  "certified_Q": 8,
+  "actual_Q_sequence": [
+    2,
+    3,
+    3,
+    2,
+    1,
+    1,
+    2,
+    2
+  ],
+  "strict_flip_left_Q": [
+    2,
+    3
+  ],
+  "strict_flip_right_Q": [
+    3,
+    2
+  ],
+  "shared_mask_Q": [
+    1,
+    1
+  ],
+  "third_cap_Q": [
+    2,
+    2
+  ],
+  "full_PRE_policy_fixed": true,
+  "all_rows_bounds_MPS_replay_valid": true,
+  "independent_review_Gurobi_initializations": 0,
+  "independent_review_optimize_calls": 0,
+  "ML_FITS": 0,
+  "all_execution_authorizations_closed": true,
+  "records": [
+    {
+      "id": "T3Q-001",
+      "policy_id": "04b7249f47f94df3f8f556017f96261c4fea7c4f0da57effa85db953b6c954c8",
+      "scenario_id": "R1",
+      "Q_exact": "2",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "d95fb4c6f7410bd35f7f95de7f6f528e8bd1bfff0eb5b63835f58ae9e8fc73af"
+    },
+    {
+      "id": "T3Q-002",
+      "policy_id": "04b7249f47f94df3f8f556017f96261c4fea7c4f0da57effa85db953b6c954c8",
+      "scenario_id": "R2",
+      "Q_exact": "3",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "cd149e6a7ccee85283e3e62024fc8e437277b10b248034a5a331bdb3889d6540"
+    },
+    {
+      "id": "T3Q-003",
+      "policy_id": "a116cfa6ac13262f5d43b5ef308de17cff5206d239e396505207f564b9ae7638",
+      "scenario_id": "R1",
+      "Q_exact": "3",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "ceb7758f091a635c43a42f3a406ba8e2b44094e02ebc91e318f8cf6705d299c0"
+    },
+    {
+      "id": "T3Q-004",
+      "policy_id": "a116cfa6ac13262f5d43b5ef308de17cff5206d239e396505207f564b9ae7638",
+      "scenario_id": "R2",
+      "Q_exact": "2",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "d731230f0024de1d20106a796afb1f49d62982304ee15dfca523619cba6fb32b"
+    },
+    {
+      "id": "T3Q-005",
+      "policy_id": "63e65729266aae27687e6e5e5ab2536a0d51cb4ae3ad8bcf501836d9de954167",
+      "scenario_id": "R1",
+      "Q_exact": "1",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "393b87f28a3655d3b20c14b5f55104cb48d641aa262dee2379ef984054cfbf39"
+    },
+    {
+      "id": "T3Q-006",
+      "policy_id": "63e65729266aae27687e6e5e5ab2536a0d51cb4ae3ad8bcf501836d9de954167",
+      "scenario_id": "R2",
+      "Q_exact": "1",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "0b2013c099a467583d2fa8fa2db53b6a4732ec57107498558e6bbe9daf96fefa"
+    },
+    {
+      "id": "T3Q-007",
+      "policy_id": "da2ff2aadc1bac1a7999b3aae6bb272f55fdb191a3521b39165e631d9d15f1f8",
+      "scenario_id": "R1",
+      "Q_exact": "2",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "f124bd2045ade9856acb6aa249931574ec6ac261e6dbd66c3a86fa27840c8739"
+    },
+    {
+      "id": "T3Q-008",
+      "policy_id": "da2ff2aadc1bac1a7999b3aae6bb272f55fdb191a3521b39165e631d9d15f1f8",
+      "scenario_id": "R2",
+      "Q_exact": "2",
+      "full_PRE_fixed": true,
+      "exact_rows": true,
+      "objective_bound_match": true,
+      "independent_replay": true,
+      "MPS_match": true,
+      "raw_sha256": "68a14824f0641947d488047ba5013a4a6a5cda4887d814a97ae68f6a7dc89cf2"
+    }
+  ],
+  "claim_scope": "specified synthetic fixed policies/risks only; not equal-budget optimal-policy switching or a general theorem"
+}

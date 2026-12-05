@@ -1,0 +1,60 @@
+{
+  "decision": "PASS_TO_GATE_1",
+  "BASELINE_IDENTITY_VERIFIED": "PASS",
+  "FIXED_TERMINAL_INTERFACE_VALID": "PASS",
+  "EXACT_Q_SEMANTICS_VALID": "PASS_STATIC_CONTRACT_ONLY",
+  "QUOTA_COEFFICIENT_SCOPE_VALID": "PASS_DECLARED_RESTRICTED_SCOPE",
+  "EXECUTION_LEDGER_VALID": "PASS_STATIC_AND_MOCK",
+  "STAGE_STOP_CONTROL_VALID": "PASS_STATIC_AND_MOCK",
+  "FROZEN_EXPECTATIONS_UNCHANGED": true,
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "ORIGINAL_PROTOCOL_UNCHANGED": true,
+  "STATIC_TESTS_PASSED": 208,
+  "STATIC_TESTS_FAILED": 0,
+  "STATIC_TESTS_SKIPPED": 0,
+  "GATE1_INSTANCE_COUNT": 12,
+  "GATE1_OPTIMIZE_LIMIT": 44,
+  "T3_SUPPLEMENTAL_OPTIMIZE_LIMIT": 8,
+  "B0_FULL_FEASIBLE_REGION_EQUIVALENCE": "NOT_ESTABLISHED",
+  "REAL_CASE_PARAMETER_STATUS": "BLOCK",
+  "NOVELTY_STATUS": "NOVELTY_UNKNOWN",
+  "EXECUTION_AUTHORIZED": false,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "implementation_revision": "B1-P1-R1",
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "gate1_protocol_sha256": "adffa8d393783ae72880ec55306fb260c3027b73e02f54395e154ba182aa1dbd",
+  "T3_live_entry_enabled": false,
+  "T3_certified_reuse": 0,
+  "numerical_certification": false,
+  "B1R_formally_frozen": false,
+  "admission_scope": "Technical eligibility to request explicit Gate 1 authorization only; stop for independent review.",
+  "residual_limits": [
+    {
+      "issue": "General independent quota coefficients and multi-day PRE kernels unsupported",
+      "severity": "OUT_OF_GATE1_SCOPE",
+      "status": "RESTRICTED_AND_REJECTED"
+    },
+    {
+      "issue": "Real solver/version/license and numerical certification",
+      "severity": "PENDING_FUTURE_AUTHORIZED_GATE",
+      "status": "UNTESTED"
+    },
+    {
+      "issue": "Within-task crash recovery",
+      "severity": "FAIL_CLOSED_LIMITATION",
+      "status": "INDEPENDENT_RECOVERY_REVIEW_REQUIRED"
+    },
+    {
+      "issue": "T3 eight exact Q solves",
+      "severity": "SEPARATE_AUTHORIZATION",
+      "status": "STATIC_SPECIFICATION_ONLY"
+    },
+    {
+      "issue": "Real-case numeric calibration and novelty",
+      "severity": "RESEARCH_LIMITATION",
+      "status": "BLOCK_AND_NOVELTY_UNKNOWN_RETAINED"
+    }
+  ]
+}

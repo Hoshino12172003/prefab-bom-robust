@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "finite_physical_witnesses": 3,
+  "fixed_use_one_unit_allocations": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "fixed_use_worst_service": 0,
+  "adaptive_worst_service": 1,
+  "fixed_use_example_conditions": "one shared prepared unit; risk1 only A route usable; risk2 only B; demand1 each; can idle",
+  "executed_solver_calls": 0,
+  "Gurobi_initializations": 0,
+  "ML_fits": 0,
+  "not_a_regret_solver": true
+}

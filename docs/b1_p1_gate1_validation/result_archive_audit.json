@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "SDK_loaded": false,
+  "journal_charged_calls": 44,
+  "solver_log_optimize_blocks": 44,
+  "environment_initializations": 12,
+  "archive_tasks": 12,
+  "individual_call_MPS": 44,
+  "base_MPS": 12,
+  "all_MPS_rows_coefficients_bounds_integrality_objectives_and_locks_match": true,
+  "original_remediation_71_hashes_unchanged": true,
+  "staging_files": [
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_ana2eyzb\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_yc4xmavw\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_z_5g1_3z\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_zust85s2\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_dvncwaix\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_iz43015u\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_hzd6cow2\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_lle2of0j\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_k7ixyn6c\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_ff5878pr\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_utjc2ad2\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    },
+    {
+      "path": "C:\\Users\\HUJIAX~1\\AppData\\Local\\Temp\\b1p1_azr1op39\\solver.log",
+      "exists": false,
+      "parent_exists": false
+    }
+  ],
+  "staging_removed": true,
+  "execution_authorized": false,
+  "source_code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0"
+}

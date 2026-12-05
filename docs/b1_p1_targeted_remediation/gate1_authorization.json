@@ -1,0 +1,26 @@
+{
+  "execution_authorized": false,
+  "stage": "GATE_1",
+  "protocol_sha256": "adffa8d393783ae72880ec55306fb260c3027b73e02f54395e154ba182aa1dbd",
+  "code_sha256": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "task_ids": [
+    "no_risk",
+    "multilevel",
+    "shared_component",
+    "multi_input_output",
+    "window_0",
+    "window_1",
+    "T1_base",
+    "BTO_release",
+    "locked_release",
+    "hard_storage_infeasible",
+    "plan_FIXED",
+    "plan_UPPER"
+  ],
+  "max_optimize_calls": 44,
+  "grant_id": null,
+  "authorized_by": null,
+  "authorized_at": null,
+  "run_id": "B1-P1-R1-GATE1-001",
+  "run_directory": "<REPOSITORY_ROOT>\\experiments\\b1_p1\\gate1_runs\\B1-P1-R1-GATE1-001"
+}
