@@ -1,0 +1,4 @@
+COMMAND: "C:\Program Files\Python312\python.exe" -m pytest tests/test_oracle_pilot_preflight.py tests/test_oracle_pilot_native_io.py -q --tb=short --basetemp C:\Users\HUJIAX~1\AppData\Local\Temp\oracle-repair-review-kevfv7j4\pytest --junitxml C:\Users\HUJIAX~1\AppData\Local\Temp\oracle-repair-review-kevfv7j4\results.xml
+EXIT_CODE: 0
+....................................                                     [100%]
+36 passed in 60.46s (0:01:00)

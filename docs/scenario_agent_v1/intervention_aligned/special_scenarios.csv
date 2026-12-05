@@ -1,0 +1,5 @@
+scenario_id,query_count,policy_coverage,worst_count,top3_count,risk_class,intervention_aligned,retain_in_main_subset
+E_11,13,"[[0, 345, 0], [0, 350, 0], [337, 0, 0], [354, 0, 0], [915, 0, 0]]",13,13,EXT_ENGINE,False,False
+S_4,13,"[[0, 345, 0], [0, 350, 0], [337, 0, 0], [354, 0, 0], [915, 0, 0]]",0,13,EXT_SEAT,False,False
+S_7,13,"[[0, 345, 0], [0, 350, 0], [337, 0, 0], [354, 0, 0], [915, 0, 0]]",0,11,EXT_SEAT,False,False
+BS_OVERLAP,2,"[[0, 350, 0], [915, 0, 0]]",0,2,MIXED_INTERVENABLE_EXT,False,False

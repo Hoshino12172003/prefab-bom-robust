@@ -1,0 +1,59 @@
+{
+  "parameters": {
+    "version": "13.0.1",
+    "Threads": 1,
+    "Seed": 20261110,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "FeasibilityTol": 1e-09,
+    "IntFeasTol": 1e-09,
+    "OptimalityTol": 1e-09,
+    "TimeLimit": 180,
+    "SoftMemLimit": 3.0,
+    "MemLimit": 4.0,
+    "concurrent_workers": 1,
+    "automatic_retries": 0
+  },
+  "result_schema": {
+    "query_identity": [
+      "protocol_id",
+      "query_id",
+      "model_instance_id",
+      "objective_version",
+      "policy_id",
+      "fixed_policy",
+      "effective_rhs_id"
+    ],
+    "result_fields": [
+      "attempt_id",
+      "solver_version",
+      "solver_parameters",
+      "status",
+      "SolCount",
+      "ObjVal",
+      "ObjBound",
+      "MIPGap",
+      "NodeCount",
+      "Runtime",
+      "wall_seconds",
+      "peak_RSS_bytes",
+      "model_fingerprint",
+      "source_hashes",
+      "exact_matrix_residual",
+      "integer_residual",
+      "certificate_valid",
+      "failure_reason",
+      "log_sha256",
+      "primal_sha256"
+    ],
+    "nullable": "ObjVal/Gap/primal NULL if no incumbent; never zero-fill; every failed attempt retained"
+  },
+  "target_builder": "src/prefab_v3/plain_ccg.py:add_recourse_block; fixed integer policy, no stage-one variables, zero cost weights, max on_time",
+  "target_model_instance_id": "v3-fixed-recourse-5b01cb68dd1260dfb568319c407b9a17ff5a4b91cef52d848f83db5257098dfd",
+  "expected_integer_variables": 75810,
+  "uncertainty_set": "explicit finite 7-vector catalog; no alteration of formal C&CG uncertainty set",
+  "memory_units": "decimal GB (10^9 bytes)",
+  "process_RSS_guard_GB": 6,
+  "minimum_available_RAM_GB": 8,
+  "minimum_free_disk_GB": 10
+}

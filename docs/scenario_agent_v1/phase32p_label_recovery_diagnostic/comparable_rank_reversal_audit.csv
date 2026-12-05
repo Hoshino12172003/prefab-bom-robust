@@ -1,0 +1,7 @@
+menu,policy_p,policy_q,strict_reversal_count,comparable_pairs,reversal_rate,tie_transitions,tau_b,worst_set_change,disjoint_switch,worst_regret_min,worst_regret_max,gap_p,gap_q,near_tie_p,near_tie_q,fixed_budget_overlap,fixed_budget_cost_overlap,same_configuration_type,mixed_vs_single,worst_family_change,diagnostic_status
+"[64, ""1/2"", 7, 0]","[0, 644, 0]","[457, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,[],[],False,False,False,DIAGNOSTIC_ONLY
+"[64, ""1/2"", 7, 0]","[0, 644, 0]","[686, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,[],[],False,False,False,DIAGNOSTIC_ONLY
+"[64, ""1/2"", 7, 0]","[0, 644, 0]","[915, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,"[""17388/19""]","[[""17388/19"", ""[\""1\"", \""27/19\"", \""297/190\""]""]]",False,False,False,DIAGNOSTIC_ONLY
+"[64, ""1/2"", 7, 0]","[457, 0, 0]","[686, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,[],[],True,False,False,DIAGNOSTIC_ONLY
+"[64, ""1/2"", 7, 0]","[457, 0, 0]","[915, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,[],[],True,False,False,DIAGNOSTIC_ONLY
+"[64, ""1/2"", 7, 0]","[686, 0, 0]","[915, 0, 0]",0,2,0.0,0,0.9999999999999999,False,False,0,0,474,474,False,False,[],[],True,False,False,DIAGNOSTIC_ONLY

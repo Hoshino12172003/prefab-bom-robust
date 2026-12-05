@@ -1,0 +1,7 @@
+category,eligible,count,scope,diagnostic_status
+B/C,True,756,Fixed-policy recourse diagnostics only; not automatic Master-aware training,DIAGNOSTIC_ONLY
+D,False,148,Not single-scenario fixed-policy Q,DIAGNOSTIC_ONLY
+E,False,432,Not single-scenario fixed-policy Q,DIAGNOSTIC_ONLY
+A,True,480,"Eligible in existing separate 420+60 recovery, not part of Phase32P counts; preserved in prior diagnostic",DIAGNOSTIC_ONLY
+F,False,,"LP/analytic results inventoried separately, not labels",DIAGNOSTIC_ONLY
+G,False,69,Definitions are not additive labels; supported profiles may also have B/C evidence,DIAGNOSTIC_ONLY

@@ -1,0 +1,8 @@
+{
+  "protocol_id": "oracle-pilot-v11-eef599b1f6e4bdc64cbc001771488552022083c7c1d266cf1d96b71e83b54894",
+  "execution_authorized": false,
+  "authorized_queries": [],
+  "authorizer": null,
+  "authorized_at": null,
+  "reason": "Protocol freeze only. No pilot runner supplied. Future execution requires a separately recorded explicit user authorization for this exact frozen protocol."
+}

@@ -1,0 +1,4 @@
+scope,distinct_rhs,complete_ranking_groups,distinct_policies,unique_policy_candidate_units,pair_comparisons,worst_identity_diversity,worst_tie_set_diversity,mean_pairwise_kendall_tau_b,median_pairwise_kendall_tau_b,max_rank_reversal_rate,mean_rank_reversal_rate,top3_stability,dominant_scenario_frequency,dominant_scenarios,worst_identity_switch_count,risk_family_switch_count
+before_all_complete_groups,38,33,5,12,12,3,2,0.9606565466174178,0.9661826749928129,0.023148148148148147,0.01069036968768861,1.0,0.6060606060606061,"[""DE_ENGINE_61"", ""DE_GEAR_61""]",0,0
+before_same_two_policies_32_and_38_candidates,38,4,2,4,2,1,1,0.8992085797332563,0.8992085797332563,0.019178082191780823,0.017845921829835368,1.0,1.0,"[""E_11""]",0,0
+after_complete_conditional_three_candidates,3,4,2,2,1,1,1,0.9999999999999999,0.9999999999999999,0.0,0.0,1.0,1.0,"[""B_RECEIPT_1""]",0,0

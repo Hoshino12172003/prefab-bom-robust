@@ -1,0 +1,5 @@
+subgroup,policy_pairs,pairs_with_strict_reversal,strict_reversal_count,comparable_pair_count,tie_to_strict,strict_to_tie,worst_set_changes,disjoint_switches,family_switch_frequency,mean_tau_b,mean_worst_jaccard,diagnostic_status
+SAME_BUDGET,30,3,3,60,0,6,3,3,0.1,0.8816496580927725,0.9,DIAGNOSTIC_ONLY
+SAME_CONFIGURATION_DIFFERENT_BUDGET,40,4,4,81,6,0,4,4,0.1,0.8945705769029125,0.9,DIAGNOSTIC_ONLY
+MIXED_VS_SINGLE,75,5,5,150,7,3,5,5,0.06666666666666667,0.9210997720618483,0.9333333333333333,DIAGNOSTIC_ONLY
+ALL_190,190,19,19,381,27,9,19,19,0.1,0.8843698515264862,0.9,DIAGNOSTIC_ONLY
