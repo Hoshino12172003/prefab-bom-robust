@@ -8,3 +8,16 @@ src/prefab_v25/** -text
 src/prefab_v3/** -text
 docs/v3* -text
 artifacts/v3_phase32d4_20261112_191057/gamma1_de/full.mps.gz filter=lfs diff=lfs merge=lfs -text
+
+# Byte-preserving public research archive, 2026-12-05
+/scripts/capture_winerror5_repair_baseline.py -text
+/scripts/execute_authorized_remaining37.py -text
+/scripts/finalize_complete37_research.py -text
+/scripts/probe_oracle_logfile_paths.py -text
+/scripts/resume_repaired_pilot_after_monitor_exit.py -text
+/scripts/resume_repaired_pilot_remaining.py -text
+/scripts/review_oracle_infrastructure_repair.py -text
+/scripts/review_winerror5_repair.py -text
+/scripts/run_repaired_pilot_first_three.py -text
+/scripts/summarize_repaired_first_three.py -text
+/archives/20261205/legacy_and_shared/** -text

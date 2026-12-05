@@ -1,0 +1,19 @@
+{
+  "module": "legacy_and_shared",
+  "source_branch": "v2.5-phase1-numerical-certification",
+  "source_HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "base": "origin/codex/model-and-audit-history",
+  "branch": "codex/archive-legacy-20261205",
+  "files_archived": 18,
+  "source_bytes": 161428,
+  "public_bytes": 161011,
+  "redacted_or_filtered_copies": 4,
+  "omitted_or_already_public": 3728,
+  "payload_zip_count": 1,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "execution_authorized": false,
+  "public_hash_verification": "PASS",
+  "archive_storage_bytes": 39242
+}
