@@ -1,0 +1,174 @@
+{
+  "id": "N4_variable_symmetry",
+  "scope": "SYNTHETIC_VERIFICATION_ONLY",
+  "physical_model": "One source kit can be acquired for cost1 under budget1 and converted by either of two physically identical PRE routes (capacity1) to the same complete-order component. Unconverted C may remain but has no POST assembly route. No distinct timing, resource or outcome between the labelled converted routes. Synthetic symmetry diagnostic only.",
+  "all_feasible_policies": [
+    {
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "C-only",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 1,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "Q_star": [
+    1,
+    1
+  ],
+  "V_star": 1,
+  "C_star": 1,
+  "M0_face": [
+    {
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "exact_M3": [
+    {
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "unconstrained_minimax_regret": [
+    {
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "pareto_front": [
+    {
+      "policy": "idle",
+      "Q": [
+        0,
+        0
+      ],
+      "cost": 0,
+      "V": 0,
+      "R": 1
+    },
+    {
+      "policy": "identical_route_1",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    },
+    {
+      "policy": "identical_route_2",
+      "Q": [
+        1,
+        1
+      ],
+      "cost": 1,
+      "V": 1,
+      "R": 0
+    }
+  ],
+  "relaxed_M3_grid": [
+    {
+      "delta": 0,
+      "epsilon": 0,
+      "min_regret": 0,
+      "policies": [
+        "identical_route_1",
+        "identical_route_2"
+      ]
+    },
+    {
+      "delta": 1,
+      "epsilon": 0,
+      "min_regret": 0,
+      "policies": [
+        "identical_route_1",
+        "identical_route_2"
+      ]
+    }
+  ],
+  "hindsight_domain": "rechoose PRE under the SAME budget, quota, demand and risk-specific feasible recourse; all examples complete recourse",
+  "Gurobi_initializations": 0,
+  "optimize_calls": 0
+}

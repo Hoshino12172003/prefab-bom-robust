@@ -1,0 +1,54 @@
+[
+  {
+    "id": "FORD_THESIS",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/151487/ecesanci_1.pdf?isAllowed=y&sequence=1",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 404: Not Found",
+    "valid_original": false
+  },
+  {
+    "id": "FORD22_MAIN",
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2021.1975058",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 403: Forbidden",
+    "valid_original": false
+  },
+  {
+    "id": "CIE24_SSRN",
+    "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7a74bffd-15e9-4192-a558-318bc4e0176e-MECA.pdf?abstractid=4516180&mirid=1",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 403: Forbidden",
+    "valid_original": false
+  },
+  {
+    "id": "DECROIX13",
+    "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mnsc.1120.1660",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 403: Forbidden",
+    "valid_original": false
+  },
+  {
+    "id": "PROBUST19",
+    "url": "https://www.mdpi.com/2071-1050/11/21/5928",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 403: Forbidden",
+    "valid_original": false
+  },
+  {
+    "id": "IFAC22",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2405896322019061/pdfft",
+    "status": "ACCESS_FAILED",
+    "error": "HTTP Error 403: Forbidden",
+    "valid_original": false
+  },
+  {
+    "id": "TOYOTA_SPRING24",
+    "url": "https://global.toyota/pages/news/images/2023/11/financial_results/20231101_financial_results_01_en.pdf",
+    "status": 200,
+    "redirect": "https://global.toyota/pages/news/images/2023/11/financial_results/20231101_financial_results_01_en.pdf",
+    "valid_original": true,
+    "path": "docs/b1_r_second_round_closure/evidence/literature/TOYOTA_SPRING24.pdf",
+    "sha256": "61c04198cac6a03500281a749b4d2e6253a5a0e0505906fe53f3fc006b0abac9",
+    "bytes": 186826
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "remote_refs": [
+    "origin",
+    "origin/codex/model-and-audit-history",
+    "origin/codex/scenario-v1-data",
+    "origin/codex/scenario-v1-formal-results",
+    "origin/codex/scenario-v1-policy-cv",
+    "origin/codex/v31-gate1-gate2b-certification",
+    "origin/codex/v31-gate1-gate2b-numerical",
+    "origin/codex/v32-gate2c-joint-preparedness",
+    "origin/codex/v321-gate2c-certification-rules",
+    "origin/codex/v321-gate3-direct-de",
+    "origin/codex/v321-gate35-risk-effectiveness",
+    "origin/codex/v33-formal-risk-protocol-freeze",
+    "origin/codex/v33-gate4-mechanism-comparison",
+    "origin/codex/v33-gate4-scenario-dominance",
+    "origin/codex/v33-gate4-valid-bound-ccg",
+    "origin/codex/v33-gate4a-baseline-completion",
+    "origin/codex/v33-gate4a-plain-ccg",
+    "origin/codex/v33-recovery-objective-gate36"
+  ],
+  "default_ref": "origin/codex/model-and-audit-history",
+  "default_sha": "e325c357630a1d810c078b248a06fddd4e60dfec",
+  "source_HEAD": "02143f46cab6e6a173a0f495e21b20d21311096f",
+  "source_branch": "v2.5-phase1-numerical-certification",
+  "files": 30498,
+  "bytes": 5690475041,
+  "statuses": {
+    "REMOTE_PATH_DIFFERS": 3731,
+    "NOT_ON_REMOTE": 13208,
+    "DEFAULT_BRANCH_IDENTICAL": 13431,
+    "OTHER_REMOTE_BRANCH_IDENTICAL": 128
+  },
+  "missing_by_module": {
+    "legacy_and_shared": 3746,
+    "b1": 1588,
+    "scenario_agent": 2339,
+    "b0": 9266
+  },
+  "excluded_runtime_files": [
+    "experiments/scenario_agent_v1/oracle_pilot_v11_repaired/attempts/64852ee8ae0afe43/001-dacbdbff05ed45c4926e2a98287d1181/.62771c5cdf584197.tmp"
+  ]
+}

@@ -1,0 +1,8 @@
+﻿contribution_id,candidate,classification,closest_paper_formula_theorem,mathematical_difference,new_mathematical_property,management_insight,evidence_strength,missing_proof_or_scope,recommendation,novelty_gate
+C1,BTO风险前库存准备模型,APPLICATION_EXTENSION,Q21 Eq1–17/原重构；POM21 Table1,显式有限事件形成与BTO订单资格，不等于确定性模型第一次鲁棒化,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,只在经认证BTO域适用，真实案例尚未赋值,保留为建模贡献，避免首次声称,NOVELTY_UNKNOWN
+C2,正常生产与准备资源竞争,NOT_SUPPORTED,POM21 A5；冻结schema PRE资源域,当前PRE专用/净配额，未内生联排正常准备活动,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,不能将POST正常计划或容量上界称完整PRE竞争,删除当前强贡献表述；仅报告已分配配额约束,NO_INDEPENDENT_NOVELTY_CLAIM
+C3,共享组件灵活性与事前承诺,STRUCTURAL_EXTENSION,COMMON04 §2 Eq1–5、Properties1–6；MA02主文未知,有限风险后转换与形成资格可导致条件性承诺冲突,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,固定用途着色/互补投入等价需证明；原案例底层共享未观察到,作为路线B候选，通用性价值本身降为已知,NOVELTY_UNKNOWN
+C4,BOM资源齐套及瓶颈,DIRECT_COROLLARY,DeCroix13主文未知；原T2；POM21 Theorems3–4,整数齐套/可达性可有专门界，但普通守恒不是新割,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,需独立证明LP加强或服务界严格改善及适用域,与C3/C5机制合并，区分已知界,NO_INDEPENDENT_NOVELTY_CLAIM
+C5,库存形态风险关键性迁移,NOVELTY_UNKNOWN,原T3；DeCroix13未知；POM21风险防护范围,已存精确Q可支持条件性翻转/遮蔽/截断,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,未建立一般充分条件原创性；不把翻转定义作定理,保留研究候选，扩大主文比较前不称首次,NOVELTY_UNKNOWN
+C6,服务损失与后悔分离,KNOWN_RESULT,DELAGE22 Eq12/18、PDF21 Table4；DELAGE24 Eq3,D−Q=(D−Q*)+(Q*−Q)是代数分解,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,服务/后悔排序可不同不构成新定理,降为解释性诊断，合并附录,NO_INDEPENDENT_NOVELTY_CLAIM
+C7,BOM后悔决策方法,NOT_SUPPORTED,DELAGE22 Table4/§7；PROBUST19 Eq32；IFAC22未知,精确M3是词典序面筛选；放松M3是已知ε约束思想,本轮无已证原创通用性质,有限准备/残余工序/齐套瓶颈的条件性取舍，不是已校准企业建议,有界BTO历史认证+本轮有限枚举；相关全文缺口保留,尚无新BOM后悔性质、算法或案例增益,不作核心贡献；允许条件性后续研究,NO_INDEPENDENT_NOVELTY_CLAIM

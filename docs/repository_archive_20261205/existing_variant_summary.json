@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "UNEXPLAINED_LOCAL_VARIANT_REQUIRES_SNAPSHOT": 3,
+    "VERIFIED_LINE_ENDINGS_ONLY": 3658,
+    "VERIFIED_EXISTING_PUBLIC_REDACTION": 69,
+    "VERIFIED_LFS_CONTENT_IDENTITY": 1
+  },
+  "unexplained": [
+    ".gitattributes",
+    ".gitignore",
+    "README.md"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "check": "all_139_unique_families_preserved",
+      "passed": true
+    },
+    {
+      "check": "P0_P1_complete_partition",
+      "passed": true
+    },
+    {
+      "check": "five_independent_source_states",
+      "passed": true
+    },
+    {
+      "check": "55_SHA_not_calibrated_55",
+      "passed": true
+    },
+    {
+      "check": "unknown_costs_not_filled",
+      "passed": true
+    },
+    {
+      "check": "legacy_cost_aliases_not_active_BTO_costs",
+      "passed": true
+    },
+    {
+      "check": "complete_tiny_policy_enumeration",
+      "passed": true
+    },
+    {
+      "check": "independent_shipments_match_all_Q",
+      "passed": true
+    },
+    {
+      "check": "no_posthoc_positive_only_examples",
+      "passed": true
+    },
+    {
+      "check": "all_required_22_top_level_deliveries",
+      "passed": true
+    },
+    {
+      "check": "all_history_matches",
+      "passed": true
+    },
+    {
+      "check": "current_core_matches_frozen_13_file_identity",
+      "passed": true
+    },
+    {
+      "check": "math_spec_matches_frozen_identity",
+      "passed": true
+    },
+    {
+      "check": "three_gates_not_aggregate_pass",
+      "passed": true
+    },
+    {
+      "check": "novelty_not_promoted",
+      "passed": true
+    },
+    {
+      "check": "zero_solver_and_ML_authorization",
+      "passed": true
+    },
+    {
+      "check": "delivery_hashes_match",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "GUROBI_INITIALIZATIONS": 0,
+  "OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0
+}
