@@ -1,0 +1,22 @@
+{
+  "base_commit": "194328c287ac6ca56fb3b07533f7a88d43128b42",
+  "inherited_manifest_entries": 80,
+  "frozen_core_files": 13,
+  "raw_workbook_12_sheets_rows_equal": true,
+  "historical_files_checked": 20884,
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "FROZEN_BTO_CORE_UNCHANGED": true,
+  "P0_FILES_UNCHANGED": true,
+  "PR24_FILES_UNCHANGED": true,
+  "scope_violations": [],
+  "execution_counts": {
+    "NEW_GUROBI_INITIALIZATIONS": 0,
+    "NEW_OPTIMIZE_CALLS": 0,
+    "ML_FITS": 0
+  },
+  "EXECUTION_AUTHORIZED": false,
+  "cut_certificates": 3,
+  "numeric_mapping_records": 7813,
+  "independent_families": 39,
+  "verification": "READ_ONLY_INPUTS_STATIC_CERTIFICATES_NOT_FORMAL_EXPERIMENT"
+}
