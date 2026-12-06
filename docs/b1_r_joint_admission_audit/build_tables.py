@@ -33,10 +33,17 @@ def literature():
       'JAOUI26':('Publisher403; DOI/title/author/HAL searches no accessible main; DBLP202 nonarticle HTML; OpenAlex closed and no repository','https://www.sciencedirect.com/science/article/pii/S0377221725007258'),
     }
     out=[];search=[]
+    queries={
+      'DECROIX13':['"10.1287/mnsc.1120.1660" pdf','"Inventory Management for an Assembly System" DeCroix pdf wisconsin','"mnsc.1120.1660" author manuscript','"Inventory Management for an Assembly System Subject to Supply Disruptions" researchgate'],
+      'SAWIK21':['"On the risk-averse selection of resilient multi-tier supply portfolio" pdf','"risk-averse selection" "102267" filetype:pdf','"On the Risk-Averse Selection of Resilient Multi-Tier Supply Portfolio" "full-text"'],
+      'SANCI22':['"10.1080/00207543.2021.1975058" pdf','"Mitigation strategies against supply disruption risk" Sanci repository','"Mitigation strategies" "Sanci" filetype:pdf -site:deepblue.lib.umich.edu'],
+      'DUC24':['"A mathematical model for the integrated problem of production network design and inventory positioning" pdf','"A mathematical model" "inventory positioning" pdf 4516180'],
+      'JAOUI26':['"Multi-cycle production network design under supply uncertainty" pdf','"Multi-cycle production network" Jaoui hal','"Multi-cycle production network design" "pdf" Jaoui Klibi','"Jaoui" "supply uncertainty" repository'],
+    }
     for i,(observed,url) in retrieval.items():
         r=old[i]
         out.append(dict(source_id=i,doi=r['doi'],title=r['title'],access_date='2026-12-06',fulltext_status='BLOCK',main_text_acquired=False,technical_review_complete=False,search_observation=observed,author_or_institution_url=url,publisher_url=r['url'],exact_page_equation_theorem_table='UNKNOWN_FULL_MAIN_TEXT_UNAVAILABLE',research_question='UNKNOWN_FULLTEXT',mathematical_model='UNKNOWN_FULLTEXT',decision_variables='UNKNOWN_FULLTEXT',inventory_BOM='UNKNOWN_FULLTEXT',risk_constraints='UNKNOWN_FULLTEXT',core_theorem='UNKNOWN_FULLTEXT',parameter_construction_experiments='UNKNOWN_FULLTEXT',T12_mathematical_difference='UNKNOWN_FULLTEXT; cannot infer absence from abstract',priority_verdict='NOVELTY_UNKNOWN; inherit P0; no upgrade',access_evidence='evidence/http_access.json; literature_access_evidence.md'))
-        search.append(dict(source_id=i,date='2026-12-06',queries=r['doi']+' pdf; "'+r['title']+'" author manuscript repository; DOI OpenAlex',channels='publisher; author/institution; exact-title web search; OpenAlex locations',outcome=observed,status='BLOCK',exhaustive_search_claim=False))
+        search.append(dict(source_id=i,date='2026-12-06',performed_web_queries=' || '.join(queries[i]),query_log_scope='Selected exact queries performed in this task, not an exhaustive export',OA_lookup='https://api.openalex.org/works/https://doi.org/'+r['doi'],channels='publisher; author/institution; exact-title web search; OpenAlex locations',outcome=observed,status='BLOCK',exhaustive_search_claim=False))
     table('literature_fulltext_originality_review.csv',out);table('evidence/literature_search_log.csv',search)
     comp=rows(P0/'competitor_theorem_comparison.csv')
     for r in comp:r['joint_audit_disposition']='INHERIT_NO_UPGRADE; blocked competitor content remains unknown'
