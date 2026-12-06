@@ -1,0 +1,32 @@
+{
+  "source_file": "D:\\chatgpt\\供给侧BOM\\2020_dataset_OfAutomotiveProductionNetwork.xlsb",
+  "sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "statistics": {
+    "products": 28049,
+    "VIN_orders": 28000,
+    "nonVIN_materials": 49,
+    "nodes": 12,
+    "arcs": 11,
+    "BOM_rows": 87059,
+    "identity_rows": 49,
+    "max_BOM_depth": 2,
+    "shared_bottom_components_between_distinct_subassemblies": 0,
+    "history_rows": 117,
+    "history_disposition": {
+      "ONE_POST_REVEAL_ARRIVAL": 106,
+      "POST_HORIZON": 11
+    },
+    "all_transportation_size_zero": true,
+    "capacity_ranges": [
+      0.0,
+      14700.0
+    ],
+    "Eq17_D60_t65_quantity40_raw_rows": [],
+    "compilation_sha256": "bc31e81937a3aafc4c27b71399e2545569458cc1c947e37a3be6f80f437c01ca"
+  },
+  "raw_snapshot": "evidence/automotive_raw_snapshot.json.gz",
+  "raw_snapshot_sha256": "24646fd12b368c037152d618b830913def7eb6c0c7401f7ec1ba56c4a655263b",
+  "compiled_file": "D:\\chatgpt\\供给侧BOM\\prefab-bom-robust\\docs\\b1_p1_prototype\\automotive_source_compilation.json",
+  "compiled_sha256": "bc31e81937a3aafc4c27b71399e2545569458cc1c947e37a3be6f80f437c01ca",
+  "compiled_rows_matched": true
+}

@@ -1,0 +1,68 @@
+{
+  "identity": "AUTOMOTIVE_BTO_SEMI_EMPIRICAL_CANDIDATE",
+  "scope": "SOURCE_STRUCTURE_PLUS_EXPLICIT_NULLS; NO_NEW_G_TO_DEDICATED_RECIPES",
+  "source": "https://data.mendeley.com/datasets/pr3sdy5vp3/1",
+  "DOI": "10.17632/pr3sdy5vp3.1",
+  "source_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+  "license": "CC BY 4.0",
+  "source_nature": "REAL_BUSINESS_BASED_SIMULATION_COMPLETED",
+  "snapshot": "evidence/automotive_raw_snapshot.json.gz",
+  "snapshot_sha256": "24646fd12b368c037152d618b830913def7eb6c0c7401f7ec1ba56c4a655263b",
+  "statistics": {
+    "products": 28049,
+    "VIN_orders": 28000,
+    "nonVIN_materials": 49,
+    "nodes": 12,
+    "arcs": 11,
+    "BOM_rows": 87059,
+    "identity_rows": 49,
+    "max_BOM_depth": 2,
+    "shared_bottom_components_between_distinct_subassemblies": 0,
+    "history_rows": 117,
+    "history_disposition": {
+      "ONE_POST_REVEAL_ARRIVAL": 106,
+      "POST_HORIZON": 11
+    },
+    "all_transportation_size_zero": true,
+    "capacity_ranges": [
+      0.0,
+      14700.0
+    ],
+    "Eq17_D60_t65_quantity40_raw_rows": [],
+    "compilation_sha256": "bc31e81937a3aafc4c27b71399e2545569458cc1c947e37a3be6f80f437c01ca"
+  },
+  "unresolved_BTO_parameter_assignments": {
+    "order_release": null,
+    "normal_plan": null,
+    "PRE_capacity": null,
+    "shared_storage": null,
+    "procurement_cost": null,
+    "incremental_processing_cost": null,
+    "transport_cost": null,
+    "holding_cost": null,
+    "budget": null,
+    "supply_loss": null,
+    "processing_loss": null,
+    "transport_loss": null,
+    "risk_duration": null,
+    "recovery": null
+  },
+  "raw_plan_data_available": {
+    "product_rows": 365,
+    "group_rows": 20,
+    "locator": "snapshot.tables.max_flow_product_per_arc and max_flow_group_per_arc; values preserved"
+  },
+  "source_plan_semantics": {
+    "interpretation": "FIXED_IN_ORIGINAL_PAPER",
+    "location": "Q21 p154 Eq17",
+    "BTO_admission": "CONDITIONAL; full row/aggregation/time mapping required; UPPER is a separate DESIGN sensitivity"
+  },
+  "time_mapping": {
+    "reveal_original": 60,
+    "post_days": "61..74 -> 1..14",
+    "formula": "tau=t-60"
+  },
+  "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+  "readiness": "BLOCK_REAL_BTO_INSTANCE; CANDIDATE_DESIGN_OVERLAYS_ONLY",
+  "execution_authorized": false
+}

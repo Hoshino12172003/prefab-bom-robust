@@ -1,0 +1,6558 @@
+{
+  "identity": "SHARED_BOM_MECHANISM_CANDIDATE",
+  "case_id": "B_MULTILEVEL_2",
+  "readiness": "STATIC_CANDIDATE_ONLY_NO_FORMAL_FREEZE",
+  "theory_gate": "P0 priority unresolved; S-T1.2 only applies to its restricted projection, not these broad-risk instances",
+  "frozen_p0_commit": "70691e290ba75e713c73567899843f57d62a65b4",
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "B_MULTILEVEL_2",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 3,
+    "H": 6,
+    "budget": "129/8",
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Explicit DESIGN graph; no transfer into automotive raw BOM",
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "item and abstract conserved load unit"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "batch/day; source item/day"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "normalized G purchase unit"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "dimensionless capacity fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "complete order"
+      }
+    },
+    "zero_event_order": {
+      "PRE": [
+        "buy_G",
+        "buy_L",
+        "buy_XA",
+        "buy_XB"
+      ],
+      "POST": [
+        "assemble_A",
+        "assemble_B",
+        "future_G"
+      ]
+    },
+    "nodes": [
+      {
+        "id": "U",
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "D",
+        "pre_capacity": 32,
+        "capacity": 32
+      }
+    ],
+    "states": [
+      {
+        "id": "G",
+        "node": "U",
+        "material": "G",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 54,
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "KIT",
+        "node": "D",
+        "material": "KIT",
+        "unit": "item",
+        "volume": 1,
+        "initial": 4,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 4,
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "L",
+        "node": "U",
+        "material": "L",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 24,
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "I",
+        "node": "U",
+        "material": "I",
+        "unit": "item",
+        "volume": 3,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 30,
+        "pre_capacity": 10,
+        "capacity": 10
+      },
+      {
+        "id": "XA",
+        "node": "U",
+        "material": "XA",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 8,
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "A_U",
+        "node": "U",
+        "material": "A",
+        "unit": "item",
+        "volume": 4,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 20,
+        "pre_capacity": 8,
+        "capacity": 8
+      },
+      {
+        "id": "A_D",
+        "node": "D",
+        "material": "A",
+        "unit": "item",
+        "volume": 4,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 20,
+        "pre_capacity": 8,
+        "capacity": 8
+      },
+      {
+        "id": "CARA",
+        "node": "D",
+        "material": "CARA",
+        "unit": "item",
+        "volume": 5,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 12,
+        "pre_capacity": 6,
+        "capacity": 6
+      },
+      {
+        "id": "XB",
+        "node": "U",
+        "material": "XB",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 8,
+        "pre_capacity": 32,
+        "capacity": 32
+      },
+      {
+        "id": "B_U",
+        "node": "U",
+        "material": "B",
+        "unit": "item",
+        "volume": 7,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 20,
+        "pre_capacity": 4,
+        "capacity": 4
+      },
+      {
+        "id": "B_D",
+        "node": "D",
+        "material": "B",
+        "unit": "item",
+        "volume": 7,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 20,
+        "pre_capacity": 4,
+        "capacity": 4
+      },
+      {
+        "id": "CARB",
+        "node": "D",
+        "material": "CARB",
+        "unit": "item",
+        "volume": 8,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 12,
+        "pre_capacity": 4,
+        "capacity": 4
+      }
+    ],
+    "activities": [
+      {
+        "id": "buy_G",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "source_G": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 12
+      },
+      {
+        "id": "future_G",
+        "phase": "POST",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "source_G": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "buy_L",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "L": 1
+        },
+        "lead": 0,
+        "cost": "1/2",
+        "pipeline_cost": 0,
+        "resources": {
+          "source_L": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 6
+      },
+      {
+        "id": "intermediate_PRE",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 2,
+          "L": 1
+        },
+        "outputs": {
+          "I": 1
+        },
+        "lead": 1,
+        "cost": "1/4",
+        "pipeline_cost": 0,
+        "resources": {
+          "stage1": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 3
+      },
+      {
+        "id": "intermediate_POST",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 2,
+          "L": 1
+        },
+        "outputs": {
+          "I": 1
+        },
+        "lead": 1,
+        "cost": "1/4",
+        "pipeline_cost": 0,
+        "resources": {
+          "stage1": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 3
+      },
+      {
+        "id": "buy_XA",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "XA": 1
+        },
+        "lead": 0,
+        "cost": "1/4",
+        "pipeline_cost": 0,
+        "resources": {
+          "source_XA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_A",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "I": 1,
+          "XA": 1
+        },
+        "outputs": {
+          "A_U": 1
+        },
+        "lead": 1,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_ship_A",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "A_U": 1
+        },
+        "outputs": {
+          "A_D": 1
+        },
+        "lead": 1,
+        "cost": "1/2",
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_A",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "I": 1,
+          "XA": 1
+        },
+        "outputs": {
+          "A_U": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "process_A": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_ship_A",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "A_U": 1
+        },
+        "outputs": {
+          "A_D": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "assemble_A",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A_D": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARA": 1
+        },
+        "lead": 0,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "kit_finish": {
+            "0": 1
+          }
+        },
+        "order": "A",
+        "max_batch": 2
+      },
+      {
+        "id": "buy_XB",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "XB": 1
+        },
+        "lead": 0,
+        "cost": "1/4",
+        "pipeline_cost": 0,
+        "resources": {
+          "source_XB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_B",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "I": 2,
+          "XB": 1
+        },
+        "outputs": {
+          "B_U": 1
+        },
+        "lead": 1,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_ship_B",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "B_U": 1
+        },
+        "outputs": {
+          "B_D": 1
+        },
+        "lead": 1,
+        "cost": "1/2",
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_B",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "I": 2,
+          "XB": 1
+        },
+        "outputs": {
+          "B_U": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "process_B": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_ship_B",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "B_U": 1
+        },
+        "outputs": {
+          "B_D": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "assemble_B",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B_D": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARB": 1
+        },
+        "lead": 0,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "kit_finish": {
+            "0": 1
+          }
+        },
+        "order": "B",
+        "max_batch": 2
+      }
+    ],
+    "orders": [
+      {
+        "id": "A",
+        "state": "CARA",
+        "demand": 2,
+        "release": 1,
+        "due": 6,
+        "weight": 1
+      },
+      {
+        "id": "B",
+        "state": "CARB",
+        "demand": 2,
+        "release": 1,
+        "due": 6,
+        "weight": 1
+      }
+    ],
+    "resources": [
+      {
+        "id": "source_G",
+        "unit": "material-item/day",
+        "interface": "S",
+        "pre": {
+          "-3": 12,
+          "-2": 12,
+          "-1": 12,
+          "0": 12
+        },
+        "total_pre": 12,
+        "post": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "prepare",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-3": 2,
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "ship",
+        "unit": "batch/day",
+        "interface": "D",
+        "pre": {
+          "-3": 2,
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "kit_finish",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-3": 0,
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "source_L",
+        "unit": "material-item/day",
+        "interface": "S",
+        "pre": {
+          "-3": 6,
+          "-2": 6,
+          "-1": 6,
+          "0": 6
+        },
+        "total_pre": 6,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "stage1",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-3": 3,
+          "-2": 3,
+          "-1": 3,
+          "0": 3
+        },
+        "total_pre": 3,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "source_XA",
+        "unit": "material-item/day",
+        "interface": "S",
+        "pre": {
+          "-3": 2,
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "process_A",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-3": 0,
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "source_XB",
+        "unit": "material-item/day",
+        "interface": "S",
+        "pre": {
+          "-3": 2,
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      },
+      {
+        "id": "process_B",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-3": 0,
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0
+        }
+      }
+    ],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "NR",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d6_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d6_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_A",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_B",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "JOINT",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_L": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "stage1": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          },
+          "source_XB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ]
+  },
+  "conserved_atoms": {
+    "G": {
+      "G": 1
+    },
+    "KIT": {
+      "KIT": 1
+    },
+    "L": {
+      "L": 1
+    },
+    "I": {
+      "G": 2,
+      "L": 1
+    },
+    "XA": {
+      "XA": 1
+    },
+    "A_U": {
+      "G": 2,
+      "L": 1,
+      "XA": 1
+    },
+    "A_D": {
+      "G": 2,
+      "L": 1,
+      "XA": 1
+    },
+    "CARA": {
+      "G": 2,
+      "L": 1,
+      "XA": 1,
+      "KIT": 1
+    },
+    "XB": {
+      "XB": 1
+    },
+    "B_U": {
+      "G": 4,
+      "L": 2,
+      "XB": 1
+    },
+    "B_D": {
+      "G": 4,
+      "L": 2,
+      "XB": 1
+    },
+    "CARB": {
+      "G": 4,
+      "L": 2,
+      "XB": 1,
+      "KIT": 1
+    }
+  },
+  "economic_reference": {
+    "purchase_counts": {
+      "G": 6,
+      "L": 3,
+      "XA": 1,
+      "XB": 1
+    },
+    "pre_reference_batches": [
+      [
+        "intermediate_PRE",
+        1
+      ],
+      [
+        "pre_A",
+        1
+      ],
+      [
+        "intermediate_PRE",
+        2
+      ],
+      [
+        "pre_B",
+        1
+      ],
+      [
+        "buy_G",
+        6
+      ],
+      [
+        "buy_L",
+        3
+      ],
+      [
+        "buy_XA",
+        1
+      ],
+      [
+        "buy_XB",
+        1
+      ]
+    ],
+    "B_ref": "43/4",
+    "beta": "3/2",
+    "budget_formula": "B=(3/2)*B_ref; B_ref is actual input acquisition plus incremental PRE activity costs",
+    "valuation": "NO_TERMINAL_VALUE; normal initial KIT is disclosed and excluded from PRE acquisition budget"
+  },
+  "risk_design": [
+    {
+      "id": "SUPPLY_loss0_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d6_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d6_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d6_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d6_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d6_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d6_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d6_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d6_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d6_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d6_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d6_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d6_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d6_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d6_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d6_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d6_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d6_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d6_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 6,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    }
+  ],
+  "theory_projection": {
+    "status": "SEPARATE_CANDIDATE_CONTROLS_NOT_ACTIVE_BASE",
+    "required_controls": [
+      "two products and unit conversion",
+      "zero downstream preposition",
+      "future source=0",
+      "holding/pipeline=0",
+      "two mutually exclusive routes only",
+      "symmetric demand/H",
+      "transport and kit cuts per P0"
+    ]
+  },
+  "execution_authorized": false
+}

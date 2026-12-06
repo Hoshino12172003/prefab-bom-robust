@@ -1,0 +1,35 @@
+{
+  "stats": {
+    "products": 28049,
+    "VIN_orders": 28000,
+    "nonVIN_materials": 49,
+    "nodes": 12,
+    "arcs": 11,
+    "BOM_rows": 87059,
+    "identity_rows": 49,
+    "max_BOM_depth": 2,
+    "shared_bottom_components_between_distinct_subassemblies": 0,
+    "history_rows": 117,
+    "history_disposition": {
+      "ONE_POST_REVEAL_ARRIVAL": 106,
+      "POST_HORIZON": 11
+    },
+    "all_transportation_size_zero": true,
+    "capacity_ranges": [
+      0.0,
+      14700.0
+    ],
+    "Eq17_D60_t65_quantity40_raw_rows": [],
+    "compilation_sha256": "bc31e81937a3aafc4c27b71399e2545569458cc1c947e37a3be6f80f437c01ca"
+  },
+  "inherited_P0_families": 114,
+  "inherited_status_counts": {
+    "PASS_SOURCE": 42,
+    "CONDITIONAL": 32,
+    "BLOCK": 37,
+    "PASS_DERIVATION": 3
+  },
+  "prior_P0_results_changed": false,
+  "source_coverage_definition": "identified source families / inherited 114; not empirical calibration",
+  "actual_enterprise_numeric_calibration_coverage": null
+}

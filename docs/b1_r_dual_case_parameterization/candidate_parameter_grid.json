@@ -1,0 +1,77 @@
+{
+  "status": "PRE_RESULT_CANDIDATE_GRID_NOT_FORMAL_FREEZE",
+  "selection": "NO_OPTIMIZATION_RESULTS_OBSERVED; include zero and no-gain controls",
+  "mechanism_factors": {
+    "W": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "budget_beta": [
+      0,
+      "1/2",
+      1,
+      "3/2",
+      2
+    ],
+    "PRE_quota": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "post_capacity": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "transport": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "kit_stock": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "processing_increment": [
+      0,
+      "1/4",
+      1,
+      2
+    ],
+    "transport_increment": [
+      0,
+      "1/4",
+      "1/2",
+      1
+    ],
+    "holding": [
+      0,
+      "1/100",
+      "1/4"
+    ],
+    "warehouse_multiplier": [
+      "1/2",
+      1,
+      "3/2"
+    ],
+    "BOM_families": [
+      "unit-2",
+      "multilevel-2",
+      "shared-3"
+    ]
+  },
+  "sampling_rule": "DRAFT one-factor and boundary slices around each baseline; do not run full Cartesian grid without joint review",
+  "boundary_slice": "P0 F/J complete0..4; keep all policies/forms including cross-location pure dedicated; no cherry-picking",
+  "risk_grid": "all 54 risk design entries per case; duplicate integer RHS retained and reported, not treated as independent observations",
+  "approval_required": "P0 main texts and case-parameter provenance joint review; no execution authorization"
+}

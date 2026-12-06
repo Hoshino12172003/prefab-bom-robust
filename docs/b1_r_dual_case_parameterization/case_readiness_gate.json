@@ -1,0 +1,66 @@
+{
+  "identity": "B1_R_DUAL_CASE_PARAMETERIZATION_20261206",
+  "base_commit": "70691e290ba75e713c73567899843f57d62a65b4",
+  "branch": "codex/b1-r-dual-case-parameterization-20261206",
+  "AUTOMOTIVE_SOURCE_COVERAGE": {
+    "sheets_verified": 12,
+    "sheets_total": 12,
+    "inherited_P0_families": 114,
+    "PASS_SOURCE": 42,
+    "PASS_DERIVATION": 3,
+    "CONDITIONAL": 32,
+    "BLOCK": 37,
+    "caveat": "Source location coverage is not enterprise observation or economic calibration coverage"
+  },
+  "AUTOMOTIVE_REAL_PARAMETER_COVERAGE": null,
+  "AUTOMOTIVE_REAL_PARAMETER_COVERAGE_REASON": "No qualified empirical-calibration denominator; source is real-business-based and simulation-completed",
+  "AUTOMOTIVE_BLOCK_COUNT": 37,
+  "AUTOMOTIVE_BLOCK_COUNT_UNIT": "inherited P0 definition families; 14 new applicability topics are a separate, overlapping denominator",
+  "PARAMETERIZED_CASE_COMPLETENESS": {
+    "assigned": 3,
+    "required": 3,
+    "missing_numeric_values": 0
+  },
+  "PARAMETERIZED_PARAMETER_TRACEABILITY": {
+    "traced": 7813,
+    "total": 7813,
+    "unit": "instantiated numeric leaves including repeated risk calendars"
+  },
+  "PARAMETERIZED_PHYSICAL_VALIDITY": "PASS_3_STATIC_CASES; NO_OPTIMUM_OR_EMPIRICAL_EFFECT_CLAIM",
+  "LITERATURE_PARAMETER_REVIEW_COUNT": 5,
+  "LITERATURE_REVIEW_COUNT_SCOPE": "5 accessible fulltext parameter-method reviews; not 5 newly acquired competing main texts",
+  "LITERATURE_BLOCK_IDS": [
+    "DECROIX13",
+    "SAWIK21",
+    "SANCI22",
+    "DUC24",
+    "JAOUI26"
+  ],
+  "DIRECT_LITERATURE_NUMERIC_ASSIGNMENTS": 0,
+  "DESIGN_PARAMETER_COUNT": 7696,
+  "DERIVED_PARAMETER_COUNT": 117,
+  "PARAMETER_COUNT_UNIT": "instantiated numeric leaves; D is derived from explicit E assumptions, not observed data",
+  "UNRESOLVED_PARAMETER_COUNT": {
+    "automotive_BTO_assignment_topics": 14,
+    "inherited_P0_BLOCK_families": 37,
+    "parameterized_missing_numeric_leaves": 0
+  },
+  "AUTOMOTIVE_CASE_READINESS": "BLOCK_REAL_BTO_CALIBRATION; COMPLETE_SOURCE_MANIFEST_WITH_NULLS",
+  "MECHANISM_CASE_READINESS": "STATIC_CANDIDATES_READY_FOR_JOINT_REVIEW; NO_FORMAL_FREEZE",
+  "NEXT_FINITE_EXPERIMENT_ADMISSION": "NOT_GRANTED; P0 competing-main-text and case-provenance joint review remains required",
+  "P0_GATE_FILE": "docs/b1_r_p0_classification_literature/p0_readiness_gate.json",
+  "P0_GATE_SHA256": "559000bd118677619d718cd96723e15a654c5440cceaa0f3f44b33d84300f969",
+  "P0_CLASSIFICATION_INHERITED": "Four disjoint forms; cross-location dedicated with g=0 is PURE_DEDICATED",
+  "P0_ORIGINALITY_REASSESSMENT_PERFORMED": false,
+  "P0_FILES_UNCHANGED": true,
+  "FORMAL_PARAMETER_SCHEME_FROZEN": false,
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "FROZEN_BTO_CORE_UNCHANGED": true,
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "EXECUTION_AUTHORIZED": false,
+  "execution_scope": "Only read-only source extraction, candidate generation and static given-schedule checks completed",
+  "draft_PR_required": true,
+  "merge_authorized": false
+}
