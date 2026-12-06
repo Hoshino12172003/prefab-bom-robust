@@ -7,3 +7,4 @@ CE5,F=2或J=2,上述翻转被截断,风险位置不同不保证排序不同,COUN
 CE6,"rB=2,g1",不能转换一辆B,非单位BOM不能照用单位式,COUNTEREXAMPLE,INDEPENDENT_SYNTHETIC_OR_HAND_DERIVATION
 CE7,正常G1、保护G0、A路线/H/F/J/d均1、保护用途额度0,正常G合法转换可交1；若错误限制全部转换为0则交0（手算扩展反例，非主实例）,只有受保护G可被用途配额限制,COUNTEREXAMPLE,INDEPENDENT_SYNTHETIC_OR_HAND_DERIVATION
 CE8,"两投入齐套min(x1,x2)",边际收益可增加,一般次模性失败,COUNTEREXAMPLE,INDEPENDENT_SYNTHETIC_OR_HAND_DERIVATION
+CE9,"g0,a_U1,b_D1; F1,J2,B5,H1",纯专用跨位置政策最坏服务2且成本5；旧single判定漏掉它并仅给1,上下游专用并存不等于原料与专用混合；F1且J2/3/4原严格混合优势失效,COUNTEREXAMPLE,INDEPENDENT_FINITE_ENUMERATION_P0_20261206

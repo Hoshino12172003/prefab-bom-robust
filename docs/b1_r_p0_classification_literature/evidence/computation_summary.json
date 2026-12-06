@@ -1,0 +1,44 @@
+{
+  "endpoint_policies": 51,
+  "budget5_policies": 29,
+  "form_counts": {
+    "ZERO": 1,
+    "PURE_DEDICATED": 14,
+    "PURE_SHARED_RAW": 4,
+    "MIXED_RAW_DEDICATED": 32
+  },
+  "budget5_form_counts": {
+    "ZERO": 1,
+    "PURE_DEDICATED": 11,
+    "PURE_SHARED_RAW": 4,
+    "MIXED_RAW_DEDICATED": 13
+  },
+  "grid_contexts": 1728,
+  "full_grid_policy_contexts": 22608,
+  "transport_kit_pairs": 25,
+  "corrected_mixed_advantage_count": 4,
+  "equal_service_cost_advantage_count": 8,
+  "strict_lexicographic_advantage_count": 12,
+  "strict_pairs": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "omitted_distinct_policies": 4,
+  "t12_cost_checks": 27440,
+  "t12_cut_checks": 14400,
+  "t12_mismatches": 0
+}

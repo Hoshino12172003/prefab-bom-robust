@@ -1,0 +1,69 @@
+{
+  "task": "B1-R P0 classification and literature",
+  "date": "2026-12-06",
+  "base_HEAD": "396e45a94188b3a10954333ec7ae895b4e121810",
+  "branch": "codex/b1-r-p0-classification-literature-20261206",
+  "P0_DELIVERY_STATUS": "COMPLETED_WITH_DOCUMENTED_FULLTEXT_BLOCKS",
+  "CLASSIFICATION_STATUS": "PASS_DISJOINT_EXHAUSTIVE",
+  "CORRECTED_MIXED_ADVANTAGE_COUNT": 4,
+  "MIXED_ADVANTAGE_METRIC": "strict worst-case service gain over all pure forms including cross-location dedicated and zero",
+  "EQUAL_SERVICE_COST_ADVANTAGE_COUNT": 8,
+  "STRICT_LEXICOGRAPHIC_ADVANTAGE_COUNT": 12,
+  "T12_PROOF_STATUS": "VERIFIED_UNCHANGED_CONDITIONAL_PROOF",
+  "FULLTEXT_REVIEW_COUNT": 2,
+  "FULLTEXT_REQUIRED_COUNT": 7,
+  "FULLTEXT_BLOCK_IDS": [
+    "DECROIX13",
+    "SAWIK21",
+    "SANCI22",
+    "DUC24",
+    "JAOUI26"
+  ],
+  "T1_NOVELTY_STATUS": "NOVELTY_UNKNOWN_FOR_EXACT_T12; GENERAL_FLEXIBILITY_KNOWN",
+  "T3_NOVELTY_STATUS": "DIRECT_COROLLARY_NOT_STANDALONE_NOVEL",
+  "INTEGRATED_THEORY_NOVELTY_STATUS": "NOVELTY_UNKNOWN_GENERAL_THEORY_NOT_ESTABLISHED",
+  "RETAINED_CONTRIBUTIONS": [
+    "S-T1.2 conditional structural threshold without priority claim",
+    "S-I1 two-instance optimal-set witness without general causal claim",
+    "corrected classification and complete certificates"
+  ],
+  "DOWNGRADED_CONTRIBUTIONS": [
+    "S-T1.1 supporting lemma",
+    "S-T1.3 quota corollary",
+    "S-T3.1 allocation identity",
+    "S-T3.2 common-cut corollary",
+    "S-I1 from general structural theorem to illustrative application"
+  ],
+  "REJECTED_CONTRIBUTIONS": [
+    "general commonality flexibility as a new discovery",
+    "fixed-policy risk reversal necessarily causes optimal-position switch",
+    "established novel integrated theory for general BOM"
+  ],
+  "NEXT_STAGE_READINESS": "BLOCK_FORMAL_FREEZE_AND_FORMAL_EXECUTION",
+  "READINESS_BLOCKERS": [
+    "Five competitor main texts still unavailable",
+    "Exact theorem priority not resolved",
+    "Case-specific parameter source admission must be jointly reviewed"
+  ],
+  "CANDIDATE_PARAMETER_WORK_ALLOWED": true,
+  "FINAL_PARAMETER_ADMISSION_STATUS": "PENDING_JOINT_P0_AND_DUAL_CASE_SOURCE_REVIEW",
+  "DUAL_CASE_CONFIGS_MODIFIED": false,
+  "THEORY_AND_PARAMETER_HANDOFF": {
+    "classification": "USE_CORRECTED_FOUR_FORMS",
+    "t12": "CONDITIONAL_MATH_VALID; CANDIDATES_ONLY; assumptions in t12_revalidation_report.md",
+    "t3": "SUPPORTING_COROLLARIES_ONLY; do not label novelty confirmed",
+    "i1": "TWO_INSTANCE_WITNESS; no risk-reversal causation",
+    "automotive": "NO_EMPIRICAL_COST_OR_RISK_CALIBRATION_INFERRED_BY_THIS_TASK",
+    "final_freeze": "REQUIRES_JOINT_P0_LITERATURE_AND_CASE_PARAMETER_ADMISSION_REVIEW"
+  },
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "FROZEN_BTO_CORE_UNCHANGED": true,
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "EXECUTION_AUTHORIZED": false,
+  "P0_FINITE_AUDIT_AUTHORIZED": true,
+  "EXECUTION_AUTHORIZED_SCOPE": "False refers to formal optimization/ML experiments; authorized finite P0 arithmetic and unit tests completed",
+  "EXPECTED_PR_STATE": "DRAFT_ONLY_NO_MERGE",
+  "tests_passed": 12
+}

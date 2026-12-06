@@ -1,0 +1,12 @@
+{
+  "forbidden_import_attempts": 0,
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "tests_run": 12,
+  "test_failures": 0,
+  "test_errors": 0,
+  "passed": true,
+  "method": "in-process import audit and Python call profiler; no solver or ML library loaded",
+  "library_loaded": []
+}

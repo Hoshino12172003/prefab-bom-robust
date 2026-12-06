@@ -4357,3 +4357,7 @@ artifacts/v3_phase32d4_20261112_191057/gamma1_de/full.mps.gz filter=lfs diff=lfs
 /archives/20261205/second_round/** -text
 
 /docs/repository_archive_20261205/** -text
+
+# Preserve P0 audit evidence and repaired structural-theory bytes.
+/docs/b1_r_p0_classification_literature/** -text
+/docs/b1_r_structural_theory_development/** -text

@@ -1,0 +1,25 @@
+{
+  "base_HEAD": "396e45a94188b3a10954333ec7ae895b4e121810",
+  "current_branch": "codex/b1-r-p0-classification-literature-20261206",
+  "historical_manifest": "D:\\chatgpt\\供给侧BOM\\prefab-bom-robust\\docs\\b1_p1_prototype\\history_before_sha256.csv",
+  "historical_files": 20884,
+  "historical_mismatches": [],
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "core_code_identity": "aa447dd8718ad9265c78db18426129c7d45bbb075502b2f3820e027dd6faffe0",
+  "core_files": 13,
+  "core_mismatches": [],
+  "math_spec_unchanged": true,
+  "FROZEN_BTO_CORE_UNCHANGED": true,
+  "tracked_changed_paths": [
+    ".gitattributes",
+    "docs/b1_r_structural_theory_development/evidence/mixed_vs_single_complete_boundary.csv",
+    "docs/b1_r_structural_theory_development/research.py",
+    "docs/b1_r_structural_theory_development/sha256_manifest.csv",
+    "docs/b1_r_structural_theory_development/t1_flexibility_commitment_theory.md",
+    "docs/b1_r_structural_theory_development/theorem_counterexample_register.csv"
+  ],
+  "scope_violations": [],
+  "DUAL_CASE_DIRECTORIES_UNCHANGED": true,
+  "PR22_BASE_OBJECT_UNCHANGED": true,
+  "passed": true
+}
