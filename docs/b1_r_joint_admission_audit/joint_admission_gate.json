@@ -1,0 +1,48 @@
+{
+  "identity": "B1_R_JOINT_ADMISSION_AUDIT",
+  "date": "2026-12-06",
+  "base_PR24_HEAD": "194328c287ac6ca56fb3b07533f7a88d43128b42",
+  "inherited_PR23_HEAD": "70691e290ba75e713c73567899843f57d62a65b4",
+  "branch": "codex/b1-r-joint-admission-audit-20261206",
+  "decisions": {
+    "AUTOMOTIVE_EMPIRICAL_READINESS": "BLOCK",
+    "SYNTHETIC_CASE_READINESS": "BLOCK",
+    "PARAMETER_SOURCE_READINESS": "CONDITIONAL_GO",
+    "ORIGINALITY_READINESS": "BLOCK",
+    "PUBLIC_BUDGET_MODEL_READINESS": "BLOCK",
+    "FORMAL_EXPERIMENT_READINESS": "BLOCK"
+  },
+  "decision_evidence": "formal_experiment_admission_matrix.csv",
+  "numeric_leaf_ABCD": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 7813
+  },
+  "independent_semantic_families": 39,
+  "semantic_families_not_statistical_degrees_of_freedom": true,
+  "new_fulltext_competitor_count": 0,
+  "remaining_competitor_BLOCK": [
+    "DECROIX13",
+    "SAWIK21",
+    "SANCI22",
+    "DUC24",
+    "JAOUI26"
+  ],
+  "T12_PROOF_STATUS": "VALID_UNCHANGED_RESTRICTED_CONDITIONS; NOT_APPLICABLE_TO_CURRENT_3_BROAD_BASELINES",
+  "originality_upgrade": false,
+  "P0_gate_sha256": "559000bd118677619d718cd96723e15a654c5440cceaa0f3f44b33d84300f969",
+  "PR24_gate_sha256": "4f799b31c5cee8814f7cd9161732c9844bd93b52a54b3d609b5ab941c4b14ccb",
+  "HISTORICAL_FILES_UNCHANGED": true,
+  "FROZEN_BTO_CORE_UNCHANGED": true,
+  "PR23_FILES_UNCHANGED": true,
+  "PR24_FILES_UNCHANGED": true,
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0,
+  "FORMAL_EXPERIMENTS_RUN": 0,
+  "FINAL_SCHEME_FROZEN": false,
+  "EXECUTION_AUTHORIZED": false,
+  "merge_authorized": false,
+  "interpretation": "CONDITIONAL_GO is scope-bounded evidence admissibility, never permission to execute. Task completion does not authorise next stage."
+}

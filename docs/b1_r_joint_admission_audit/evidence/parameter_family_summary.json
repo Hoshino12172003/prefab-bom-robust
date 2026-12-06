@@ -1,0 +1,23 @@
+{
+  "numeric_leaves": 7813,
+  "independent_semantic_families": 39,
+  "grouping": "Cross-case semantic/control families, not distinct numbers, observations or statistical degrees of freedom. Derived/meta/alias rows explicitly separated by role.",
+  "category_counts_in_7813": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 7813
+  },
+  "legacy_D_from_design": 117,
+  "legacy_E": 7696,
+  "scenario_capacity_leaves": 6524,
+  "inherited_114": {
+    "PASS_SOURCE": 42,
+    "CONDITIONAL": 32,
+    "BLOCK": 37,
+    "PASS_DERIVATION": 3
+  },
+  "all_leaf_ids_unique": true,
+  "all_leaf_values_matched": true,
+  "unmapped_leaves": 0
+}

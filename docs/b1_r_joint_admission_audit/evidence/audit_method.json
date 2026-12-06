@@ -1,0 +1,19 @@
+{
+  "reader_axes": {
+    "reading_purpose": "reviewer-assessment",
+    "input_scope": "full-paper for acquired source sections; missing competitor main texts remain BLOCK",
+    "paper_type": "algorithmic",
+    "extraction_focus": ["equations", "related-work"],
+    "output_depth": "deep"
+  },
+  "experiment_axes": {
+    "task_type": "optimization",
+    "evidence_type": ["real-world", "reproducibility"],
+    "failure_mode": ["no-condition-test", "overclaimed-results"],
+    "stage": "audit"
+  },
+  "mathematical_checks": "Conservation, parameter identities, risk calendars, transport cut and existing given schedule only; no optimum policy search",
+  "source_identity": "Read entire PR24 CSV registers and JSON candidates; independently re-read all 12 original workbook sheets; inherited P0 conclusions remain bounded",
+  "parameter_taxonomy": "Task3 A observation / B source numeric or supported interval / C derived from real data / D synthetic design including synthetic derivation; never use old PR24 letter categories as if equivalent",
+  "authorization": "Audit completion never authorizes formal optimization or ML execution"
+}
