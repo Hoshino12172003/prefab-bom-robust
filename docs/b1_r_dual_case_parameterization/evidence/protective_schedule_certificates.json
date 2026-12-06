@@ -1,0 +1,213 @@
+[
+  {
+    "case_id": "B_UNIT_2",
+    "certificate": "GIVEN_FEASIBLE_PROTECTIVE_SCHEDULE_NOT_OPTIMIZED",
+    "PRE_cost": "5",
+    "budget": 6,
+    "complete_orders_delivered": 2,
+    "per_order": {
+      "A": 1,
+      "B": 1
+    },
+    "all_declared_scenario_capacities_checked": true,
+    "events": [
+      {
+        "day": -2,
+        "activity": "buy_G",
+        "batches": 2,
+        "arrival": -2
+      },
+      {
+        "day": -2,
+        "activity": "pre_A",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -2,
+        "activity": "pre_B",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_A",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_B",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": 1,
+        "activity": "assemble_A",
+        "batches": 1,
+        "arrival": 1
+      },
+      {
+        "day": 1,
+        "activity": "assemble_B",
+        "batches": 1,
+        "arrival": 1
+      }
+    ]
+  },
+  {
+    "case_id": "B_MULTILEVEL_2",
+    "certificate": "GIVEN_FEASIBLE_PROTECTIVE_SCHEDULE_NOT_OPTIMIZED",
+    "PRE_cost": "47/4",
+    "budget": "129/8",
+    "complete_orders_delivered": 2,
+    "per_order": {
+      "A": 1,
+      "B": 1
+    },
+    "all_declared_scenario_capacities_checked": true,
+    "events": [
+      {
+        "day": -3,
+        "activity": "buy_G",
+        "batches": 6,
+        "arrival": -3
+      },
+      {
+        "day": -3,
+        "activity": "buy_L",
+        "batches": 3,
+        "arrival": -3
+      },
+      {
+        "day": -3,
+        "activity": "buy_XA",
+        "batches": 1,
+        "arrival": -3
+      },
+      {
+        "day": -3,
+        "activity": "buy_XB",
+        "batches": 1,
+        "arrival": -3
+      },
+      {
+        "day": -3,
+        "activity": "intermediate_PRE",
+        "batches": 3,
+        "arrival": -2
+      },
+      {
+        "day": -2,
+        "activity": "pre_A",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -2,
+        "activity": "pre_B",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_A",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_B",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": 1,
+        "activity": "assemble_A",
+        "batches": 1,
+        "arrival": 1
+      },
+      {
+        "day": 1,
+        "activity": "assemble_B",
+        "batches": 1,
+        "arrival": 1
+      }
+    ]
+  },
+  {
+    "case_id": "B_SHARED_3",
+    "certificate": "GIVEN_FEASIBLE_PROTECTIVE_SCHEDULE_NOT_OPTIMIZED",
+    "PRE_cost": "21/2",
+    "budget": "27/2",
+    "complete_orders_delivered": 3,
+    "per_order": {
+      "A": 1,
+      "B": 1,
+      "C": 1
+    },
+    "all_declared_scenario_capacities_checked": true,
+    "events": [
+      {
+        "day": -2,
+        "activity": "buy_G",
+        "batches": 6,
+        "arrival": -2
+      },
+      {
+        "day": -2,
+        "activity": "pre_A",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -2,
+        "activity": "pre_B",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -2,
+        "activity": "pre_C",
+        "batches": 1,
+        "arrival": -1
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_A",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_B",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": -1,
+        "activity": "pre_ship_C",
+        "batches": 1,
+        "arrival": 0
+      },
+      {
+        "day": 1,
+        "activity": "assemble_A",
+        "batches": 1,
+        "arrival": 1
+      },
+      {
+        "day": 1,
+        "activity": "assemble_B",
+        "batches": 1,
+        "arrival": 1
+      },
+      {
+        "day": 2,
+        "activity": "assemble_C",
+        "batches": 1,
+        "arrival": 2
+      }
+    ]
+  }
+]

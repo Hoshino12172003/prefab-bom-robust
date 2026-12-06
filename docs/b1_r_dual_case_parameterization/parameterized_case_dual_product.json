@@ -1,0 +1,3652 @@
+{
+  "identity": "SHARED_BOM_MECHANISM_CANDIDATE",
+  "case_id": "B_UNIT_2",
+  "readiness": "STATIC_CANDIDATE_ONLY_NO_FORMAL_FREEZE",
+  "theory_gate": "P0 priority unresolved; S-T1.2 only applies to its restricted projection, not these broad-risk instances",
+  "frozen_p0_commit": "70691e290ba75e713c73567899843f57d62a65b4",
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "B_UNIT_2",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 2,
+    "H": 4,
+    "budget": 6,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Explicit DESIGN graph; no transfer into automotive raw BOM",
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "item and abstract conserved load unit"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "batch/day; source item/day"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "normalized G purchase unit"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "dimensionless capacity fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "dual-case/generate.py; explicit DESIGN or derived from DESIGN",
+        "unit": "complete order"
+      }
+    },
+    "zero_event_order": {
+      "PRE": [
+        "buy_G"
+      ],
+      "POST": [
+        "assemble_A",
+        "assemble_B",
+        "future_G"
+      ]
+    },
+    "nodes": [
+      {
+        "id": "U",
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "D",
+        "pre_capacity": 12,
+        "capacity": 12
+      }
+    ],
+    "states": [
+      {
+        "id": "G",
+        "node": "U",
+        "material": "G",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 16,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "KIT",
+        "node": "D",
+        "material": "KIT",
+        "unit": "item",
+        "volume": 1,
+        "initial": 4,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 4,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "A_U",
+        "node": "U",
+        "material": "A",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 14,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "A_D",
+        "node": "D",
+        "material": "A",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 14,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "CARA",
+        "node": "D",
+        "material": "CARA",
+        "unit": "item",
+        "volume": 2,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 8,
+        "pre_capacity": 6,
+        "capacity": 6
+      },
+      {
+        "id": "B_U",
+        "node": "U",
+        "material": "B",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 14,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "B_D",
+        "node": "D",
+        "material": "B",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 14,
+        "pre_capacity": 12,
+        "capacity": 12
+      },
+      {
+        "id": "CARB",
+        "node": "D",
+        "material": "CARB",
+        "unit": "item",
+        "volume": 2,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": 0,
+        "bound": 8,
+        "pre_capacity": 6,
+        "capacity": 6
+      }
+    ],
+    "activities": [
+      {
+        "id": "buy_G",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "source_G": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "future_G",
+        "phase": "POST",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "source_G": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 1
+      },
+      {
+        "id": "pre_A",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "A_U": 1
+        },
+        "lead": 1,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_ship_A",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "A_U": 1
+        },
+        "outputs": {
+          "A_D": 1
+        },
+        "lead": 1,
+        "cost": "1/2",
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_A",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "A_U": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "process_A": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_ship_A",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "A_U": 1
+        },
+        "outputs": {
+          "A_D": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "assemble_A",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "A_D": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARA": 1
+        },
+        "lead": 0,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "kit_finish": {
+            "0": 1
+          }
+        },
+        "order": "A",
+        "max_batch": 2
+      },
+      {
+        "id": "pre_B",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "B_U": 1
+        },
+        "lead": 1,
+        "cost": 1,
+        "pipeline_cost": 0,
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "pre_ship_B",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "B_U": 1
+        },
+        "outputs": {
+          "B_D": 1
+        },
+        "lead": 1,
+        "cost": "1/2",
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_B",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "B_U": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "process_B": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "post_ship_B",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "B_U": 1
+        },
+        "outputs": {
+          "B_D": 1
+        },
+        "lead": 1,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 2
+      },
+      {
+        "id": "assemble_B",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "B_D": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARB": 1
+        },
+        "lead": 0,
+        "cost": 0,
+        "pipeline_cost": 0,
+        "resources": {
+          "kit_finish": {
+            "0": 1
+          }
+        },
+        "order": "B",
+        "max_batch": 2
+      }
+    ],
+    "orders": [
+      {
+        "id": "A",
+        "state": "CARA",
+        "demand": 2,
+        "release": 1,
+        "due": 4,
+        "weight": 1
+      },
+      {
+        "id": "B",
+        "state": "CARB",
+        "demand": 2,
+        "release": 1,
+        "due": 4,
+        "weight": 1
+      }
+    ],
+    "resources": [
+      {
+        "id": "source_G",
+        "unit": "material-item/day",
+        "interface": "S",
+        "pre": {
+          "-2": 4,
+          "-1": 4,
+          "0": 4
+        },
+        "total_pre": 4,
+        "post": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      {
+        "id": "prepare",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      {
+        "id": "ship",
+        "unit": "batch/day",
+        "interface": "D",
+        "pre": {
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      {
+        "id": "kit_finish",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      {
+        "id": "process_A",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      },
+      {
+        "id": "process_B",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 0,
+          "-1": 0,
+          "0": 0
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        }
+      }
+    ],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "NR",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss0_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_2_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "SUPPLY_loss1_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss0_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_2_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "PRODUCTION_loss1_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss0_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_2_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d1_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d1_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d2_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d2_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d4_STEP",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_loss1_d4_RAMP2",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_A",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_B",
+        "capacity": {
+          "source_G": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_B": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "JOINT",
+        "capacity": {
+          "source_G": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2
+          },
+          "kit_finish": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "process_A": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 2
+          },
+          "process_B": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ]
+  },
+  "conserved_atoms": {
+    "G": {
+      "G": 1
+    },
+    "KIT": {
+      "KIT": 1
+    },
+    "A_U": {
+      "G": 1
+    },
+    "A_D": {
+      "G": 1
+    },
+    "CARA": {
+      "G": 1,
+      "KIT": 1
+    },
+    "B_U": {
+      "G": 1
+    },
+    "B_D": {
+      "G": 1
+    },
+    "CARB": {
+      "G": 1,
+      "KIT": 1
+    }
+  },
+  "economic_reference": {
+    "purchase_counts": {
+      "G": 2
+    },
+    "pre_reference_batches": [
+      [
+        "pre_A",
+        1
+      ],
+      [
+        "pre_B",
+        1
+      ],
+      [
+        "buy_G",
+        2
+      ]
+    ],
+    "B_ref": 4,
+    "beta": "3/2",
+    "budget_formula": "B=(3/2)*B_ref; B_ref is actual input acquisition plus incremental PRE activity costs",
+    "valuation": "NO_TERMINAL_VALUE; normal initial KIT is disclosed and excluded from PRE acquisition budget"
+  },
+  "risk_design": [
+    {
+      "id": "SUPPLY_loss0_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d4_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss0_d4_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d4_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_2_d4_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d1_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d1_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d2_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d2_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d4_STEP",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "SUPPLY_loss1_d4_RAMP2",
+      "kind": "SUPPLY",
+      "resource": "source_G",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d4_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss0_d4_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d4_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_2_d4_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d1_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d1_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d2_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d2_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d4_STEP",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "PRODUCTION_loss1_d4_RAMP2",
+      "kind": "PRODUCTION",
+      "resource": "process_A",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d4_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss0_d4_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 0,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d4_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_2_d4_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": "1/2",
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d1_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d1_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 1,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d2_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d2_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 2,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d4_STEP",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "STEP",
+      "source_type": "E_RESEARCHER_DESIGN"
+    },
+    {
+      "id": "TRANSPORT_loss1_d4_RAMP2",
+      "kind": "TRANSPORT",
+      "resource": "ship",
+      "severity": 1,
+      "duration": 4,
+      "recovery": "RAMP2",
+      "source_type": "E_RESEARCHER_DESIGN"
+    }
+  ],
+  "theory_projection": {
+    "status": "SEPARATE_CANDIDATE_CONTROLS_NOT_ACTIVE_BASE",
+    "required_controls": [
+      "two products and unit conversion",
+      "zero downstream preposition",
+      "future source=0",
+      "holding/pipeline=0",
+      "two mutually exclusive routes only",
+      "symmetric demand/H",
+      "transport and kit cuts per P0"
+    ]
+  },
+  "execution_authorized": false
+}

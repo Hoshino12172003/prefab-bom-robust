@@ -1,0 +1,12 @@
+{
+  "configs": [
+    "parameterized_case_dual_product.json",
+    "parameterized_case_multilevel.json",
+    "parameterized_case_three_product.json"
+  ],
+  "numeric_leaves": 7813,
+  "design_numeric_leaves": 7696,
+  "derived_numeric_leaves": 117,
+  "direct_literature_numeric_assignments": 0,
+  "automotive_numeric_migrations_into_B": 0
+}
