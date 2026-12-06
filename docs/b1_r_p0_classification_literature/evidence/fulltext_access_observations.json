@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "full_main_text_review_count": 2,
+  "full_main_text_ids": [
+    "MA02",
+    "FORD15"
+  ],
+  "blocked_main_text_ids": [
+    "DECROIX13",
+    "SAWIK21",
+    "SANCI22",
+    "DUC24",
+    "JAOUI26"
+  ],
+  "format": "Public author-uploaded full article text read through web; no local PDF/body SHA available; NOT an abstract review",
+  "author_provenance": {
+    "MA02": "Liming Liu; upload 2019-01-08; journal pages523-538; article body through references",
+    "FORD15": "Yehua Wei; upload2015-12-09; journal pages375-390; AppendixA/B and references present"
+  },
+  "limitations": [
+    "Text extraction of mathematical glyphs imperfect; complex equations described by locator rather than falsely transcribed",
+    "Five main texts remain BLOCK; online appendix or dissertation is not substituted for final main text",
+    "No local fulltext checksum fabricated; source PDFs not redistributed in PR"
+  ]
+}

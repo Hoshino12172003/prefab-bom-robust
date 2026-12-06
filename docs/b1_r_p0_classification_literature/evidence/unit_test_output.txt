@@ -1,0 +1,17 @@
+test_all_25_results_and_witnesses (test_classification.ClassificationTests.test_all_25_results_and_witnesses) ... ok
+test_all_endpoint_policies_reconstructed (test_classification.ClassificationTests.test_all_endpoint_policies_reconstructed) ... ok
+test_all_zero_and_all_positive_support_patterns (test_classification.ClassificationTests.test_all_zero_and_all_positive_support_patterns) ... ok
+test_i1_all_optima_switch_and_biased_policy_counterexample (test_classification.ClassificationTests.test_i1_all_optima_switch_and_biased_policy_counterexample) ... ok
+test_omitted_policies_restore_single_form_comparator (test_classification.ClassificationTests.test_omitted_policies_restore_single_form_comparator) ... ok
+test_original_counterexamples_retained (test_classification.ClassificationTests.test_original_counterexamples_retained) ... ok
+test_partition_exhaustive_and_disjoint (test_classification.ClassificationTests.test_partition_exhaustive_and_disjoint) ... ok
+test_t11_adaptive_and_fixed_closed_form (test_classification.ClassificationTests.test_t11_adaptive_and_fixed_closed_form) ... ok
+test_t12_proof_block_unchanged_from_baseline (test_classification.ClassificationTests.test_t12_proof_block_unchanged_from_baseline) ... ok
+test_t13_bom_quota_corollary (test_classification.ClassificationTests.test_t13_bom_quota_corollary) ... ok
+test_t3_formula_and_strict_truncation_boundary (test_classification.ClassificationTests.test_t3_formula_and_strict_truncation_boundary) ... ok
+test_upstream_and_downstream_dedicated_is_pure (test_classification.ClassificationTests.test_upstream_and_downstream_dedicated_is_pure) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.542s
+
+OK

@@ -24,6 +24,14 @@ def q(x,ha,hb,F,J,quota=None,d=2):
             best=max(best,min(J,min(d,u+ta)+min(d,v+tb)))
     return best
 def cost(x,p,t):return sum(x)+p*sum(x[1:])+t*sum(x[3:])
+
+def inventory_form(x):
+    """Classify physical form independently of upstream/downstream location."""
+    raw=x[0]>0;dedicated=sum(x[1:])>0
+    if raw and dedicated:return 'MIXED_RAW_DEDICATED'
+    if raw:return 'PURE_SHARED_RAW'
+    if dedicated:return 'PURE_DEDICATED'
+    return 'ZERO'
 def reachable(x,W):return not (W<1 and sum(x[1:]) or W<2 and sum(x[3:]))
 def values(x,H,F,J):return [q(x,0,H,F,J),q(x,H,0,F,J)]
 def fixed(x,H,F,J):
@@ -98,7 +106,7 @@ def run():
     for F,J in product(range(5),repeat=2):
         pp=[x for x in POLICIES if cost(x,1,1)<=5]
         vv=max(min(values(x,1,F,J)) for x in pp)
-        def single(x):return not sum(x[1:]) or x[0]==0 and x[3:]==(0,0) or x[:3]==(0,0,0)
+        def single(x):return inventory_form(x)!='MIXED_RAW_DEDICATED'
         single_v=max(min(values(x,1,F,J)) for x in pp if single(x))
         mixed.append(dict(F=F,J=J,B=5,H=1,best_all=vv,best_single_form=single_v,strict_gain=vv>single_v,grid_reason='F/J=0..total demand4; B5 derived from S03 v3 threshold, not fitted to formal experiments'))
     table('evidence/mixed_vs_single_complete_boundary.csv',mixed)
