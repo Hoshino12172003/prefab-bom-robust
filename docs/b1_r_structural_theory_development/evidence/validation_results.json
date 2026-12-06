@@ -1,0 +1,146 @@
+{
+  "negative_schema_tests": [
+    {
+      "test": "MTS_rejected",
+      "passed": true
+    },
+    {
+      "test": "missing_budget",
+      "passed": true
+    },
+    {
+      "test": "negative_capacity",
+      "passed": true
+    },
+    {
+      "test": "insufficient_gross_bound",
+      "passed": true
+    },
+    {
+      "test": "free_production",
+      "passed": true
+    },
+    {
+      "test": "transport_changes_material",
+      "passed": true
+    },
+    {
+      "test": "BTO_PRE_assembly",
+      "passed": true
+    },
+    {
+      "test": "missing_resource_calendar",
+      "passed": true
+    },
+    {
+      "test": "terminal_car",
+      "passed": true
+    },
+    {
+      "test": "risk_capacity_increase",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "risk_profiles": 72,
+  "raw_RHS_classes": 72,
+  "integer_resource_classes": 34,
+  "integer_aliases": [
+    [
+      "L1_1_1_1-4_ABRUPT",
+      "L1_1_1_1-2_ABRUPT",
+      "L1_1_1_1_ABRUPT"
+    ],
+    [
+      "L1_1_1_1-4_LINEAR_ONE_DAY",
+      "L1_1_1_1-2_LINEAR_ONE_DAY",
+      "L1_1_1_1_LINEAR_ONE_DAY",
+      "L1_1_2_1-4_ABRUPT",
+      "L1_1_2_1-2_ABRUPT",
+      "L1_1_2_1_ABRUPT"
+    ],
+    [
+      "L1_1_2_1-4_LINEAR_ONE_DAY",
+      "L1_1_2_1-2_LINEAR_ONE_DAY",
+      "L1_1_2_1_LINEAR_ONE_DAY"
+    ],
+    [
+      "L1_2_1_1-4_ABRUPT",
+      "L1_2_1_1-2_ABRUPT",
+      "L1_2_1_1_ABRUPT"
+    ],
+    [
+      "L1_2_1_1-4_LINEAR_ONE_DAY",
+      "L1_2_1_1-2_LINEAR_ONE_DAY",
+      "L1_2_1_1_LINEAR_ONE_DAY",
+      "L1_2_2_1-4_ABRUPT",
+      "L1_2_2_1-2_ABRUPT",
+      "L1_2_2_1_ABRUPT"
+    ],
+    [
+      "L1_2_2_1-4_LINEAR_ONE_DAY",
+      "L1_2_2_1-2_LINEAR_ONE_DAY",
+      "L1_2_2_1_LINEAR_ONE_DAY"
+    ],
+    [
+      "L2_1_1_1-4_ABRUPT",
+      "L2_1_1_1-2_ABRUPT"
+    ],
+    [
+      "L2_1_1_1-4_LINEAR_ONE_DAY",
+      "L2_1_1_1-2_LINEAR_ONE_DAY",
+      "L2_1_2_1-4_ABRUPT",
+      "L2_1_2_1-2_ABRUPT"
+    ],
+    [
+      "L2_1_2_1-4_LINEAR_ONE_DAY",
+      "L2_1_2_1-2_LINEAR_ONE_DAY"
+    ],
+    [
+      "L2_2_1_1-4_ABRUPT",
+      "L2_2_1_1-2_ABRUPT"
+    ],
+    [
+      "L2_2_1_1-4_LINEAR_ONE_DAY",
+      "L2_2_1_1-2_LINEAR_ONE_DAY",
+      "L2_2_2_1-4_ABRUPT",
+      "L2_2_2_1-2_ABRUPT"
+    ],
+    [
+      "L2_2_2_1-4_LINEAR_ONE_DAY",
+      "L2_2_2_1-2_LINEAR_ONE_DAY"
+    ],
+    [
+      "L3_1_1_1-4_ABRUPT",
+      "L3_1_1_1-2_ABRUPT"
+    ],
+    [
+      "L3_1_1_1-4_LINEAR_ONE_DAY",
+      "L3_1_1_1-2_LINEAR_ONE_DAY",
+      "L3_1_2_1-4_ABRUPT",
+      "L3_1_2_1-2_ABRUPT"
+    ],
+    [
+      "L3_1_2_1-4_LINEAR_ONE_DAY",
+      "L3_1_2_1-2_LINEAR_ONE_DAY"
+    ],
+    [
+      "L3_2_1_1-4_ABRUPT",
+      "L3_2_1_1-2_ABRUPT"
+    ],
+    [
+      "L3_2_1_1-4_LINEAR_ONE_DAY",
+      "L3_2_1_1-2_LINEAR_ONE_DAY",
+      "L3_2_2_1-4_ABRUPT",
+      "L3_2_2_1-2_ABRUPT"
+    ],
+    [
+      "L3_2_2_1-4_LINEAR_ONE_DAY",
+      "L3_2_2_1-2_LINEAR_ONE_DAY"
+    ]
+  ],
+  "parameter_and_manifest_checks": true,
+  "new_Gurobi_initializations": 0,
+  "new_optimize_calls": 0,
+  "ML_fits": 0
+}

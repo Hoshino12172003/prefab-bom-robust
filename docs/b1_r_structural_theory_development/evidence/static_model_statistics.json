@@ -1,0 +1,14 @@
+{
+  "parameterized_bom_candidate.json": {
+    "integer_variables": 175,
+    "constraints": 386,
+    "nonzeros": 883,
+    "first_stage_variables": 38
+  },
+  "generalized_bom_candidate.json": {
+    "integer_variables": 1342,
+    "constraints": 2741,
+    "nonzeros": 7769,
+    "first_stage_variables": 53
+  }
+}

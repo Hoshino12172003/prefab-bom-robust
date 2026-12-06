@@ -1,0 +1,7 @@
+﻿parameter,formula,unit,scope,source,status
+W,processing1 + transportation1 => downstream boundary2,day,mechanism only; raw car path20/21/22 separate,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED
+B_ref,2 G purchase + 2 processing =4,normalized kit cost,feasible two-upstream reference; generalized uses A and C,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED
+budget,beta3/2 * B_ref4 =6,normalized kit cost,not enterprise money,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED
+Cpre,2 activity batches dedicated,batch,not real spare normal capacity,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED
+source_bound,4 PRE G; generalized +5 future =>9 physical G; loose schema gross outer box separately,item,no free supply,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED
+cost,purchase*N + processing*k + transport*forward; holding/pipeline baseline0,normalized kit cost,no terminal value double charging,EXPLICIT_DESIGN_OR_PHYSICAL_DERIVATION,DERIVATION_CHECKED

@@ -1,0 +1,10 @@
+﻿factor,levels,unit,basis,scope
+W,"[0, 1, 2]",day,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+H,"[0, 1, 2]",complete-unit equivalent,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+F,"[0, 1, 2]",complete-unit equivalent,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+J,"[0, 1, 2, 4]",complete-unit equivalent,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+B,"[0, 2, 4, 6]",normalized cost,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+p,"[0, 1]",normalized cost,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+t,"[0, 1]",normalized cost,full small integer grid; structural boundaries or zero/equal-reference-cost controls,MAIN_PREDECLARED_1728_GRID
+F/J rank boundary,"0,1,2,3,4",complete-unit equivalent,"0..total demand4; separate full structural boundary check, not favorable-case selection",FIXED_POLICY_RANK_GRID
+positive holding/pipeline,"0,1/4",reference cost/item/day,"independent sensitivity, not industry rate; re-solve time trajectories required",FUTURE_PROTOCOL_ONLY

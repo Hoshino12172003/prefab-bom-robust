@@ -1,0 +1,7 @@
+﻿source_id,location,parameter_method,overlap_and_remaining_difference,fulltext_limit
+COMMON04,pp420–423 §2 Eq1–5 Properties1–6,需求分布/毛利/投入成本定义共同性阈值；不提供本企业费率,共同组件与配套投入的灵活性一般价值已覆盖；不能直接继承本有限形成/运输阈值,TARGETED_EXISTING_FULLTEXT
+POM21,authorPDF9 Table1; PDF17 Eq9–12; PDF24 Figure5; PDF26–27 Theorems3–4,归一化需求μ1；数值β0.2、αu=αd=0.01、hu0.4、hd1、p140为原文研究设定/敏感性,不移植概率、无限正常容量、零lead或制药费用到汽车；仅借鉴量纲归一化与阈值两侧敏感性,TARGETED_EXISTING_FULLTEXT
+Q21,原公开XLSB BOM/arcs/capacity/initial表；原重构Eq1–17,实际读原表，不把70/490示意与294/2058工作簿混成同一实例,原论文主文此轮未新取得；来源版本差异保留,PARTIAL_OR_MISSING
+DECROIX13,publisher abstract only DOI10.1287/mnsc.1120.1660,UNKNOWN，不能推定其参数值,一般装配中断/基库存与归约可能覆盖部分T2/T3解释,PARTIAL_OR_MISSING
+MA02,publisher preview §2–6; DOI10.1016/S0377-2217(01)00314-9,全文参数构造UNKNOWN,共享及延迟差异化已知；lead与配套效应需全文比较,PARTIAL_OR_MISSING
+SAWIK21,publisher snippets; DOI10.1016/j.omega.2020.102267,全文数值UNKNOWN，不把摘要hypothetical映射成具体费率,多层缓解库存和服务风险已研究；具体命题未排除,PARTIAL_OR_MISSING

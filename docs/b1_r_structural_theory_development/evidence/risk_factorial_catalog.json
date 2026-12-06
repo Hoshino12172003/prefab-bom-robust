@@ -1,0 +1,4178 @@
+[
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "3/4",
+          "2": "1",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "3/4",
+          "2": "7/8",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1/2",
+          "2": "1",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1/2",
+          "2": "3/4",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "0",
+          "2": "1",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "0",
+          "2": "1/2",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "3/4",
+          "2": "3/4",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "3/4",
+          "2": "3/4",
+          "3": "7/8",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1/2",
+          "2": "1/2",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1/2",
+          "2": "1/2",
+          "3": "3/4",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_1_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "0",
+          "2": "0",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_1_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "0",
+          "2": "0",
+          "3": "1/2",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "3/4",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "3/4",
+          "3": "7/8",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "1/2",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "1/2",
+          "3": "3/4",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "0",
+          "3": "1",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "0",
+          "3": "1/2",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "3/4",
+          "3": "3/4",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "3/4",
+          "3": "3/4",
+          "4": "7/8",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "1/2",
+          "3": "1/2",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "1/2",
+          "3": "1/2",
+          "4": "3/4",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L1_2_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "0",
+          "3": "0",
+          "4": "1",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L1",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L1_2_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": "1",
+          "2": "0",
+          "3": "0",
+          "4": "1/2",
+          "5": "1"
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "3/2",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "3/2",
+          "2": "7/4",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "1",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "1",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "0",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "0",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "3/2",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "3/2",
+          "2": "3/2",
+          "3": "7/4",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "1",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "1",
+          "2": "1",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_1_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "0",
+          "2": "0",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_1_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "0",
+          "2": "0",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "3/2",
+          "3": "7/4",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "1",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "0",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "0",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "3/2",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "3/2",
+          "3": "3/2",
+          "4": "7/4",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "1",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "1",
+          "3": "1",
+          "4": "3/2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L2_2_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "0",
+          "3": "0",
+          "4": "2",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L2",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L2_2_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processA": {
+          "1": "2",
+          "2": "0",
+          "3": "0",
+          "4": "1",
+          "5": "2"
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "3/2",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "3/2",
+          "2": "7/4",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "1",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "1",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "0",
+          "2": "2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "0",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "3/2",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "3/2",
+          "2": "3/2",
+          "3": "7/4",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "1",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "1",
+          "2": "1",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_1_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "0",
+          "2": "0",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 1,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_1_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "0",
+          "2": "0",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_1_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "3/2",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_1_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "3/2",
+          "3": "7/4",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_1_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "1",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_1_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "1",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_1_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "0",
+          "3": "2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 1,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_1_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "0",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_2_1-4_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "3/2",
+          "3": "3/2",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/4",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_2_1-4_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "3/2",
+          "3": "3/2",
+          "4": "7/4",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_2_1-2_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "1",
+          "3": "1",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1/2",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_2_1-2_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "1",
+          "3": "1",
+          "4": "3/2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "ABRUPT",
+    "scenario": {
+      "id": "L3_2_2_1_ABRUPT",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "0",
+          "3": "0",
+          "4": "2",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  },
+  {
+    "layer": "L3",
+    "onset": 2,
+    "duration": 2,
+    "severity": "1",
+    "recovery": "LINEAR_ONE_DAY",
+    "scenario": {
+      "id": "L3_2_2_1_LINEAR_ONE_DAY",
+      "capacity": {
+        "source": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "prepare": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "ship": {
+          "1": "2",
+          "2": "0",
+          "3": "0",
+          "4": "1",
+          "5": "2"
+        },
+        "processA": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processB": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "processC": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        }
+      },
+      "history_delay": {},
+      "release": {}
+    },
+    "source_type": "EXPERIMENTAL_DESIGN_PRESSURE_TEST",
+    "warning": "integer capacity can alias light/moderate levels; no activation requirement"
+  }
+]
