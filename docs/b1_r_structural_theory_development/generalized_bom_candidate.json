@@ -1,0 +1,1108 @@
+{
+  "identity": "SHARED_BOM_3PRODUCT_CANDIDATE_V1",
+  "scope": "EXPERIMENTAL_DESIGN_NOT_ENTERPRISE",
+  "instance": {
+    "schema_version": "B1-P1-0.1",
+    "id": "MECHANISM_3",
+    "scope": "SYNTHETIC_VERIFICATION_ONLY",
+    "W": 2,
+    "H": 5,
+    "budget": 6,
+    "order_mode": "BTO",
+    "plan_mode": "UPPER",
+    "cost_accounting": "FLOW_INCREMENTAL_NO_TERMINAL_VALUE",
+    "qualification_source": "Synthetic explicit state/activity qualification table",
+    "zero_event_order": {
+      "PRE": [
+        "buy"
+      ],
+      "POST": [
+        "finalA",
+        "finalB",
+        "finalC",
+        "futureBuy"
+      ]
+    },
+    "parameter_evidence": {
+      "time": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "day"
+      },
+      "stock": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "item"
+      },
+      "flow": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "batch"
+      },
+      "resource": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "batch/day or dedicated batch quota"
+      },
+      "cost": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "normalized reference kit cost"
+      },
+      "risk": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "dimensionless cumulative fraction"
+      },
+      "order": {
+        "category": "DESIGN_FACTOR",
+        "source": "SYNTHETIC_VERIFICATION_ONLY:MECHANISM_3",
+        "unit": "complete vehicle"
+      }
+    },
+    "nodes": [
+      {
+        "id": "D",
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "U",
+        "pre_capacity": 13,
+        "capacity": 13
+      }
+    ],
+    "states": [
+      {
+        "id": "G",
+        "node": "U",
+        "material": "G",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 17,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "KIT",
+        "node": "D",
+        "material": "KIT",
+        "unit": "item",
+        "volume": 1,
+        "initial": 4,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 4,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "AU",
+        "node": "U",
+        "material": "A",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "AD",
+        "node": "D",
+        "material": "A",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "CARA",
+        "node": "D",
+        "material": "CARA",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "BU",
+        "node": "U",
+        "material": "B",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "BD",
+        "node": "D",
+        "material": "B",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "CARB",
+        "node": "D",
+        "material": "CARB",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "CU",
+        "node": "U",
+        "material": "C",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "CD",
+        "node": "D",
+        "material": "C",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": true,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 77,
+        "pre_capacity": 13,
+        "capacity": 13
+      },
+      {
+        "id": "CARC",
+        "node": "D",
+        "material": "CARC",
+        "unit": "item",
+        "volume": 1,
+        "initial": 0,
+        "terminal": false,
+        "locked": false,
+        "holding_cost": "0",
+        "bound": 10,
+        "pre_capacity": 13,
+        "capacity": 13
+      }
+    ],
+    "activities": [
+      {
+        "id": "buy",
+        "phase": "PRE",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "preA",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "AU": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "preShipA",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "AU": 1
+        },
+        "outputs": {
+          "AD": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "postA",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "AU": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "processA": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "postShipA",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "AU": 1
+        },
+        "outputs": {
+          "AD": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "finalA",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "AD": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARA": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "A",
+        "max_batch": 2
+      },
+      {
+        "id": "preB",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 2
+        },
+        "outputs": {
+          "BU": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "preShipB",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "BU": 1
+        },
+        "outputs": {
+          "BD": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "postB",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 2
+        },
+        "outputs": {
+          "BU": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "processB": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "postShipB",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "BU": 1
+        },
+        "outputs": {
+          "BD": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "finalB",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "BD": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARB": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "B",
+        "max_batch": 2
+      },
+      {
+        "id": "preC",
+        "phase": "PRE",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "CU": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "prepare": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "preShipC",
+        "phase": "PRE",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "CU": 1
+        },
+        "outputs": {
+          "CD": 1
+        },
+        "lead": 1,
+        "cost": "1",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 4
+      },
+      {
+        "id": "postC",
+        "phase": "POST",
+        "kind": "PRODUCTION",
+        "inputs": {
+          "G": 1
+        },
+        "outputs": {
+          "CU": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "processC": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "postShipC",
+        "phase": "POST",
+        "kind": "TRANSPORT",
+        "inputs": {
+          "CU": 1
+        },
+        "outputs": {
+          "CD": 1
+        },
+        "lead": 1,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "ship": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 13
+      },
+      {
+        "id": "finalC",
+        "phase": "POST",
+        "kind": "ASSEMBLY",
+        "inputs": {
+          "CD": 1,
+          "KIT": 1
+        },
+        "outputs": {
+          "CARC": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {},
+        "order": "C",
+        "max_batch": 2
+      },
+      {
+        "id": "futureBuy",
+        "phase": "POST",
+        "kind": "PURCHASE",
+        "inputs": {},
+        "outputs": {
+          "G": 1
+        },
+        "lead": 0,
+        "cost": "0",
+        "pipeline_cost": "0",
+        "resources": {
+          "source": {
+            "0": 1
+          }
+        },
+        "order": null,
+        "max_batch": 1
+      }
+    ],
+    "orders": [
+      {
+        "id": "A",
+        "state": "CARA",
+        "demand": 2,
+        "release": 1,
+        "due": 5,
+        "weight": 1
+      },
+      {
+        "id": "B",
+        "state": "CARB",
+        "demand": 2,
+        "release": 1,
+        "due": 5,
+        "weight": 1
+      },
+      {
+        "id": "C",
+        "state": "CARC",
+        "demand": 2,
+        "release": 1,
+        "due": 5,
+        "weight": 1
+      }
+    ],
+    "resources": [
+      {
+        "id": "source",
+        "unit": "batch/day",
+        "interface": "S",
+        "pre": {
+          "-2": 4,
+          "-1": 4,
+          "0": 4
+        },
+        "total_pre": 4,
+        "post": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      {
+        "id": "prepare",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      {
+        "id": "ship",
+        "unit": "batch/day",
+        "interface": "D",
+        "pre": {
+          "-2": 2,
+          "-1": 2,
+          "0": 2
+        },
+        "total_pre": 2,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      {
+        "id": "processA",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 1,
+          "-1": 1,
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      {
+        "id": "processB",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 1,
+          "-1": 1,
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      {
+        "id": "processC",
+        "unit": "batch/day",
+        "interface": "P",
+        "pre": {
+          "-2": 1,
+          "-1": 1,
+          "0": 1
+        },
+        "total_pre": 0,
+        "post": {
+          "1": 2,
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2
+        },
+        "past_occupation": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      }
+    ],
+    "plans": [],
+    "history": [],
+    "scenarios": [
+      {
+        "id": "NR",
+        "capacity": {
+          "source": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processA": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_A",
+        "capacity": {
+          "source": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_B",
+        "capacity": {
+          "source": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processA": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processB": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "LOSS_C",
+        "capacity": {
+          "source": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processA": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "TRANSPORT_LOSS",
+        "capacity": {
+          "source": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "processA": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "FUTURE_SUPPLY_LOSS",
+        "capacity": {
+          "source": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processA": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      },
+      {
+        "id": "COMMON_RELEASE_CONTROL_LOSS",
+        "capacity": {
+          "source": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "prepare": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "ship": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "processA": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "processB": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          },
+          "processC": {
+            "1": 2,
+            "2": 2,
+            "3": 2,
+            "4": 2,
+            "5": 2
+          }
+        },
+        "history_delay": {},
+        "release": {}
+      }
+    ]
+  },
+  "readiness": "SCHEMA_PASS_ONLY_NO_GENERAL_CLOSED_FORM_CLAIM",
+  "B_ref": 4,
+  "beta": "3/2",
+  "reference_policy": "one A_U and one C_U (both G coefficient1), total PRE production2",
+  "reference_status": "FEASIBLE; B may remain unprotected"
+}

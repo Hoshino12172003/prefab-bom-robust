@@ -1,0 +1,55 @@
+{
+  "identity": "B1R-STRUCTURAL-20261206-GRID1",
+  "factors": {
+    "W": [
+      0,
+      1,
+      2
+    ],
+    "H": [
+      0,
+      1,
+      2
+    ],
+    "F": [
+      0,
+      1,
+      2
+    ],
+    "J": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "B": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "p": [
+      0,
+      1
+    ],
+    "t": [
+      0,
+      1
+    ]
+  },
+  "demand": [
+    2,
+    2
+  ],
+  "source_quota": 4,
+  "pre_processing_quota": 2,
+  "pre_transport_quota": 2,
+  "selection": "COMPLETE_CARTESIAN_PRODUCT_NO_POSTHOC_FILTER",
+  "policy_coordinates": [
+    "g",
+    "a_U",
+    "b_U",
+    "a_D",
+    "b_D"
+  ]
+}

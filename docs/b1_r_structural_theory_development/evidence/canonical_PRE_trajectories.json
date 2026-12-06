@@ -1,0 +1,2909 @@
+[
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 2,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 2,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      0,
+      2
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 2,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 2,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          1,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 2,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 2,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      0,
+      1,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      0,
+      1,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      0,
+      2,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 2,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          0,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      1,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          1,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": false
+  },
+  {
+    "policy": [
+      2,
+      1,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 1,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 2,
+        "process_A": 2,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 2,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 3,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      3,
+      0,
+      0,
+      0,
+      1
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 1,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 3,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          3,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 1,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 3,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          3,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      3,
+      0,
+      1,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 0,
+        "process_B": 1,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 3,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          3,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 1,
+        "process_A": 1,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 3,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          3,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  },
+  {
+    "policy": [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "day": -2,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": -1,
+        "buy": 0,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 0,
+        "buy": 4,
+        "process_A": 0,
+        "process_B": 0,
+        "ship_A": 0,
+        "ship_B": 0,
+        "stock": [
+          4,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "budget_eligible": true
+  }
+]

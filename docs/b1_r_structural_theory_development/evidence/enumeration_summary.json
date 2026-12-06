@@ -1,0 +1,14 @@
+{
+  "contexts": 1728,
+  "endpoint_policy_domain": 51,
+  "policy_context_checks": 22608,
+  "threshold_checks": 4500,
+  "independent_brute_recourse_checks": 153,
+  "strict_physical_gap_contexts": 432,
+  "strict_reoptimized_gap_contexts": 24,
+  "zero_reoptimized_gap_contexts": 1704,
+  "passed": true,
+  "NEW_GUROBI_INITIALIZATIONS": 0,
+  "NEW_OPTIMIZE_CALLS": 0,
+  "ML_FITS": 0
+}
