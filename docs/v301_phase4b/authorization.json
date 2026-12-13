@@ -1,0 +1,71 @@
+{
+  "baseline": "19f18ef481dc592e6c61f64446846fcd594e639d",
+  "calls": [
+    "3278da71df4d6c44fa49b6e090fa42c5671b6b445382deaaad5e56a8c04acf04",
+    "b66d83ffad845595419459df6ced97c3dbe1b10ce02612fa6d4664a72fadb5c4",
+    "31c09ca99a0e08f5aa3feaaa37c28d4ef4e17a22ec9e9f5276ef19bf1eeeeca7",
+    "7491af036e62412e669efb08c7f6a9194aedad403a11f77ad26f544ea70836b5",
+    "50a94485f9f516043b9c109d4e7af4b788a27e282131ef0aae285f88cb9dc08f",
+    "a816642366227f2974561b9812b14fe1e92935ab958f4bf6da14c884ca9e73eb",
+    "83d6bc5254c65e73b4b2797a12bc53df65ac55f5dbfd3a231143346f7ea47d15",
+    "7dd2d439960ba803f3e37b9011addc6ee7dd3247f22bb84fb503defaf049b606",
+    "61862903438e77685feaea3224972597223e5e5dc50e8b1729ea6418b13ca08d",
+    "0f2b8dfa14238b8e9a5e8e07ab795eef25d2640274cab72bcaf0d5e0f28984e5",
+    "61d51ee8935e98f1adde5a3f0c19c893c08143fd4cfa0cf03385b799f2370716",
+    "10cf73d623a8405de706d5b88bae9c478bdcafaefda137f74727135d48b3e4b6"
+  ],
+  "created": "2026-12-13T08:58:47.201590+00:00",
+  "evidence": {
+    "docs/V3.0.1_direct_exact_validation_protocol.md": "5411be2b3aef6f6ffbe06a249017dc4ac230209f7f4b0831f93a1cc97721e76f",
+    "docs/V3.0.1_procurement_quota_timing_decision.md": "c58d38fbfddb47b54e179cbaaa759ef8913431523cfc338ade91b797d472a0ff",
+    "docs/v301_phase2/G2_UPDATED_CERTIFICATE.md": "794368c9c90dd8bf12aa47c4d2f2ddb121f64ed17505b18233e9d6725be16e55",
+    "docs/v301_phase4a/SHA256SUMS.txt": "0f049ea26bacd7848b4ec19a6f768d19b9666c182798453822fecc6b19aed9c3",
+    "docs/v301_phase4b/review.md": "8a33f2316e92a428ad76082102b66ba0990e56ffb2aaf0a1769a1c107c51a806",
+    "docs/v301_phase4b/tests.txt": "af40590c74920eaff92dc39bb9c93eea5c2a09672027b51b014b6405b87fa13f",
+    "scripts/v301_phase4a.py": "50eb382f3ff3ec3443e704b23485c0ece98373d2ce23ec812ccb0a69ff354292",
+    "scripts/v301_phase4b_results.py": "452e8b0393f00f69ee105632fe98dab25fe6da1f7a282712b27ceec1456c3903",
+    "tests/test_v301_phase4b.py": "9b373cae0e8eb6ed922d8e7b370b232556018e30b5d8ed6dcaf027026ff7deed"
+  },
+  "execution_authorized": true,
+  "expires": "single creation of experiments/results/v301_phase4b; no retry or rollover",
+  "g1": false,
+  "g2": true,
+  "limit": 12,
+  "manifest": "6318fbceeea87aa1955f07346b2d8f12a471bdf55de0b6aba4644022e4b399eb",
+  "profile": {
+    "algorithm": "Direct finite-scenario integer extensive form",
+    "execute_on_timeout": false,
+    "feasibility_tol": {
+      "rational": [
+        1,
+        100000000
+      ]
+    },
+    "int_feas_tol": {
+      "rational": [
+        1,
+        1000000000
+      ]
+    },
+    "mip_gap": 0,
+    "mip_gap_abs": 0,
+    "retry_limit": 0,
+    "seed": 0,
+    "solver_mem_gb": 2,
+    "solver_soft_mem_gb": 1,
+    "solver_version": null,
+    "status": "PROPOSED_NOT_AUTHORIZED",
+    "threads": 1,
+    "time_limit_seconds_per_call": 30,
+    "version_resolution": "requires separate signed execution authorization",
+    "worker_count": 1
+  },
+  "review": "PASS",
+  "runner": "4a6d3d548f4e7c9b48cc60094e8108082e0cca411d48d2f9609a6ffa9bd5b248",
+  "user_request_sha256": "250b9e0fe22a6883747d679eae5a6cfe7eb93a592482ae1d9ab3cd904d44b43b",
+  "version": [
+    13,
+    0,
+    1
+  ]
+}
