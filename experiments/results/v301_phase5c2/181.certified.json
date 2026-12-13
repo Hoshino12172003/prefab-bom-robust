@@ -1,0 +1,53 @@
+{
+  "hashes": {
+    "log": "ff3e36d85ca8c3f6deb132a26bd524fffc08210eaf8a3ce9dea3c7f3c71a8a10",
+    "reserved.json": "d731576e0b8db01fd6b56f2f05bc2b0f048cfd80e2bdf75a5863395e5c425a08",
+    "returned.json": "a20676a7d9964175fafd5ef70ec355507d2a9b3b15ee0e7295c6d881f81da3ef",
+    "sol": "3e0c41fc0b3a7b101ea43ec682604537c8334e32a135e248a144dddbf15a49ee"
+  },
+  "id": "K4-P2-B48-L1",
+  "proof": {
+    "actions": [],
+    "exact_residual": 0,
+    "fees": {
+      "basis": "PRE",
+      "holding": "0",
+      "processing": "0",
+      "purchase": "0",
+      "source": "SYNTHETIC_PRE",
+      "total": "0",
+      "transport": "0"
+    },
+    "hold": 0,
+    "independent_ticks": [
+      0,
+      43,
+      28
+    ],
+    "raw": 0,
+    "replay": [
+      0,
+      48,
+      "0"
+    ],
+    "scale": 1,
+    "scenario_label": "JOINT_TRACE_NOT_EXACT_Q",
+    "scenarios": {
+      "A_OPEN": [
+        0,
+        48,
+        8
+      ],
+      "B_OPEN": [
+        0,
+        48,
+        8
+      ]
+    },
+    "stock": [
+      0,
+      0,
+      0
+    ]
+  }
+}

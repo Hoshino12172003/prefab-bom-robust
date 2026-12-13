@@ -1,0 +1,124 @@
+{
+  "hashes": {
+    "log": "954b14966caae9489e4c2e7b6077624a2c3381ce837e78a036c29fdfabb3ac35",
+    "reserved.json": "ce0f8a4d5aacd3c47ab1dd8dff827874cde57aabbe8a14ef7ebbebd913672478",
+    "returned.json": "c7a86a73b4f7651a67255d0b36eb1ddf7aad2ac364eae92d5a649bae46fb058f",
+    "sol": "4dfa68b88e10c73360f8c5167410c695243ef88ee7c808c6fa1115951a009f2c"
+  },
+  "id": "K3-P1-B28-L2",
+  "proof": {
+    "actions": [
+      [
+        "x",
+        "PRE",
+        -3,
+        "BUY_G",
+        1
+      ],
+      [
+        "x",
+        "PRE",
+        -2,
+        "SHIP_G",
+        1
+      ],
+      [
+        "x",
+        "A_OPEN",
+        0,
+        "MAKE_A",
+        1
+      ],
+      [
+        "x",
+        "A_OPEN",
+        1,
+        "SHIP_A",
+        1
+      ],
+      [
+        "x",
+        "A_OPEN",
+        2,
+        "ASSEMBLE_A",
+        1
+      ],
+      [
+        "y",
+        "A_OPEN",
+        2,
+        "ORDER_A",
+        1
+      ],
+      [
+        "x",
+        "B_OPEN",
+        0,
+        "MAKE_B",
+        1
+      ],
+      [
+        "x",
+        "B_OPEN",
+        1,
+        "SHIP_B",
+        1
+      ],
+      [
+        "x",
+        "B_OPEN",
+        2,
+        "ASSEMBLE_B",
+        1
+      ],
+      [
+        "y",
+        "B_OPEN",
+        2,
+        "ORDER_B",
+        1
+      ]
+    ],
+    "exact_residual": 0,
+    "fees": {
+      "basis": "PRE",
+      "holding": "1/16",
+      "processing": "0",
+      "purchase": "1",
+      "source": "SYNTHETIC_PRE",
+      "total": "21/16",
+      "transport": "1/4"
+    },
+    "hold": 1,
+    "independent_ticks": [
+      1,
+      42,
+      20
+    ],
+    "raw": 42,
+    "replay": [
+      1,
+      42,
+      "21/16"
+    ],
+    "scale": 1,
+    "scenario_label": "JOINT_TRACE_NOT_EXACT_Q",
+    "scenarios": {
+      "A_OPEN": [
+        1,
+        42,
+        7
+      ],
+      "B_OPEN": [
+        1,
+        42,
+        7
+      ]
+    },
+    "stock": [
+      1,
+      0,
+      0
+    ]
+  }
+}
