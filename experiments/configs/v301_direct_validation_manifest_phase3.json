@@ -1,0 +1,543 @@
+{
+  "build_version": [
+    13,
+    0,
+    1
+  ],
+  "calls": [
+    {
+      "call_id": "P3-B_T3_N2_K0-L1",
+      "call_sha256": "335323b2d76485e4e386aa9710469dd140d8daf48dd9a4abf3b9fe115c6961df",
+      "clock": "START",
+      "constraints": 470,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "0dfb16679cd093c899b7e7da976d43474d9625d2530d8894ba9e2ccb0062b96d",
+      "matrix_sha256": "06fe86dd2e3d76875c6889a9db420fca187abc63aa2ca0dae7668abd5d8c8c9c",
+      "nnz": 1468,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 1,
+      "phase2_call": "4eaacc2eb4e6740a97da3f765f9ec5fedaa590327cf25c5a11d260d1efe8ede9",
+      "predecessor": null,
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_T3_N2_K0-L2",
+      "call_sha256": "28999b590ff7f2f2c046c4d9a5ad362a422b5f56f2155cfbf9e31bd36daa9ff7",
+      "clock": "START",
+      "constraints": 471,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "0dfb16679cd093c899b7e7da976d43474d9625d2530d8894ba9e2ccb0062b96d",
+      "matrix_sha256": "debbdd14129ff1f64680b81b65ba1de3e01d65a5d48881fcf7657df40688a559",
+      "nnz": 1469,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 1,
+      "phase2_call": "3c661a6bd715c05079d0b7819c7429a3d288436daf8d625d969b7d6ffdd6fe5f",
+      "predecessor": "335323b2d76485e4e386aa9710469dd140d8daf48dd9a4abf3b9fe115c6961df",
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_T3_N2_K0-L3",
+      "call_sha256": "f3d26cc1f228d17ca2890cfb3ed7f8b24b8f81160ab6a20e3208216c99f16cc2",
+      "clock": "START",
+      "constraints": 472,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": {
+        "rational": [
+          7,
+          2
+        ]
+      },
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "0dfb16679cd093c899b7e7da976d43474d9625d2530d8894ba9e2ccb0062b96d",
+      "matrix_sha256": "d2ecb9a5a687c21df3c4f87e63bf2a89b5ad9fa030bd9ee30ecc167a5d8c2495",
+      "nnz": 1470,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 56,
+      "phase2_call": "8cb172b59e2a9ef18142cb041ade6e721e8287d63a596a4b820be30275679578",
+      "predecessor": "28999b590ff7f2f2c046c4d9a5ad362a422b5f56f2155cfbf9e31bd36daa9ff7",
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_T3_N2_K1-L1",
+      "call_sha256": "5d8422a002f23d9b0d95c2600ca100ab4e84e0f3742d52d0d895cab6058a6bb4",
+      "clock": "START",
+      "constraints": 470,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "fb50468fb092916d0563fb2bff7f7dd4f3c76cd044beba7f956164349607d060",
+      "matrix_sha256": "897eb7cdec38321d7b958e0115368a6c9d57c67f99d1d1c3232a16123679990f",
+      "nnz": 1468,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 1,
+      "phase2_call": "3d10228652e3a8c7d855b4a8bd32061e1312923149f8a3c4a680b0330e68a6f2",
+      "predecessor": null,
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_T3_N2_K1-L2",
+      "call_sha256": "20070a8b1c5a337e9001d8ad36b0ca6af759e5cc2c15eae504e2f6b893fd7f55",
+      "clock": "START",
+      "constraints": 471,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "fb50468fb092916d0563fb2bff7f7dd4f3c76cd044beba7f956164349607d060",
+      "matrix_sha256": "4e35c87106d2963440487fe1f5b28e28ec100b666d10901ddca7883eb39483f4",
+      "nnz": 1469,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 1,
+      "phase2_call": "93fa934f7d754fb5e06c34b71d4b9f843ff6211ee2e4f938e0e6ebf5f5b508b7",
+      "predecessor": "5d8422a002f23d9b0d95c2600ca100ab4e84e0f3742d52d0d895cab6058a6bb4",
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_T3_N2_K1-L3",
+      "call_sha256": "3b8361b33c00ec28db13a9d45f99dee289958ef3537147128c7a44bd577a8e53",
+      "clock": "START",
+      "constraints": 472,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": {
+        "rational": [
+          5,
+          2
+        ]
+      },
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "identity": "fb50468fb092916d0563fb2bff7f7dd4f3c76cd044beba7f956164349607d060",
+      "matrix_sha256": "9f799c59f08792c7189bc460ac17378dfc77486842beb474bc6c9f0b715979e6",
+      "nnz": 1470,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 40,
+      "phase2_call": "6ad0f6cce066873c752d95e5e570af0cda2697433692c12863f2ec195b65b657",
+      "predecessor": "20070a8b1c5a337e9001d8ad36b0ca6af759e5cc2c15eae504e2f6b893fd7f55",
+      "repeated_rows": {
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 284
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_START-L1",
+      "call_sha256": "3278da71df4d6c44fa49b6e090fa42c5671b6b445382deaaad5e56a8c04acf04",
+      "clock": "START",
+      "constraints": 507,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "b355cf482cbc8d37d0c9e8350531842e5ee6b2880ec0a077aa01c92362022a1b",
+      "matrix_sha256": "d68a4318348bb579b9a6e7926be61b797d47967bdae8ade2ddebf273a315dea4",
+      "nnz": 1458,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 0,
+      "phase2_call": "92694165c91fadeff7e05bea48ce3e68b533f5a2ef55b7c0525abdf21645c9ed",
+      "predecessor": null,
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_START-L2",
+      "call_sha256": "b66d83ffad845595419459df6ced97c3dbe1b10ce02612fa6d4664a72fadb5c4",
+      "clock": "START",
+      "constraints": 508,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "b355cf482cbc8d37d0c9e8350531842e5ee6b2880ec0a077aa01c92362022a1b",
+      "matrix_sha256": "6bbc5a9cc1f46b8c7bad954b4287cb8978a7afa3e78159ca03fb3ddfa48cdbff",
+      "nnz": 1459,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 1,
+      "phase2_call": "11d076f600f5154f56501445d11f52ccecd22920fad7c20b5d277c6f02b7e9c3",
+      "predecessor": "3278da71df4d6c44fa49b6e090fa42c5671b6b445382deaaad5e56a8c04acf04",
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_START-L3",
+      "call_sha256": "31c09ca99a0e08f5aa3feaaa37c28d4ef4e17a22ec9e9f5276ef19bf1eeeeca7",
+      "clock": "START",
+      "constraints": 509,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "b355cf482cbc8d37d0c9e8350531842e5ee6b2880ec0a077aa01c92362022a1b",
+      "matrix_sha256": "aee448ddcfc27c64c050a146e23a93f217d339634b2581427375741521bed022",
+      "nnz": 1460,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 0,
+      "phase2_call": "ac4df35dafdb50b1026626e368c949f2e599acec149b0edfec0521da866e7c9f",
+      "predecessor": "b66d83ffad845595419459df6ced97c3dbe1b10ce02612fa6d4664a72fadb5c4",
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_START-L1",
+      "call_sha256": "7491af036e62412e669efb08c7f6a9194aedad403a11f77ad26f544ea70836b5",
+      "clock": "START",
+      "constraints": 191,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "bcc080fa3894ea7b8249ac7a94cd5b38763631f43dd7aad3e11fa77f93a9c99a",
+      "matrix_sha256": "cfad8951287002268f65455b1687900ce32cc0f7c9e070fcd19881743c11d4bf",
+      "nnz": 519,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 1,
+      "phase2_call": "b55d38c3b90508295f643bb8f3e5567fd838f1c27912ca368d9183c0429607f4",
+      "predecessor": null,
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 123
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_START-L2",
+      "call_sha256": "50a94485f9f516043b9c109d4e7af4b788a27e282131ef0aae285f88cb9dc08f",
+      "clock": "START",
+      "constraints": 192,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "bcc080fa3894ea7b8249ac7a94cd5b38763631f43dd7aad3e11fa77f93a9c99a",
+      "matrix_sha256": "3ce2e73174fbf2fa58d7e20cbe9cb07db422b5de13c730efd892df8db6ee4e6c",
+      "nnz": 520,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 0,
+      "phase2_call": "e4f62ca1dc23abeae7b0469df5278923008e36872978f892b11ed649d4400608",
+      "predecessor": "7491af036e62412e669efb08c7f6a9194aedad403a11f77ad26f544ea70836b5",
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 123
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_START-L3",
+      "call_sha256": "a816642366227f2974561b9812b14fe1e92935ab958f4bf6da14c884ca9e73eb",
+      "clock": "START",
+      "constraints": 193,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "bcc080fa3894ea7b8249ac7a94cd5b38763631f43dd7aad3e11fa77f93a9c99a",
+      "matrix_sha256": "a22faac701a00558fc0cb0224dcdf18a3790ba3c0de7b064e3b9a528119a4a65",
+      "nnz": 521,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 16,
+      "phase2_call": "50277f9c2e6ea858256d02293266fad1fe2b27b7793960d5de93e1760255bedb",
+      "predecessor": "50a94485f9f516043b9c109d4e7af4b788a27e282131ef0aae285f88cb9dc08f",
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 123
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_RECEIPT-L1",
+      "call_sha256": "83d6bc5254c65e73b4b2797a12bc53df65ac55f5dbfd3a231143346f7ea47d15",
+      "clock": "RECEIPT",
+      "constraints": 507,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 1,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "769c8a5bc07ec9880e136058c0cc06bbbdc6c5ffa24c230386123716b035c243",
+      "matrix_sha256": "a2cc6fc3e22f5862e10620d6bb5d426fcdd25f981138224cac8779025cc6b81c",
+      "nnz": 1458,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 1,
+      "phase2_call": "1ee6f16427d96af9fc7745c7277f62e76dbb01dd3553a1c24ef4204e1d1fe73c",
+      "predecessor": null,
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_RECEIPT-L2",
+      "call_sha256": "7dd2d439960ba803f3e37b9011addc6ee7dd3247f22bb84fb503defaf049b606",
+      "clock": "RECEIPT",
+      "constraints": 508,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "769c8a5bc07ec9880e136058c0cc06bbbdc6c5ffa24c230386123716b035c243",
+      "matrix_sha256": "b0b5aaadc175915e0c780b925de7698eff459657b8a529d3e4fbeb060d255c33",
+      "nnz": 1459,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 0,
+      "phase2_call": "f33b06500a2f88dbf5486e06e178288610d307c313e29c369ac6b7e89048f46b",
+      "predecessor": "83d6bc5254c65e73b4b2797a12bc53df65ac55f5dbfd3a231143346f7ea47d15",
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_RECOVERY_RECEIPT-L3",
+      "call_sha256": "61862903438e77685feaea3224972597223e5e5dc50e8b1729ea6418b13ca08d",
+      "clock": "RECEIPT",
+      "constraints": 509,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "769c8a5bc07ec9880e136058c0cc06bbbdc6c5ffa24c230386123716b035c243",
+      "matrix_sha256": "1526b4b64d04e116bd529f8cef2ce6876e0699fb0b3f0598b6a733fc18157c61",
+      "nnz": 1460,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 0,
+      "phase2_call": "a242a5b714bef403f43f45c0a9957a724d9bb4c66eee9a6dd591327e7d71ba76",
+      "predecessor": "7dd2d439960ba803f3e37b9011addc6ee7dd3247f22bb84fb503defaf049b606",
+      "repeated_rows": {
+        "day": 16,
+        "receipt": 10,
+        "slots": 3
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 314
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_RECEIPT-L1",
+      "call_sha256": "0f2b8dfa14238b8e9a5e8e07ab795eef25d2640274cab72bcaf0d5e0f28984e5",
+      "clock": "RECEIPT",
+      "constraints": 191,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "d78c8a3b8bf35cdb271b8bfa4d9ce659de61985b7f5b31222c63c0d70812ebd6",
+      "matrix_sha256": "dbe58ce55fc53beb211260699215a9670cf7f9e411a7ed75814f9ae1bd4fe7ae",
+      "nnz": 519,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "objective_ticks": 0,
+      "phase2_call": "d3e068873b9cfdad4f1023f5b820dfdb0201d2ec0b08a8830cf6be15c663ca81",
+      "predecessor": null,
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 1,
+      "variables": 123
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_RECEIPT-L2",
+      "call_sha256": "61d51ee8935e98f1adde5a3f0c19c893c08143fd4cfa0cf03385b799f2370716",
+      "clock": "RECEIPT",
+      "constraints": 192,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 2,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "d78c8a3b8bf35cdb271b8bfa4d9ce659de61985b7f5b31222c63c0d70812ebd6",
+      "matrix_sha256": "f4c0fbf7594de08f9e0a94f72f84e99225db7931855f155c1fb910ff5de283bd",
+      "nnz": 520,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "objective_ticks": 2,
+      "phase2_call": "b02d40c1afa7c6ea643c056e6f4e75b151dccdbd9b19bf0f1331783d6b7e8f8c",
+      "predecessor": "0f2b8dfa14238b8e9a5e8e07ab795eef25d2640274cab72bcaf0d5e0f28984e5",
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 2,
+      "variables": 123
+    },
+    {
+      "call_id": "P3-B_BUY_BOUNDARY_RECEIPT-L3",
+      "call_sha256": "10cf73d623a8405de706d5b88bae9c478bdcafaefda137f74727135d48b3e4b6",
+      "clock": "RECEIPT",
+      "constraints": 193,
+      "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+      "execution_authorized": false,
+      "expected": 0,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "identity": "d78c8a3b8bf35cdb271b8bfa4d9ce659de61985b7f5b31222c63c0d70812ebd6",
+      "matrix_sha256": "e6301928d630b2b367b32ee81dca6198d32a8189ce57c35217a92c4a118d9f8e",
+      "nnz": 521,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "objective_ticks": 0,
+      "phase2_call": "6d84915c0955941293410ed57503f6afd4ece0b2f3422da23f4ce127b14a6126",
+      "predecessor": "61d51ee8935e98f1adde5a3f0c19c893c08143fd4cfa0cf03385b799f2370716",
+      "repeated_rows": {
+        "day": 5
+      },
+      "scale": 16,
+      "stage": 3,
+      "variables": 123
+    }
+  ],
+  "contract": "2201dcc2dc3941b34501772461b58946f85efc223b11e9ee80a600c4c04a260d",
+  "execution_authorized": false,
+  "gates": {
+    "G1_CLOCK_INVARIANT": {
+      "call_cap": 6,
+      "execution_authorized": false
+    },
+    "G2_CLOCK_DIAGNOSTIC": {
+      "call_cap": 12,
+      "execution_authorized": false,
+      "requires_new_authorization": true
+    }
+  },
+  "independent_evidence": {
+    "PHASE2_G1_COMPLETE_ENUMERATION.csv": "2cafedbdca7576d76f1ece84f261b4afe48c7d6913fec937e0c0527eb82c1497",
+    "PHASE2_G1_OPTIMALITY_CERTIFICATE.json": "820f108c44851c9b95b5b87ed8ab9d985600873b1332fd2054b0e6275ea78366",
+    "PHASE2_G2_CLOCK_ENUMERATION.csv": "4d73e38fc0709556a0120bc76787516fbdbf02a1729c42f71d47448ac094bedf",
+    "PHASE2_G2_INVENTORY_LEDGER.json": "a458bceb268422566b5e9bbd627ff3d63068de2b4b395b65092802b031007a6f"
+  },
+  "phase2_commit": "221417f83834a9ba8f2289714d6e94f78df548c6",
+  "phase2_sha256": "6941ff8f5cb2864bb684fb1cf9b6eeb30aba6b98bf4e0d7c6f400973b4f9a98d",
+  "planned_calls": 18,
+  "profile": {
+    "algorithm": "Direct finite-scenario integer extensive form",
+    "execute_on_timeout": false,
+    "feasibility_tol": {
+      "rational": [
+        1,
+        100000000
+      ]
+    },
+    "int_feas_tol": {
+      "rational": [
+        1,
+        1000000000
+      ]
+    },
+    "mip_gap": 0,
+    "mip_gap_abs": 0,
+    "retry_limit": 0,
+    "seed": 0,
+    "solver_mem_gb": 2,
+    "solver_soft_mem_gb": 1,
+    "solver_version": null,
+    "status": "PROPOSED_NOT_AUTHORIZED",
+    "threads": 1,
+    "time_limit_seconds_per_call": 30,
+    "version_resolution": "requires separate signed execution authorization",
+    "worker_count": 1
+  },
+  "schema": "V301-P3-matrix-review/1",
+  "solver_optimality": "NOT_TESTED",
+  "source_hashes": {
+    "__init__.py": "eb0e4e69510216bc8b9a7dad16fdb4324d357a2129ec12c92883a14c868ba780",
+    "adapter.py": "6f23a2aa1ece9691ac81fe03f7b59203231c4e1b4d1b7fed158ec2ebf5a12087",
+    "direct_audit.py": "82f6c1db38459ff78facd63b1a55ca5e264995518cd11df9dc5f76bcb281449f",
+    "direct_check.py": "82eeea59ab3ecf1a6e463574e743972f82e5983274508c17df88fdefd0eba278",
+    "direct_input.py": "79da73f796639d57e500e4646bee1f23aa6bb2696632043ea23d9593c988bbb6",
+    "direct_milp.py": "cb06fda46db5ac159795ed1e397a91f459851da674861d38b08b82d08dd56b15",
+    "direct_preflight.py": "2eb137d55043473959822930c5f87ab0b1a8840a080848d53fd5dbc50b7f1403",
+    "direct_stages.py": "817ba199122ef0a14d8ee2b9fa5b52db3940813e1182d7b29d1c836dd7b82a07",
+    "formula.py": "2d6e0374e44754357a27a1e38b5cad9172c2fb59c7970cb246aa908348eb9473",
+    "parameter_mapping.py": "e2cb32cbe5ea41493108b2f4e3e159982854764c32cc7d564047dc6d37aea533",
+    "phase2_identity.py": "7c2244210a2cacb86d77784d20ca14ea0dce4416c83f90089ea4977ea79a9305",
+    "verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c"
+  },
+  "unlocked_replays": {
+    "B_BUY_BOUNDARY_RECEIPT": 1,
+    "B_BUY_BOUNDARY_START": 2,
+    "B_BUY_RECOVERY_RECEIPT": 15,
+    "B_BUY_RECOVERY_START": 14,
+    "B_T3_N2_K0": 108,
+    "B_T3_N2_K1": 108
+  }
+}
