@@ -1,0 +1,16 @@
+{
+  "id": "B_L2_T_ONLY_V1",
+  "source": "dual_case_mechanism_identification_design_v1/L.2",
+  "base": "BASE",
+  "case": "B",
+  "clock": "START",
+  "N": 4, "D": 4, "W": 4, "budget": 8, "due": 2, "H": 8,
+  "k": [0,1,2,3,4],
+  "terminal_node": "T",
+  "post_buy_total": 0,
+  "open_products": ["A","B"],
+  "restore_closed_assembly_day": 3,
+  "domains": ["P1","P2","P3","OPEN"],
+  "mode": "ADAPTIVE_USE",
+  "execution_authorized": false
+}
