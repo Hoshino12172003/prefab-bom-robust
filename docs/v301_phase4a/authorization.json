@@ -1,0 +1,64 @@
+{
+  "baseline": "6184599baba44318ea614e21c24cfc66bd101640",
+  "calls": [
+    "335323b2d76485e4e386aa9710469dd140d8daf48dd9a4abf3b9fe115c6961df",
+    "28999b590ff7f2f2c046c4d9a5ad362a422b5f56f2155cfbf9e31bd36daa9ff7",
+    "f3d26cc1f228d17ca2890cfb3ed7f8b24b8f81160ab6a20e3208216c99f16cc2",
+    "5d8422a002f23d9b0d95c2600ca100ab4e84e0f3742d52d0d895cab6058a6bb4",
+    "20070a8b1c5a337e9001d8ad36b0ca6af759e5cc2c15eae504e2f6b893fd7f55",
+    "3b8361b33c00ec28db13a9d45f99dee289958ef3537147128c7a44bd577a8e53"
+  ],
+  "created": "2026-12-13T08:32:38.523451+00:00",
+  "evidence": {
+    "docs/V3.0.1_direct_exact_validation_protocol.md": "5411be2b3aef6f6ffbe06a249017dc4ac230209f7f4b0831f93a1cc97721e76f",
+    "docs/v301_phase2/G1_UPDATED_CERTIFICATE.md": "912e704a7e32658b21060fe90a93faf271b2617bdc5723cf33d174dbca9bd7aa",
+    "docs/v301_phase4a/baseline.txt": "acce30b2483add7b475b84321a624d61875379cda20d0f4bc0596c4cd8af5b19",
+    "docs/v301_phase4a/controls.txt": "1591b71dc003d4e209e5612b428180c6122bbf2345b5b2c7e02096bb1bc45f98",
+    "docs/v301_phase4a/enumeration.txt": "a46cd769c7063dcd68622a454baa4642d80d0b5b40d4b30d4f70b56d3a4a3196",
+    "docs/v301_phase4a/review.md": "19785e958f8dd64eb61bc1d34418f3a260e365c66a4d9ffe2527f33e9a20bc79",
+    "tests/test_v301_phase4a.py": "3ba995c670da321ed9bf37330f8752f9d8a6fc44e2d5fbb88a43552bac68a224"
+  },
+  "execution_authorized": true,
+  "expires": "single creation of experiments/results/v301_phase4a; no retry or rollover",
+  "g1": true,
+  "g2": false,
+  "limit": 6,
+  "manifest": "6318fbceeea87aa1955f07346b2d8f12a471bdf55de0b6aba4644022e4b399eb",
+  "phase2": "221417f83834a9ba8f2289714d6e94f78df548c6",
+  "profile": {
+    "algorithm": "Direct finite-scenario integer extensive form",
+    "execute_on_timeout": false,
+    "feasibility_tol": {
+      "rational": [
+        1,
+        100000000
+      ]
+    },
+    "int_feas_tol": {
+      "rational": [
+        1,
+        1000000000
+      ]
+    },
+    "mip_gap": 0,
+    "mip_gap_abs": 0,
+    "retry_limit": 0,
+    "seed": 0,
+    "solver_mem_gb": 2,
+    "solver_soft_mem_gb": 1,
+    "solver_version": null,
+    "status": "PROPOSED_NOT_AUTHORIZED",
+    "threads": 1,
+    "time_limit_seconds_per_call": 30,
+    "version_resolution": "requires separate signed execution authorization",
+    "worker_count": 1
+  },
+  "review": "PASS",
+  "runner": "50eb382f3ff3ec3443e704b23485c0ece98373d2ce23ec812ccb0a69ff354292",
+  "user_request_sha256": "6ac4f4944158f2fa1e4574de81fd5a19a600dba76d5ddda3ccdc208f1175a0b1",
+  "version": [
+    13,
+    0,
+    1
+  ]
+}
