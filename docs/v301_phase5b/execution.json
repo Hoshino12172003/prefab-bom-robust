@@ -1,0 +1,1002 @@
+{
+  "baseline": "17540a35749c5e95219912850e8dec960311e482",
+  "branch": "codex/v301-phase5b-analytical-benchmark",
+  "calls": [
+    {
+      "domain": "P1",
+      "id": "K0-P1-L1",
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "initial_matrix": "66960d7269d5b24279460af173ecf7a6556c93b2baddbc0dceeb201afb4c2f2f",
+      "input": "8321221a45025a458973a6e67e8325804395eb1d46d74605f935625e3d261aef",
+      "k": 0,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K0-P1-L2",
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "initial_matrix": "66960d7269d5b24279460af173ecf7a6556c93b2baddbc0dceeb201afb4c2f2f",
+      "input": "8321221a45025a458973a6e67e8325804395eb1d46d74605f935625e3d261aef",
+      "k": 0,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K0-P1-L1",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K0-P1-L3",
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "initial_matrix": "66960d7269d5b24279460af173ecf7a6556c93b2baddbc0dceeb201afb4c2f2f",
+      "input": "8321221a45025a458973a6e67e8325804395eb1d46d74605f935625e3d261aef",
+      "k": 0,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K0-P1-L2",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K0-P2-L1",
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "initial_matrix": "ec4a8e14b93a9bdebf8ead2a1e4d0f73631f9e28d214cc113ada8ccbc238554b",
+      "input": "c1bb4627aa2a70902b2ec64610fc137cff51f6be8b3defa3492a2e2f68d1d788",
+      "k": 0,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K0-P2-L2",
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "initial_matrix": "ec4a8e14b93a9bdebf8ead2a1e4d0f73631f9e28d214cc113ada8ccbc238554b",
+      "input": "c1bb4627aa2a70902b2ec64610fc137cff51f6be8b3defa3492a2e2f68d1d788",
+      "k": 0,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K0-P2-L1",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K0-P2-L3",
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "initial_matrix": "ec4a8e14b93a9bdebf8ead2a1e4d0f73631f9e28d214cc113ada8ccbc238554b",
+      "input": "c1bb4627aa2a70902b2ec64610fc137cff51f6be8b3defa3492a2e2f68d1d788",
+      "k": 0,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K0-P2-L2",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K0-P3-L1",
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "initial_matrix": "82dba1101b489389fb9b3f8dae1b3fed0132ea3518faa363c2e19aae7f821928",
+      "input": "d95abef03e968b198c342f0152683ac122bd818bea59cb4b272c30cf63686f1c",
+      "k": 0,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K0-P3-L2",
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "initial_matrix": "82dba1101b489389fb9b3f8dae1b3fed0132ea3518faa363c2e19aae7f821928",
+      "input": "d95abef03e968b198c342f0152683ac122bd818bea59cb4b272c30cf63686f1c",
+      "k": 0,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K0-P3-L1",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K0-P3-L3",
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "initial_matrix": "82dba1101b489389fb9b3f8dae1b3fed0132ea3518faa363c2e19aae7f821928",
+      "input": "d95abef03e968b198c342f0152683ac122bd818bea59cb4b272c30cf63686f1c",
+      "k": 0,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K0-P3-L2",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K0-OPEN-L1",
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "initial_matrix": "a05ea8cc8230af2ff0fe8fc9eb33ae124e49050664d9a46651f991a943f61e4e",
+      "input": "459174c747cc06a8c529e441e38c8b9a00f5ce48654fbfefec6c48c115697337",
+      "k": 0,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K0-OPEN-L2",
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "initial_matrix": "a05ea8cc8230af2ff0fe8fc9eb33ae124e49050664d9a46651f991a943f61e4e",
+      "input": "459174c747cc06a8c529e441e38c8b9a00f5ce48654fbfefec6c48c115697337",
+      "k": 0,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K0-OPEN-L1",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K0-OPEN-L3",
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "initial_matrix": "a05ea8cc8230af2ff0fe8fc9eb33ae124e49050664d9a46651f991a943f61e4e",
+      "input": "459174c747cc06a8c529e441e38c8b9a00f5ce48654fbfefec6c48c115697337",
+      "k": 0,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K0-OPEN-L2",
+      "rhs": {
+        "A_OPEN": "1b9b928ad4fc4d160acb815991c592e966d320d3371a744c5c06b2e7bb36b852",
+        "B_OPEN": "7db6e3adbf8d921a26b06aebdacfddc5ddf1082144adfd812526a94aa5ce6df3"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K1-P1-L1",
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "initial_matrix": "547062eda9a4d36b135ed8cd6a0de512a76018b0c77be66f10dcbdd6d8fe9779",
+      "input": "7b89fa6ab17023a65aef29f76dfa44f9273ebb37b4da1fc89727d798eb928a8d",
+      "k": 1,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K1-P1-L2",
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "initial_matrix": "547062eda9a4d36b135ed8cd6a0de512a76018b0c77be66f10dcbdd6d8fe9779",
+      "input": "7b89fa6ab17023a65aef29f76dfa44f9273ebb37b4da1fc89727d798eb928a8d",
+      "k": 1,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K1-P1-L1",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K1-P1-L3",
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "initial_matrix": "547062eda9a4d36b135ed8cd6a0de512a76018b0c77be66f10dcbdd6d8fe9779",
+      "input": "7b89fa6ab17023a65aef29f76dfa44f9273ebb37b4da1fc89727d798eb928a8d",
+      "k": 1,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K1-P1-L2",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K1-P2-L1",
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "initial_matrix": "ca81d91a6f0b53e2eac417d840e7876c9d664583754593b44734c11ac5c6bb5b",
+      "input": "5a5f2df04c22cf23365bfb7143ff181cd03cc48fb6832cb95f95a650dc2e80b0",
+      "k": 1,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K1-P2-L2",
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "initial_matrix": "ca81d91a6f0b53e2eac417d840e7876c9d664583754593b44734c11ac5c6bb5b",
+      "input": "5a5f2df04c22cf23365bfb7143ff181cd03cc48fb6832cb95f95a650dc2e80b0",
+      "k": 1,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K1-P2-L1",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K1-P2-L3",
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "initial_matrix": "ca81d91a6f0b53e2eac417d840e7876c9d664583754593b44734c11ac5c6bb5b",
+      "input": "5a5f2df04c22cf23365bfb7143ff181cd03cc48fb6832cb95f95a650dc2e80b0",
+      "k": 1,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K1-P2-L2",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K1-P3-L1",
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "initial_matrix": "6d93d99cc3d82490c643d67908bbbbe4d3b7a74426294d7bbf99e042dd0a09cc",
+      "input": "d775af3f7c8986e67716bafa04f352c12ca9b73402f7e47c81c3a809bb25d0b8",
+      "k": 1,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K1-P3-L2",
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "initial_matrix": "6d93d99cc3d82490c643d67908bbbbe4d3b7a74426294d7bbf99e042dd0a09cc",
+      "input": "d775af3f7c8986e67716bafa04f352c12ca9b73402f7e47c81c3a809bb25d0b8",
+      "k": 1,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K1-P3-L1",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K1-P3-L3",
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "initial_matrix": "6d93d99cc3d82490c643d67908bbbbe4d3b7a74426294d7bbf99e042dd0a09cc",
+      "input": "d775af3f7c8986e67716bafa04f352c12ca9b73402f7e47c81c3a809bb25d0b8",
+      "k": 1,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K1-P3-L2",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K1-OPEN-L1",
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "initial_matrix": "e701e97fce55656f202ea2ccf8118853bb38c1db56464c0399181134154140de",
+      "input": "cfcd822e78cba926249e3c37215a0c8a33be68c543261f8d22c8ed4355777089",
+      "k": 1,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K1-OPEN-L2",
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "initial_matrix": "e701e97fce55656f202ea2ccf8118853bb38c1db56464c0399181134154140de",
+      "input": "cfcd822e78cba926249e3c37215a0c8a33be68c543261f8d22c8ed4355777089",
+      "k": 1,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K1-OPEN-L1",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K1-OPEN-L3",
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "initial_matrix": "e701e97fce55656f202ea2ccf8118853bb38c1db56464c0399181134154140de",
+      "input": "cfcd822e78cba926249e3c37215a0c8a33be68c543261f8d22c8ed4355777089",
+      "k": 1,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K1-OPEN-L2",
+      "rhs": {
+        "A_OPEN": "34e74cee207a93cd2893a0d1eb1bf69a78fca3b0c51b3c070a29d0ead0c3f8a4",
+        "B_OPEN": "125906d060be107f7014d9dc01b2ac09d6684122f7283584dbe89a93a4483b29"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K2-P1-L1",
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "initial_matrix": "94d930d8c41703bc497b86138789e6f50d98007d34bf30f0d210f9d78273ef3c",
+      "input": "75813ca56e9e42260ea7b8002e5773114c9c788c3c2a13cd6d56e2f925f25814",
+      "k": 2,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K2-P1-L2",
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "initial_matrix": "94d930d8c41703bc497b86138789e6f50d98007d34bf30f0d210f9d78273ef3c",
+      "input": "75813ca56e9e42260ea7b8002e5773114c9c788c3c2a13cd6d56e2f925f25814",
+      "k": 2,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K2-P1-L1",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K2-P1-L3",
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "initial_matrix": "94d930d8c41703bc497b86138789e6f50d98007d34bf30f0d210f9d78273ef3c",
+      "input": "75813ca56e9e42260ea7b8002e5773114c9c788c3c2a13cd6d56e2f925f25814",
+      "k": 2,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K2-P1-L2",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K2-P2-L1",
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "initial_matrix": "df67d9218c3a1d66911ed4f8da5e5a7e2e043265ff707b878bba74df84e1539c",
+      "input": "1622d82514a90af0349f72c7647343e20b3d8f7236eab96ea8ca6f0c103ff597",
+      "k": 2,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K2-P2-L2",
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "initial_matrix": "df67d9218c3a1d66911ed4f8da5e5a7e2e043265ff707b878bba74df84e1539c",
+      "input": "1622d82514a90af0349f72c7647343e20b3d8f7236eab96ea8ca6f0c103ff597",
+      "k": 2,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K2-P2-L1",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K2-P2-L3",
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "initial_matrix": "df67d9218c3a1d66911ed4f8da5e5a7e2e043265ff707b878bba74df84e1539c",
+      "input": "1622d82514a90af0349f72c7647343e20b3d8f7236eab96ea8ca6f0c103ff597",
+      "k": 2,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K2-P2-L2",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K2-P3-L1",
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "initial_matrix": "37606ea9b63b1db1a3fd127ecc300b15d899e94e970c6df0ca261d48c3578efe",
+      "input": "327c1e7eae602493c65b6d4c817f12851e3cc0e8b88b87de519214a39fe411af",
+      "k": 2,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K2-P3-L2",
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "initial_matrix": "37606ea9b63b1db1a3fd127ecc300b15d899e94e970c6df0ca261d48c3578efe",
+      "input": "327c1e7eae602493c65b6d4c817f12851e3cc0e8b88b87de519214a39fe411af",
+      "k": 2,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K2-P3-L1",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K2-P3-L3",
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "initial_matrix": "37606ea9b63b1db1a3fd127ecc300b15d899e94e970c6df0ca261d48c3578efe",
+      "input": "327c1e7eae602493c65b6d4c817f12851e3cc0e8b88b87de519214a39fe411af",
+      "k": 2,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K2-P3-L2",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K2-OPEN-L1",
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "initial_matrix": "b305d8256a52faaea6713d7b45d1f596505d06d416ee5ede00da10c4c90663a9",
+      "input": "01da0fd5f50089585e9a8ef8c2cbcdd9c973ce3172820b6a98f4837d4895f1cc",
+      "k": 2,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K2-OPEN-L2",
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "initial_matrix": "b305d8256a52faaea6713d7b45d1f596505d06d416ee5ede00da10c4c90663a9",
+      "input": "01da0fd5f50089585e9a8ef8c2cbcdd9c973ce3172820b6a98f4837d4895f1cc",
+      "k": 2,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K2-OPEN-L1",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K2-OPEN-L3",
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "initial_matrix": "b305d8256a52faaea6713d7b45d1f596505d06d416ee5ede00da10c4c90663a9",
+      "input": "01da0fd5f50089585e9a8ef8c2cbcdd9c973ce3172820b6a98f4837d4895f1cc",
+      "k": 2,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K2-OPEN-L2",
+      "rhs": {
+        "A_OPEN": "6a0b0896d97b5cd310f310b933607ace6b006f13e4f39dbec2442ce939efda04",
+        "B_OPEN": "6708a482e7977fc101f0743c080c3dbc0402f623d8343e7d61b5fc09f0e02891"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K3-P1-L1",
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "initial_matrix": "e793da357fc1ee5128ba9ce8be927e890327d901135220d441681acad9749e58",
+      "input": "cf07a75dc4dcfc0a15158ebd85ace0e2633c2814a15b9fdabed9220ff518b803",
+      "k": 3,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K3-P1-L2",
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "initial_matrix": "e793da357fc1ee5128ba9ce8be927e890327d901135220d441681acad9749e58",
+      "input": "cf07a75dc4dcfc0a15158ebd85ace0e2633c2814a15b9fdabed9220ff518b803",
+      "k": 3,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K3-P1-L1",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K3-P1-L3",
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "initial_matrix": "e793da357fc1ee5128ba9ce8be927e890327d901135220d441681acad9749e58",
+      "input": "cf07a75dc4dcfc0a15158ebd85ace0e2633c2814a15b9fdabed9220ff518b803",
+      "k": 3,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K3-P1-L2",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K3-P2-L1",
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "initial_matrix": "9b670211613bdf45e7a4afa710da03cc629dd804e5dc560de901f3e5cb510ffb",
+      "input": "d9dbd449815880cc752059e76d17815421357bf579562e1a9b3ad5aed1ce027c",
+      "k": 3,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K3-P2-L2",
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "initial_matrix": "9b670211613bdf45e7a4afa710da03cc629dd804e5dc560de901f3e5cb510ffb",
+      "input": "d9dbd449815880cc752059e76d17815421357bf579562e1a9b3ad5aed1ce027c",
+      "k": 3,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K3-P2-L1",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K3-P2-L3",
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "initial_matrix": "9b670211613bdf45e7a4afa710da03cc629dd804e5dc560de901f3e5cb510ffb",
+      "input": "d9dbd449815880cc752059e76d17815421357bf579562e1a9b3ad5aed1ce027c",
+      "k": 3,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K3-P2-L2",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K3-P3-L1",
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "initial_matrix": "f8131cf9a12648d69cd2f0e32369ed50d779d9373c813e206fc51c7e7e3da2d4",
+      "input": "ccb57bd0fb09a8bb64ba4d50762d2c23ff42cc9f68694cdf0beb43700dff706f",
+      "k": 3,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K3-P3-L2",
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "initial_matrix": "f8131cf9a12648d69cd2f0e32369ed50d779d9373c813e206fc51c7e7e3da2d4",
+      "input": "ccb57bd0fb09a8bb64ba4d50762d2c23ff42cc9f68694cdf0beb43700dff706f",
+      "k": 3,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K3-P3-L1",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K3-P3-L3",
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "initial_matrix": "f8131cf9a12648d69cd2f0e32369ed50d779d9373c813e206fc51c7e7e3da2d4",
+      "input": "ccb57bd0fb09a8bb64ba4d50762d2c23ff42cc9f68694cdf0beb43700dff706f",
+      "k": 3,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K3-P3-L2",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K3-OPEN-L1",
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "initial_matrix": "5e0344a33a9aa988513dc30834af79d59fb089a164f0967eed8292ee95fd2359",
+      "input": "5bdf8b94e1b31dfa4816d8440cb4ebf2eaabc978500704a62df058618d2c9021",
+      "k": 3,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K3-OPEN-L2",
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "initial_matrix": "5e0344a33a9aa988513dc30834af79d59fb089a164f0967eed8292ee95fd2359",
+      "input": "5bdf8b94e1b31dfa4816d8440cb4ebf2eaabc978500704a62df058618d2c9021",
+      "k": 3,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K3-OPEN-L1",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K3-OPEN-L3",
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "initial_matrix": "5e0344a33a9aa988513dc30834af79d59fb089a164f0967eed8292ee95fd2359",
+      "input": "5bdf8b94e1b31dfa4816d8440cb4ebf2eaabc978500704a62df058618d2c9021",
+      "k": 3,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K3-OPEN-L2",
+      "rhs": {
+        "A_OPEN": "a5b83f1fabc771caa1199d90240f4a4b0f5341814ba345222c5df7bcbda31994",
+        "B_OPEN": "969d82cd148f958f84a8ada358051cb8d2a001f288dc4a6a40c44ae82de3b1c1"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K4-P1-L1",
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "initial_matrix": "c18ed801e72d04787375e7fa844ff58432577246cd5e30e23a94832b551bf49e",
+      "input": "ec0008c82290104b7df0562dd7663e450b1e517ba77f0ac704347a346f3d6950",
+      "k": 4,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K4-P1-L2",
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "initial_matrix": "c18ed801e72d04787375e7fa844ff58432577246cd5e30e23a94832b551bf49e",
+      "input": "ec0008c82290104b7df0562dd7663e450b1e517ba77f0ac704347a346f3d6950",
+      "k": 4,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K4-P1-L1",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P1",
+      "id": "K4-P1-L3",
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "initial_matrix": "c18ed801e72d04787375e7fa844ff58432577246cd5e30e23a94832b551bf49e",
+      "input": "ec0008c82290104b7df0562dd7663e450b1e517ba77f0ac704347a346f3d6950",
+      "k": 4,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K4-P1-L2",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K4-P2-L1",
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "initial_matrix": "6a06df0ab4a6dca1fa27850aad2a9ab5edf55b12c5fc94779202d71c79951532",
+      "input": "4e1d1e4fa61956feb3a06e805048e22f7a772f7fc6d1809271f359c12e83c411",
+      "k": 4,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K4-P2-L2",
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "initial_matrix": "6a06df0ab4a6dca1fa27850aad2a9ab5edf55b12c5fc94779202d71c79951532",
+      "input": "4e1d1e4fa61956feb3a06e805048e22f7a772f7fc6d1809271f359c12e83c411",
+      "k": 4,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K4-P2-L1",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P2",
+      "id": "K4-P2-L3",
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "initial_matrix": "6a06df0ab4a6dca1fa27850aad2a9ab5edf55b12c5fc94779202d71c79951532",
+      "input": "4e1d1e4fa61956feb3a06e805048e22f7a772f7fc6d1809271f359c12e83c411",
+      "k": 4,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K4-P2-L2",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K4-P3-L1",
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "initial_matrix": "0c0b118e8150c06547c7e27c29a17ab643bcb611e459f99c05a5e3d56f38cb73",
+      "input": "bfea6975c9fa10725511c5c1284dd5fe526e2f8bf31a2bfe36394f5b312aa599",
+      "k": 4,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K4-P3-L2",
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "initial_matrix": "0c0b118e8150c06547c7e27c29a17ab643bcb611e459f99c05a5e3d56f38cb73",
+      "input": "bfea6975c9fa10725511c5c1284dd5fe526e2f8bf31a2bfe36394f5b312aa599",
+      "k": 4,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K4-P3-L1",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "P3",
+      "id": "K4-P3-L3",
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "initial_matrix": "0c0b118e8150c06547c7e27c29a17ab643bcb611e459f99c05a5e3d56f38cb73",
+      "input": "bfea6975c9fa10725511c5c1284dd5fe526e2f8bf31a2bfe36394f5b312aa599",
+      "k": 4,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K4-P3-L2",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K4-OPEN-L1",
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "initial_matrix": "ce6470a3b6a9d81ad7e18fd39264827ec8128d1d604bf30f9a952ddff8c7bfde",
+      "input": "ce0508023f33a6a20079afdc79e93ad66eba9713af82765cbcae9994488c3348",
+      "k": 4,
+      "level": 1,
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "previous": null,
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K4-OPEN-L2",
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "initial_matrix": "ce6470a3b6a9d81ad7e18fd39264827ec8128d1d604bf30f9a952ddff8c7bfde",
+      "input": "ce0508023f33a6a20079afdc79e93ad66eba9713af82765cbcae9994488c3348",
+      "k": 4,
+      "level": 2,
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "previous": "K4-OPEN-L1",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    },
+    {
+      "domain": "OPEN",
+      "id": "K4-OPEN-L3",
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "initial_matrix": "ce6470a3b6a9d81ad7e18fd39264827ec8128d1d604bf30f9a952ddff8c7bfde",
+      "input": "ce0508023f33a6a20079afdc79e93ad66eba9713af82765cbcae9994488c3348",
+      "k": 4,
+      "level": 3,
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "previous": "K4-OPEN-L2",
+      "rhs": {
+        "A_OPEN": "d11a24f6353e5fe3908482badad5a61792305d1ed6d762b3091141a55c82e027",
+        "B_OPEN": "83eed121c210e7e939a2b99157aa30bc0461b8bb6ae499bb3fe81b821db754f6"
+      }
+    }
+  ],
+  "common": "9dbf98dbe1ccc56710a78e16fa33f157d0cf911ea154671764f1a9dfb9e6e043",
+  "config": {
+    "D": 4,
+    "H": 8,
+    "N": 4,
+    "W": 4,
+    "base": "BASE",
+    "budget": 8,
+    "case": "B",
+    "clock": "START",
+    "domains": [
+      "P1",
+      "P2",
+      "P3",
+      "OPEN"
+    ],
+    "due": 2,
+    "execution_authorized": false,
+    "id": "B_L2_T_ONLY_V1",
+    "k": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "mode": "ADAPTIVE_USE",
+    "open_products": [
+      "A",
+      "B"
+    ],
+    "post_buy_total": 0,
+    "restore_closed_assembly_day": 3,
+    "source": "dual_case_mechanism_identification_design_v1/L.2",
+    "terminal_node": "T"
+  },
+  "configuration_delta": [],
+  "grid": {
+    "checked": 34596,
+    "first_failure": null,
+    "mismatches": 0,
+    "strict": 6804
+  },
+  "limit": 60,
+  "params": {
+    "FeasibilityTol": 1e-08,
+    "IntFeasTol": 1e-09,
+    "MIPGap": 0.0,
+    "MIPGapAbs": 0.0,
+    "MemLimit": 2.0,
+    "Seed": 0.0,
+    "SoftMemLimit": 1.0,
+    "Threads": 1.0,
+    "TimeLimit": 30.0
+  },
+  "proof": {
+    "checked": 34596,
+    "example_relative": "1",
+    "mismatches": 0,
+    "peak_sets": 899,
+    "strict": 6804
+  },
+  "sources": {
+    "docs/v301_phase2/V301_PHASE2_FORMULA_CONVENTION.json": "c7f05e5724ad9503cbdd9d4af618e16320637f14cc08c9732c3411c1ccfe05e6",
+    "docs/v301_phase5b/preflight.txt": "4856d21c95ee14fa0d7a052e5d6f65ab36b88c09236633599090729e83433ebc",
+    "docs/v301_phase5b/review.md": "63e0eb463ac9c5458dc6a039b8ab46dc86371ea1ebcd1b5c5b1497f3e6c26ff0",
+    "experiments/configs/v301_caseB_parameter_scenarios_v1.json": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+    "experiments/configs/v301_phase5b_manifest.json": "9e61a2490907e17dc383a6b519c751d69e0bcaf9226d8f89022c9cd321796819",
+    "experiments/configs/v301_phase5b_witness.json": "b8618c55698e6cf2cba3cba04052faf901d2a5175c1583d6dc966b253e7e03dd",
+    "scripts/v301_phase4b.py": "4a6d3d548f4e7c9b48cc60094e8108082e0cca411d48d2f9609a6ffa9bd5b248",
+    "scripts/v301_phase5b.py": "9f19ef050c7e619580a2748f5eac410bb39052e9e838677b7142b90cb987ab94",
+    "scripts/v301_phase5b_math.py": "62b4bea23f33ac4565d1edf69658d1fdf3434fcc58fad35be405b9cc96f63367",
+    "src/prefab_v301/__init__.py": "eb0e4e69510216bc8b9a7dad16fdb4324d357a2129ec12c92883a14c868ba780",
+    "src/prefab_v301/adapter.py": "6f23a2aa1ece9691ac81fe03f7b59203231c4e1b4d1b7fed158ec2ebf5a12087",
+    "src/prefab_v301/direct_audit.py": "82f6c1db38459ff78facd63b1a55ca5e264995518cd11df9dc5f76bcb281449f",
+    "src/prefab_v301/direct_check.py": "82eeea59ab3ecf1a6e463574e743972f82e5983274508c17df88fdefd0eba278",
+    "src/prefab_v301/direct_input.py": "79da73f796639d57e500e4646bee1f23aa6bb2696632043ea23d9593c988bbb6",
+    "src/prefab_v301/direct_milp.py": "cb06fda46db5ac159795ed1e397a91f459851da674861d38b08b82d08dd56b15",
+    "src/prefab_v301/direct_preflight.py": "2eb137d55043473959822930c5f87ab0b1a8840a080848d53fd5dbc50b7f1403",
+    "src/prefab_v301/direct_stages.py": "817ba199122ef0a14d8ee2b9fa5b52db3940813e1182d7b29d1c836dd7b82a07",
+    "src/prefab_v301/formula.py": "2d6e0374e44754357a27a1e38b5cad9172c2fb59c7970cb246aa908348eb9473",
+    "src/prefab_v301/mechanism/benchmark.py": "0d0c9f64cb2d79082d650a6b2e2250daaa6a9038d544d4f7a7f1c9dbb137b0bf",
+    "src/prefab_v301/mechanism/costs.py": "02ad86c48b5195eefdced0db0a52ea063bb75218b27229187eb540b47a94ad76",
+    "src/prefab_v301/mechanism/inputs.py": "2950a03b521147579247638776af8aba8f4c1cec5acae6347f6608df52a88741",
+    "src/prefab_v301/mechanism/models.py": "d8f8aaa14308cecde09bbe52a48709709622b48b26a22c29fad9520a4fbcaf29",
+    "src/prefab_v301/mechanism/plan.py": "6da6ecc47df10ced08e57a928080041c5a045b5a9cf0c94c8462d00ca813dafe",
+    "src/prefab_v301/parameter_mapping.py": "e2cb32cbe5ea41493108b2f4e3e159982854764c32cc7d564047dc6d37aea533",
+    "src/prefab_v301/phase2_identity.py": "7c2244210a2cacb86d77784d20ca14ea0dce4416c83f90089ea4977ea79a9305",
+    "src/prefab_v301/verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c",
+    "tests/test_v301_phase5b.py": "39496dfc503b99099ea3a889727b9d742952493c07d9f267b18a55653dedcbe7"
+  },
+  "version": [
+    13,
+    0,
+    1
+  ]
+}
