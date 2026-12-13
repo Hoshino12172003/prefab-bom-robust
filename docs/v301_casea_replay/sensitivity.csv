@@ -1,0 +1,36 @@
+registered_id,difference_from_BASE,budget,risk_ids,canonical_config_id,compare_once_as,execution_authorized
+BASE,{},1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-539447c305f3c33375dc84abc473035c956cff7e765a888bdb55ccd2039dafc5,BASE,False
+OF.W.1,"{""W"": 19}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-5255c0b130d982b677789cbccdedbb53f07e7889451e3386faeeada04e249177,OF.W.1,False
+OF.W.2,"{""W"": 20}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-d1818b06c76c1923b738a128b1ad7b9f6e44ab0cb182dd5f8fc07ef604f61e1a,OF.W.2,False
+OF.W.3,"{""W"": 21}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-576c1dc82a1ff7621766f644768a6654f3f0ef06857e84f2d2bd3a23be331ed7,OF.W.3,False
+OF.W.4,"{""W"": 22}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-c72d342ea5d06347d9f5cee8b796de37fdbcd56dc2751fb32f6add257d9ad5aa,OF.W.4,False
+OF.release.2,"{""release"": ""R1_L1""}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-d0c634160582a74c10f6b02120f0a09178759e69c71f8b6e78329dfac129099d,OF.release.2,False
+OF.release.3,"{""release"": ""R1_L2""}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-c17d306f7150d465ba5c50ef79a5669f70fb710c6b28a2a60df6592a038cf716,OF.release.3,False
+OF.release.4,"{""release"": ""R1_L4""}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-4fc47aaa9ce54c4d058a014fa657000fd6ecc47c73991cc70943888629fd2c12,OF.release.4,False
+OF.release.5,"{""release"": ""R1_L7""}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-57c4805d0fb7b661cc9bddecd56508cef6f33bc647021cd2561d88cf7be2d771,OF.release.5,False
+OF.beta.1,"{""beta"": 0}",0.0,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-72857ac77837e550feea997249a9e1371c03c9b1a89ef336a83d995f32a66aef,OF.beta.1,False
+OF.beta.2,"{""beta"": 0.5}",0.7375,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-18aab5544132bd57d070a135aab6525a515692e0bb51e2445d03b6db2a4ca6a6,OF.beta.2,False
+OF.beta.3,{},1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-539447c305f3c33375dc84abc473035c956cff7e765a888bdb55ccd2039dafc5,BASE,False
+OF.beta.4,"{""beta"": 1.5}",2.2125,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-2febbbd0b8f132a8e9934b4c3e6121b2de7296bd54486c65fbbdd6aa48444bdf,OF.beta.4,False
+OF.proc_scale.1,"{""proc_scale"": 0.5}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-41e2cf9450df4c061b459bd08932834186fa0464207338e7d18816f27bfed6c7,OF.proc_scale.1,False
+OF.proc_scale.2,{},1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-539447c305f3c33375dc84abc473035c956cff7e765a888bdb55ccd2039dafc5,BASE,False
+OF.proc_scale.3,"{""proc_scale"": 1.5}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-c5ade7686b0f9c07314828ea5125c9c99139da68d09252535a2f3cff73fd3d75,OF.proc_scale.3,False
+OF.risk_panel.2,"{""risk_panel"": ""FULL_ONLY""}",1.475,NR|S_FULL|P_FULL|T_FULL,V301-A-d76b4422cf4aff640d2e9126c65103629339d707e91785a7fd04cd9ebd52a92b,OF.risk_panel.2,False
+OF.risk_duration_shift.2,"{""risk_duration_shift"": 2}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-9106a85449cb59d4a0eeddfc843663b0d33e48a3e3200d0621bb4052d942b597,OF.risk_duration_shift.2,False
+OF.recovery_override.1,"{""recovery_override"": 0}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-1661a2bb0f3af18c9573d08c9bb9eda0e769cd98f46b1afedc60f2bafe74c2d2,OF.recovery_override.1,False
+OF.recovery_override.3,"{""recovery_override"": 4}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-aeac05dba9b8946f2a2506b09a0061658f0ff7bd8ee25d3325a2538d883f9385,OF.recovery_override.3,False
+OF.plan_mode.2,"{""plan_mode"": ""FIXED""}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-64313de96c9e9831528a4448fd2cbbd0a5683d3180d4bd85f8e1c6e072a24d75,OF.plan_mode.2,False
+OF.eval_H.1,"{""eval_H"": 15}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-0831fa456e3cd6db9c4f18298be6ef7b937c94294fd61f68ce75d517eb6ca742,OF.eval_H.1,False
+OF.eval_H.2,"{""eval_H"": 24}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-86a37ae05bd6f81ad129ac2df7ee69cc192ec3f3c998974b92d592f5cd9ba4ed,OF.eval_H.2,False
+OF.alpha_supply.1,"{""alpha_supply"": 0}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-37a41699e713ee8e589670246f332066613b5113c0d41f8800e9aa4f4f0e1fb7,OF.alpha_supply.1,False
+OF.alpha_supply.2,"{""alpha_supply"": 0.25}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-39deb7c1b62421005673ef455c9f38b639b781e769969bf85dafff2b2aa725e4,OF.alpha_supply.2,False
+OF.alpha_supply.4,"{""alpha_supply"": 0.75}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-77c7941484e1fe82cda26fa4e83f9db389c1358858bd7feabe7f9503895201c1,OF.alpha_supply.4,False
+OF.alpha_supply.5,"{""alpha_supply"": 1}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-cf5f66375c0f3a08968401de3d0659c53c0dba93396cea6071bd52857cb718b1,OF.alpha_supply.5,False
+OF.alpha_processing.1,"{""alpha_processing"": 0}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-d358caa93972a9aef1d671541145bbc29c1ee5df3d82400ac5df4d4d920b251c,OF.alpha_processing.1,False
+OF.alpha_processing.2,"{""alpha_processing"": 0.25}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-55d0850b3c00fdf83de32844a642150d59cbee21bb10139d3d5a2b57b6eae448,OF.alpha_processing.2,False
+OF.alpha_processing.4,"{""alpha_processing"": 0.75}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-c0e05179273f8adfd1b813d6282373e126d98ba3ed28272b7557e3d46b9df86e,OF.alpha_processing.4,False
+OF.alpha_processing.5,"{""alpha_processing"": 1}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-d8e4582085c95e019ebbcc64ad35267fe483a1a311e7e8efab00989aaef93e87,OF.alpha_processing.5,False
+OF.alpha_transport.1,"{""alpha_transport"": 0}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-b10a37f22aa99d47b28a77d5457ed364c0148d017922d8bf9b0af0092bfc1f94,OF.alpha_transport.1,False
+OF.alpha_transport.2,"{""alpha_transport"": 0.25}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-d00d79e8da8183ad2cf4caad86d5bd1770eab59f99e4f3cc57f548576f30706c,OF.alpha_transport.2,False
+OF.alpha_transport.4,"{""alpha_transport"": 0.75}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-ac30d8a7886f6f27cf9fde70814131a6ccc556bdfb0c5144aa7f125a45ecb495,OF.alpha_transport.4,False
+OF.alpha_transport.5,"{""alpha_transport"": 1}",1.475,NR|S_MED|S_HIGH|P_MED|P_HIGH|T_MED|T_HIGH,V301-A-147884639e4c6d5c03d0e1cf83a3d0af5e5e5a789471b3a43bed91d2250a786a,OF.alpha_transport.5,False
