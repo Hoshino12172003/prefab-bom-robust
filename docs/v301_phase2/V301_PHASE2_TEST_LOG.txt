@@ -1,0 +1,81 @@
+COMMAND: python docs/v301_independent_pre_solve_audit/enumerate_witnesses.py C:\Users\HUJIAX~1\AppData\Local\Temp\v301_phase2_20261212\fresh-5ed3c64c-769f-4953-8a8d-51098c1be01a
+G1: 20 terminal rows; 216 timed PRE schedules
+G2: 42 calendar/ordering rows, including no-order and rejected entries
+B_T3_N2_K0 [(1, [(0, 1, 1)]), (1, [(0, 1, 1)]), ('7/2', [(0, 1, 1)])]
+B_T3_N2_K1 [(1, [(0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (2, 0, 0)]), (1, [(0, 1, 1), (1, 0, 1), (1, 1, 0), (2, 0, 0)]), ('5/2', [(2, 0, 0)])]
+COMMAND: python docs/v301_independent_pre_solve_audit/verify_witnesses.py C:\Users\HUJIAX~1\AppData\Local\Temp\v301_phase2_20261212\fresh-5ed3c64c-769f-4953-8a8d-51098c1be01a --write-ledger
+B_T3_N2_K0 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+B_T3_N2_K1 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+G1 verified 216 PRE traces in both clocks; 294 POST scenario/date witnesses
+B_BUY_RECOVERY_START clock placements and feasible traces verified ('0', '1', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_START clock placements and feasible traces verified ('1', '0', '1') (original-PDF BD: 0 )
+B_BUY_RECOVERY_RECEIPT clock placements and feasible traces verified ('1', '0', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_RECEIPT clock placements and feasible traces verified ('0', '2', '0') (original-PDF BD: 1 )
+G2 verified 42 legal/rejected date entries, including 32 feasible inventory ledgers
+Independent certificate checks exit code: 0
+COMMAND: python -m pytest -p no:cacheprovider -vv -ra tests/test_v301_unified_input.py tests/test_v301_direct_preflight.py tests/test_v301_phase2_bindings.py tests/test_v301_phase2_identity.py
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.6.0 -- C:\Program Files\Python312\python.exe
+rootdir: D:\chatgpt\供给侧BOM\prefab-bom-robust
+configfile: pyproject.toml
+collecting ... collected 56 items
+
+tests/test_v301_unified_input.py::test_parameter_contract_and_generated_crosswalk PASSED [  1%]
+tests/test_v301_unified_input.py::test_frozen_case_isolation PASSED      [  3%]
+tests/test_v301_unified_input.py::test_hash_mismatch_rejected PASSED     [  5%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[None] PASSED [  7%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[-1] PASSED [  8%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[2.5] PASSED [ 10%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[True] PASSED [ 12%]
+tests/test_v301_unified_input.py::test_missing_required_field_is_reported PASSED [ 14%]
+tests/test_v301_unified_input.py::test_all_experiment_settings_materialize PASSED [ 16%]
+tests/test_v301_unified_input.py::test_equivalent_serialized_setting_ids_stay_distinct PASSED [ 17%]
+tests/test_v301_unified_input.py::test_a_bom_capacity_history_and_all_release_overlays PASSED [ 19%]
+tests/test_v301_unified_input.py::test_procurement_clock_conflict_is_explicit PASSED [ 21%]
+tests/test_v301_unified_input.py::test_case_a_group_bto_classes_have_independent_release_inputs PASSED [ 23%]
+tests/test_v301_unified_input.py::test_a_path_windows_and_reference_cost PASSED [ 25%]
+tests/test_v301_unified_input.py::test_original_planned_flows_remain_separate PASSED [ 26%]
+tests/test_v301_unified_input.py::test_combined_stock_and_duplicate_lot_rejections PASSED [ 28%]
+tests/test_v301_unified_input.py::test_missing_or_blank_unit_rejected PASSED [ 30%]
+tests/test_v301_unified_input.py::test_a_zero_lead_seat_before_group_assembly PASSED [ 32%]
+tests/test_v301_unified_input.py::test_recovery_events_aliases_and_known_catalog_counts[0-222] PASSED [ 33%]
+tests/test_v301_unified_input.py::test_recovery_events_aliases_and_known_catalog_counts[1-143] PASSED [ 35%]
+tests/test_v301_unified_input.py::test_recovery_endpoint_and_shipping_lag PASSED [ 37%]
+tests/test_v301_unified_input.py::test_rm_wrong_risk_recovery_step_is_rejected PASSED [ 39%]
+tests/test_v301_unified_input.py::test_case_b_independent_bom_and_competing_capacity PASSED [ 41%]
+tests/test_v301_unified_input.py::test_one_g_cannot_make_two_modules PASSED [ 42%]
+tests/test_v301_unified_input.py::test_invalid_transport_or_zero_lead_cycle PASSED [ 44%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[OEM_A_short_W] PASSED [ 46%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[POST_before_arrival] PASSED [ 48%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[PRE_day_zero] PASSED [ 50%]
+tests/test_v301_unified_input.py::test_case_b_210_legal_terminal_combinations_and_budget PASSED [ 51%]
+tests/test_v301_unified_input.py::test_case_b_partial_companion_and_bto_disallow_fake_delivery PASSED [ 53%]
+tests/test_v301_unified_input.py::test_fixed_share_mask_and_case_b_nonbinding_cap PASSED [ 55%]
+tests/test_v301_unified_input.py::test_restricted_witness_all_policy_sets_and_physical_response PASSED [ 57%]
+tests/test_v301_unified_input.py::test_joint_recourse_requires_each_scenario_to_pass_both_locks PASSED [ 58%]
+tests/test_v301_unified_input.py::test_b_release_and_terminal_backlog_are_day_indexed PASSED [ 60%]
+tests/test_v301_direct_preflight.py::test_all_historical_ids_and_partition PASSED [ 62%]
+tests/test_v301_direct_preflight.py::test_numeric_types_and_seed_identity_are_separate PASSED [ 64%]
+tests/test_v301_direct_preflight.py::test_genuine_inputs_change_mathematical_hash PASSED [ 66%]
+tests/test_v301_direct_preflight.py::test_manifest_hashes_limits_and_authorization PASSED [ 67%]
+tests/test_v301_direct_preflight.py::test_supplied_stage_optima_are_physically_attained PASSED [ 69%]
+tests/test_v301_direct_preflight.py::test_ineligible_day_zero_slot_and_incomparable_order_clocks PASSED [ 71%]
+tests/test_v301_phase2_bindings.py::test_A_only_B_assembly_cannot_deliver_A PASSED [ 73%]
+tests/test_v301_phase2_bindings.py::test_A_original_cross_configuration_alias_rejected_even_in_standalone_replay PASSED [ 75%]
+tests/test_v301_phase2_bindings.py::test_B_one_pooled_vehicle_cannot_be_allocated_twice PASSED [ 76%]
+tests/test_v301_phase2_bindings.py::test_C_each_configuration_draws_its_own_qualified_stock PASSED [ 78%]
+tests/test_v301_phase2_bindings.py::test_D_two_completed_units_in_compatible_pool_can_go_to_two_orders PASSED [ 80%]
+tests/test_v301_phase2_bindings.py::test_E_same_configuration_different_dates_keeps_dedicated_states_by_default PASSED [ 82%]
+tests/test_v301_phase2_bindings.py::test_E_compatible_pooled_orders_keep_release_and_deadline_identity PASSED [ 83%]
+tests/test_v301_phase2_bindings.py::test_F_assembly_consumption_and_delivery_quantity_must_balance PASSED [ 85%]
+tests/test_v301_phase2_bindings.py::test_F_wrong_bom_cannot_create_a_qualified_vehicle PASSED [ 87%]
+tests/test_v301_phase2_bindings.py::test_bd_manual_close_schedule[2-0] PASSED [ 89%]
+tests/test_v301_phase2_bindings.py::test_bd_manual_close_schedule[3-1] PASSED [ 91%]
+tests/test_v301_phase2_bindings.py::test_bd_manual_close_schedule[4-2] PASSED [ 92%]
+tests/test_v301_phase2_bindings.py::test_bd_manual_close_schedule[None-3] PASSED [ 94%]
+tests/test_v301_phase2_identity.py::test_new_phase2_artifacts_are_reproducible_and_unauthorized PASSED [ 96%]
+tests/test_v301_phase2_identity.py::test_phase2_chain_uses_custom_formula_and_resolved_predecessor_hash PASSED [ 98%]
+tests/test_v301_phase2_identity.py::test_only_four_second_levels_change_against_historical_pdf PASSED [100%]
+
+============================= 56 passed in 6.00s ==============================
+PYTEST EXIT CODE: 0

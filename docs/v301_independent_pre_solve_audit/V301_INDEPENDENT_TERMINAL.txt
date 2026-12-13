@@ -1,0 +1,20 @@
+COMMAND: python docs/v301_independent_pre_solve_audit/enumerate_witnesses.py C:\Users\HUJIAX~1\AppData\Local\Temp\v301_independent_pre_solve_20261212\finalcert-a3f51baa-85ad-4a0b-b194-2a882be87639
+G1: 20 terminal rows; 216 timed PRE schedules
+G2: 42 calendar/ordering rows, including no-order and rejected entries
+B_T3_N2_K0 [(1, [(0, 1, 1)]), (1, [(0, 1, 1)]), ('7/2', [(0, 1, 1)])]
+B_T3_N2_K1 [(1, [(0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (2, 0, 0)]), (1, [(0, 1, 1), (1, 0, 1), (1, 1, 0), (2, 0, 0)]), ('5/2', [(2, 0, 0)])]
+COMMAND: python docs/v301_independent_pre_solve_audit/verify_witnesses.py C:\Users\HUJIAX~1\AppData\Local\Temp\v301_independent_pre_solve_20261212\finalcert-a3f51baa-85ad-4a0b-b194-2a882be87639 --write-ledger
+B_T3_N2_K0 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+B_T3_N2_K1 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+G1 verified 216 PRE traces in both clocks; 294 POST scenario/date witnesses
+B_BUY_RECOVERY_START clock placements and feasible traces verified ('0', '1', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_START clock placements and feasible traces verified ('1', '0', '1') (original-PDF BD: 0 )
+B_BUY_RECOVERY_RECEIPT clock placements and feasible traces verified ('1', '0', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_RECEIPT clock placements and feasible traces verified ('0', '2', '0') (original-PDF BD: 1 )
+G2 verified 42 legal/rejected date entries, including 32 feasible inventory ledgers
+COMMAND: python docs/v301_independent_pre_solve_audit/probe_adapter.py
+verified fixed source identities: 18
+BTO-SHARED-STATE: validation accepts duplicated order shipment state; only B assembly credits an A delivery
+JOINT-REPLAY: rejects missing prepared material: insufficient stock before ASSEMBLE_A day 0: ('O', 'M_A')
+RECEIPT: intentionally unavailable in adapter: unsupported resource timing contract
+EXIT CODE: 0

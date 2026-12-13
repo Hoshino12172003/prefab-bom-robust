@@ -1,0 +1,4137 @@
+{
+  "calls": [
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_T3_N2_K0-L1",
+      "call_sha256": "0381fb071d40ad4a6e179476efc1dbf5b1424b20585d8aecb902493e033f793f",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {},
+      "mathematical_input_sha256": "114180dcc9ce6c6f487112c8b808438cce914ff466215e6adbf3d16beff0baae",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_T3_N2_K0-L1",
+      "call_id": "B_T3_N2_K0-L2",
+      "call_sha256": "9fcd2aa3b8103ed78050afa1cd27d0fd2936746a8afe64088c40edbaffac9998",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {
+        "1": 1
+      },
+      "mathematical_input_sha256": "114180dcc9ce6c6f487112c8b808438cce914ff466215e6adbf3d16beff0baae",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_T3_N2_K0-L2",
+      "call_id": "B_T3_N2_K0-L3",
+      "call_sha256": "d75d714b43840a61e1df84b3c823530b68166104421726dc5eeb17da4a6f2397",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": {
+        "rational": [
+          7,
+          2
+        ]
+      },
+      "fixture_id": "B_T3_N2_K0",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {
+        "1": 1,
+        "2": 1
+      },
+      "mathematical_input_sha256": "114180dcc9ce6c6f487112c8b808438cce914ff466215e6adbf3d16beff0baae",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    },
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_T3_N2_K1-L1",
+      "call_sha256": "8143a6790e0300842352fa5b0f0b3edcf177ab26837cc9d304f2eb5296cff230",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {},
+      "mathematical_input_sha256": "9eca61ac2fc3a490e99d68691d62173622de3782ff40e5f6fffec26cb3b51088",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_T3_N2_K1-L1",
+      "call_id": "B_T3_N2_K1-L2",
+      "call_sha256": "decbc7c2b55ed1805cbc26641f40c6e30474137475cd970328e4f8188b4cb2ee",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {
+        "1": 1
+      },
+      "mathematical_input_sha256": "9eca61ac2fc3a490e99d68691d62173622de3782ff40e5f6fffec26cb3b51088",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_T3_N2_K1-L2",
+      "call_id": "B_T3_N2_K1-L3",
+      "call_sha256": "7b8c6f26ae73f644ecb7e99b574de09f04976487636a990e034144fcd0ccfd27",
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": {
+        "rational": [
+          5,
+          2
+        ]
+      },
+      "fixture_id": "B_T3_N2_K1",
+      "gate": "G1_CLOCK_INVARIANT",
+      "locks": {
+        "1": 1,
+        "2": 1
+      },
+      "mathematical_input_sha256": "9eca61ac2fc3a490e99d68691d62173622de3782ff40e5f6fffec26cb3b51088",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    },
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_BUY_RECOVERY_START-L1",
+      "call_sha256": "9b20bac7249b20ff62a030d61e6913e50d8868837efa492c0425b649526ef9c7",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {},
+      "mathematical_input_sha256": "7b28baee2d0d990d8b6b3ea6576dff9b9a941eaa25a57c04148f1388120a23c7",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_RECOVERY_START-L1",
+      "call_id": "B_BUY_RECOVERY_START-L2",
+      "call_sha256": "794c0f4bdf9f3aa056e2287f9178b5d820207380ff4b1d507b57dd1caca58c2c",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 0
+      },
+      "mathematical_input_sha256": "7b28baee2d0d990d8b6b3ea6576dff9b9a941eaa25a57c04148f1388120a23c7",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_RECOVERY_START-L2",
+      "call_id": "B_BUY_RECOVERY_START-L3",
+      "call_sha256": "613ec5bcb6770614063218b1e3b56509dbd18c9a4d0f8f88445fce2c206a39d5",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 0,
+        "2": 1
+      },
+      "mathematical_input_sha256": "7b28baee2d0d990d8b6b3ea6576dff9b9a941eaa25a57c04148f1388120a23c7",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    },
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_BUY_BOUNDARY_START-L1",
+      "call_sha256": "02da6e890942e60ce9cc557c142f8e6944baa283a995ca56163cdcb13060ba95",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {},
+      "mathematical_input_sha256": "841ba1ce4ff819c79652c058d992714583312174b7f1f12c3a3956fe73216810",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_BOUNDARY_START-L1",
+      "call_id": "B_BUY_BOUNDARY_START-L2",
+      "call_sha256": "51002d5069c0caeb6e64ced554a8d2cd6cb496dff2c812fe6a80e5043c2d0797",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 1
+      },
+      "mathematical_input_sha256": "841ba1ce4ff819c79652c058d992714583312174b7f1f12c3a3956fe73216810",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_BOUNDARY_START-L2",
+      "call_id": "B_BUY_BOUNDARY_START-L3",
+      "call_sha256": "e5cc2ec4c1e02ab6a750c0e6eab60a8ae0b0ef4a94cb070d1444ebda995881dd",
+      "clock": "START",
+      "eligibility": "DIRECT_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 1,
+        "2": 0
+      },
+      "mathematical_input_sha256": "841ba1ce4ff819c79652c058d992714583312174b7f1f12c3a3956fe73216810",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    },
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_BUY_RECOVERY_RECEIPT-L1",
+      "call_sha256": "94e2abbfaa1d30a2a606bb197c1b97b9ff4cecd6100f5e30d4ecd0dc46381c48",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 1,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {},
+      "mathematical_input_sha256": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_RECOVERY_RECEIPT-L1",
+      "call_id": "B_BUY_RECOVERY_RECEIPT-L2",
+      "call_sha256": "54a6b7cd9d565acd78e0f4a9f2c3744622199e159590919f2d5d019cd8110e67",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 1
+      },
+      "mathematical_input_sha256": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_RECOVERY_RECEIPT-L2",
+      "call_id": "B_BUY_RECOVERY_RECEIPT-L3",
+      "call_sha256": "bb4e540da1eb3bb4a37deeb3e04000e6675975902f98f2703146b58e30bc9406",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 1,
+        "2": 0
+      },
+      "mathematical_input_sha256": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    },
+    {
+      "attainment_requires_prior_certificates": null,
+      "call_id": "B_BUY_BOUNDARY_RECEIPT-L1",
+      "call_sha256": "9dc04082e4f15c18fbab3793ee0327fd78a2607e0f030186f7ddb17ac8c5e12e",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {},
+      "mathematical_input_sha256": "464375fe102a10883f9837b24355d4a6e71ae270b7e6d41699e5aaa5b132b75a",
+      "objective": "MAX_MIN_ON_TIME_VEHICLES",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 1
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_BOUNDARY_RECEIPT-L1",
+      "call_id": "B_BUY_BOUNDARY_RECEIPT-L2",
+      "call_sha256": "4c058fbc7593b2b18a9cc7fa6765b3772d8ac1648277a40accb237a5752747fb",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 2,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 0
+      },
+      "mathematical_input_sha256": "464375fe102a10883f9837b24355d4a6e71ae270b7e6d41699e5aaa5b132b75a",
+      "objective": "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 2
+    },
+    {
+      "attainment_requires_prior_certificates": "B_BUY_BOUNDARY_RECEIPT-L2",
+      "call_id": "B_BUY_BOUNDARY_RECEIPT-L3",
+      "call_sha256": "fbe5cc1fe8c0f56e19210ca9edee1c0c83cc07d173cdfb5260590620acf4f0cf",
+      "clock": "RECEIPT",
+      "eligibility": "RECEIPT_CLOCK_BACKEND_REQUIRED",
+      "execution_authorized": false,
+      "expected_stage_optimum": 0,
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "locks": {
+        "1": 0,
+        "2": 2
+      },
+      "mathematical_input_sha256": "464375fe102a10883f9837b24355d4a6e71ae270b7e6d41699e5aaa5b132b75a",
+      "objective": "MIN_PRE_INCREMENTAL_COST",
+      "profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+      "source_identity": {
+        "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+        "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+        "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+        "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+        "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+        "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+      },
+      "stage": 3
+    }
+  ],
+  "case_a_solver_calls_planned": 0,
+  "do_not_continue_after_failed_certificate": true,
+  "execution_authorized": false,
+  "fixtures": [
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [
+          [
+            -3,
+            "BUY_G",
+            2
+          ],
+          [
+            -2,
+            "SHIP_G",
+            2
+          ],
+          [
+            -1,
+            "MAKE_A",
+            1
+          ],
+          [
+            -1,
+            "MAKE_B",
+            1
+          ]
+        ],
+        "attaining_scenario_ledger": {
+          "A_OPEN": {
+            "deliveries": {
+              "A": 2,
+              "B": 3
+            },
+            "post_starts": [
+              [
+                0,
+                "SHIP_A",
+                1
+              ],
+              [
+                0,
+                "SHIP_B",
+                1
+              ],
+              [
+                2,
+                "ASSEMBLE_A",
+                1
+              ],
+              [
+                3,
+                "ASSEMBLE_B",
+                1
+              ]
+            ]
+          },
+          "B_OPEN": {
+            "deliveries": {
+              "A": 3,
+              "B": 2
+            },
+            "post_starts": [
+              [
+                0,
+                "SHIP_B",
+                1
+              ],
+              [
+                0,
+                "SHIP_A",
+                1
+              ],
+              [
+                2,
+                "ASSEMBLE_B",
+                1
+              ],
+              [
+                3,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          }
+        },
+        "enumerated_policies": 10,
+        "level_1_policies": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "level_2_policies": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "level_3_policies": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "z1": 1,
+        "z2": 1,
+        "z3": {
+          "rational": [
+            7,
+            2
+          ]
+        }
+      },
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "fixture_id": "B_T3_N2_K0",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "k": 0,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 0,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "O",
+            "H_B",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 2,
+            "id": "A",
+            "release": 0
+          },
+          {
+            "assembly": "ASSEMBLE_B",
+            "delivery_state": [
+              "O",
+              "P_B"
+            ],
+            "demand": 1,
+            "due": 2,
+            "id": "B",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "A_OPEN": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              0,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "B_OPEN": {
+            "ASM_A": [
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              0,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 0,
+        "pre_activity_ids": [
+          "BUY_G",
+          "SHIP_G",
+          "MAKE_A",
+          "MAKE_B",
+          "SHIP_A",
+          "SHIP_B"
+        ],
+        "pre_budget": 8,
+        "pre_buy_receipt_capacity": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "pre_buy_receipt_days": [
+          -4,
+          -3,
+          -2,
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "pre_start_capacity": {
+          "BUY": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "PROC": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "TO": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "UT": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "pre_total_purchase": 2,
+        "protection_terminal": [
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ]
+        ],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "T3_THREE_LEVEL",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G1_CLOCK_INVARIANT",
+      "math_sha256": "114180dcc9ce6c6f487112c8b808438cce914ff466215e6adbf3d16beff0baae",
+      "reference_sha256": "b31c9d1aff87be3692580ae847f21b259705599855923f207123b3dd15dab535"
+    },
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [
+          [
+            -2,
+            "BUY_G",
+            2
+          ],
+          [
+            -1,
+            "SHIP_G",
+            2
+          ]
+        ],
+        "attaining_scenario_ledger": {
+          "A_OPEN": {
+            "deliveries": {
+              "A": 2,
+              "B": 3
+            },
+            "post_starts": [
+              [
+                0,
+                "MAKE_A",
+                1
+              ],
+              [
+                1,
+                "MAKE_B",
+                1
+              ],
+              [
+                1,
+                "SHIP_A",
+                1
+              ],
+              [
+                2,
+                "SHIP_B",
+                1
+              ],
+              [
+                2,
+                "ASSEMBLE_A",
+                1
+              ],
+              [
+                3,
+                "ASSEMBLE_B",
+                1
+              ]
+            ]
+          },
+          "B_OPEN": {
+            "deliveries": {
+              "A": 3,
+              "B": 2
+            },
+            "post_starts": [
+              [
+                0,
+                "MAKE_B",
+                1
+              ],
+              [
+                1,
+                "MAKE_A",
+                1
+              ],
+              [
+                1,
+                "SHIP_B",
+                1
+              ],
+              [
+                2,
+                "SHIP_A",
+                1
+              ],
+              [
+                2,
+                "ASSEMBLE_B",
+                1
+              ],
+              [
+                3,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          }
+        },
+        "enumerated_policies": 10,
+        "level_1_policies": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "level_2_policies": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "level_3_policies": [
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "z1": 1,
+        "z2": 1,
+        "z3": {
+          "rational": [
+            5,
+            2
+          ]
+        }
+      },
+      "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+      "fixture_id": "B_T3_N2_K1",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "START_AND_RECEIPT_PROVEN_EQUIVALENT",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "k": 1,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 0,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "O",
+            "H_B",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 2,
+            "id": "A",
+            "release": 0
+          },
+          {
+            "assembly": "ASSEMBLE_B",
+            "delivery_state": [
+              "O",
+              "P_B"
+            ],
+            "demand": 1,
+            "due": 2,
+            "id": "B",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "A_OPEN": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "B_OPEN": {
+            "ASM_A": [
+              0,
+              0,
+              0,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              1,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 0,
+        "pre_activity_ids": [
+          "BUY_G",
+          "SHIP_G",
+          "MAKE_A",
+          "MAKE_B",
+          "SHIP_A",
+          "SHIP_B"
+        ],
+        "pre_budget": 8,
+        "pre_buy_receipt_capacity": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "pre_buy_receipt_days": [
+          -4,
+          -3,
+          -2,
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "pre_start_capacity": {
+          "BUY": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "PROC": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "TO": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "UT": [
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        "pre_total_purchase": 2,
+        "protection_terminal": [
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ]
+        ],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "T3_THREE_LEVEL",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G1_CLOCK_INVARIANT",
+      "math_sha256": "9eca61ac2fc3a490e99d68691d62173622de3782ff40e5f6fffec26cb3b51088",
+      "reference_sha256": "8d8e7ac1f4f4253ef579f76614f072b321b709d6ed42315447045c99caa682b6"
+    },
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [],
+        "attaining_scenario_ledger": {
+          "NR": {
+            "deliveries": {
+              "A": 4
+            },
+            "post_starts": [
+              [
+                0,
+                "BUY_G",
+                1
+              ],
+              [
+                1,
+                "SHIP_G",
+                1
+              ],
+              [
+                2,
+                "MAKE_A",
+                1
+              ],
+              [
+                3,
+                "SHIP_A",
+                1
+              ],
+              [
+                4,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          },
+          "SUPPLY_RECOVERY": {
+            "deliveries": {
+              "A": 6
+            },
+            "post_starts": [
+              [
+                2,
+                "BUY_G",
+                1
+              ],
+              [
+                3,
+                "SHIP_G",
+                1
+              ],
+              [
+                4,
+                "MAKE_A",
+                1
+              ],
+              [
+                5,
+                "SHIP_A",
+                1
+              ],
+              [
+                6,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          }
+        },
+        "z1": 0,
+        "z2": 1,
+        "z3": 0
+      },
+      "clock": "START",
+      "fixture_id": "B_BUY_RECOVERY_START",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "START",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 0,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 5,
+            "id": "A",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "NR": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "SUPPLY_RECOVERY": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 1,
+        "pre_activity_ids": [],
+        "pre_budget": 0,
+        "pre_buy_receipt_capacity": [
+          0,
+          0
+        ],
+        "pre_buy_receipt_days": [
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -1
+        ],
+        "pre_start_capacity": {},
+        "pre_total_purchase": 0,
+        "protection_terminal": [],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "RISE_CLOCK",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "math_sha256": "7b28baee2d0d990d8b6b3ea6576dff9b9a941eaa25a57c04148f1388120a23c7",
+      "reference_sha256": "00a0819f7859fbb75b9fad82b6521bfe862b5a364835af90f2b0b52dc6624be2"
+    },
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [
+          [
+            -1,
+            "BUY_G",
+            1
+          ]
+        ],
+        "attaining_scenario_ledger": {
+          "NO_POST_ACQUISITION": {
+            "deliveries": {
+              "A": 3
+            },
+            "post_starts": [
+              [
+                0,
+                "SHIP_G",
+                1
+              ],
+              [
+                1,
+                "MAKE_A",
+                1
+              ],
+              [
+                2,
+                "SHIP_A",
+                1
+              ],
+              [
+                3,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          }
+        },
+        "level_1_policies": [
+          [
+            1
+          ]
+        ],
+        "level_2_policies": [
+          [
+            1
+          ]
+        ],
+        "level_3_policies": [
+          [
+            1
+          ]
+        ],
+        "starts_reviewed": [
+          {
+            "arrival": -1,
+            "cost": {
+              "rational": [
+                17,
+                16
+              ]
+            },
+            "quota": 0,
+            "start": -2
+          },
+          {
+            "arrival": "0-",
+            "cost": 1,
+            "quota": 1,
+            "start": -1
+          }
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": 1
+      },
+      "clock": "START",
+      "fixture_id": "B_BUY_BOUNDARY_START",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "START",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 0,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 3,
+            "id": "A",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "NO_POST_ACQUISITION": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 0,
+        "pre_activity_ids": [
+          "BUY_G"
+        ],
+        "pre_budget": 1,
+        "pre_buy_receipt_capacity": [
+          0,
+          1,
+          0
+        ],
+        "pre_buy_receipt_days": [
+          -2,
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -2,
+          -1
+        ],
+        "pre_start_capacity": {
+          "BUY": [
+            0,
+            1
+          ]
+        },
+        "pre_total_purchase": 1,
+        "protection_terminal": [
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "BOUNDARY_BUDGET",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "math_sha256": "841ba1ce4ff819c79652c058d992714583312174b7f1f12c3a3956fe73216810",
+      "reference_sha256": "c921314b1c7ba87733cf11de0075f0dc359f6c78eb70546fa068ca5fb23b2055"
+    },
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [],
+        "attaining_scenario_ledger": {
+          "NR": {
+            "deliveries": {
+              "A": 4
+            },
+            "post_starts": [
+              [
+                0,
+                "BUY_G",
+                1
+              ],
+              [
+                1,
+                "SHIP_G",
+                1
+              ],
+              [
+                2,
+                "MAKE_A",
+                1
+              ],
+              [
+                3,
+                "SHIP_A",
+                1
+              ],
+              [
+                4,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          },
+          "SUPPLY_RECOVERY": {
+            "deliveries": {
+              "A": 5
+            },
+            "post_starts": [
+              [
+                1,
+                "BUY_G",
+                1
+              ],
+              [
+                2,
+                "SHIP_G",
+                1
+              ],
+              [
+                3,
+                "MAKE_A",
+                1
+              ],
+              [
+                4,
+                "SHIP_A",
+                1
+              ],
+              [
+                5,
+                "ASSEMBLE_A",
+                1
+              ]
+            ]
+          }
+        },
+        "z1": 1,
+        "z2": 0,
+        "z3": 0
+      },
+      "clock": "RECEIPT",
+      "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "RECEIPT",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 1,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 5,
+            "id": "A",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "NR": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          "SUPPLY_RECOVERY": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 1,
+        "pre_activity_ids": [],
+        "pre_budget": 0,
+        "pre_buy_receipt_capacity": [
+          0,
+          0
+        ],
+        "pre_buy_receipt_days": [
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -1
+        ],
+        "pre_start_capacity": {},
+        "pre_total_purchase": 0,
+        "protection_terminal": [],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "RISE_CLOCK",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "math_sha256": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+      "reference_sha256": "e698e31bd6b28f933276de2640d9dc6548ba202af768a585c872f54e956751ca"
+    },
+    {
+      "analytic_reference": {
+        "attaining_pre_starts": [],
+        "attaining_scenario_ledger": {
+          "NO_POST_ACQUISITION": {
+            "deliveries": {
+              "A": null
+            },
+            "post_starts": []
+          }
+        },
+        "level_1_policies": [
+          [
+            0
+          ]
+        ],
+        "level_2_policies": [
+          [
+            0
+          ]
+        ],
+        "level_3_policies": [
+          [
+            0
+          ]
+        ],
+        "starts_reviewed": [
+          {
+            "arrival": -1,
+            "cost": {
+              "rational": [
+                17,
+                16
+              ]
+            },
+            "quota": 1,
+            "start": -2
+          },
+          {
+            "arrival": "0-",
+            "cost": 1,
+            "quota": 0,
+            "start": -1
+          }
+        ],
+        "z1": 0,
+        "z2": 2,
+        "z3": 0
+      },
+      "clock": "RECEIPT",
+      "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+      "formal_case": false,
+      "full_input": {
+        "E": 0,
+        "activity_rows": [
+          {
+            "id": "BUY_G",
+            "inputs": [],
+            "lead": 1,
+            "outputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": 1,
+            "usage": {
+              "BUY": 1
+            }
+          },
+          {
+            "id": "SHIP_G",
+            "inputs": [
+              [
+                "U",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "UT": 1
+            }
+          },
+          {
+            "id": "MAKE_A",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "MAKE_B",
+            "inputs": [
+              [
+                "T",
+                "G",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                2
+              ]
+            },
+            "usage": {
+              "PROC": 1
+            }
+          },
+          {
+            "id": "SHIP_A",
+            "inputs": [
+              [
+                "T",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "SHIP_B",
+            "inputs": [
+              [
+                "T",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 1,
+            "outputs": [
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "phase": "PRE_POST",
+            "prep_incremental_cost": {
+              "rational": [
+                1,
+                4
+              ]
+            },
+            "usage": {
+              "TO": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_A",
+            "inputs": [
+              [
+                "O",
+                "H_A",
+                1
+              ],
+              [
+                "O",
+                "M_A",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_A",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_A": 1,
+              "ASSEMBLY": 1
+            }
+          },
+          {
+            "id": "ASSEMBLE_B",
+            "inputs": [
+              [
+                "O",
+                "H_B",
+                1
+              ],
+              [
+                "O",
+                "M_B",
+                1
+              ]
+            ],
+            "lead": 0,
+            "outputs": [
+              [
+                "O",
+                "P_B",
+                1
+              ]
+            ],
+            "phase": "POST_ONLY",
+            "prep_incremental_cost": null,
+            "usage": {
+              "ASM_B": 1,
+              "ASSEMBLY": 1
+            }
+          }
+        ],
+        "backlog_priority": "lock worst on-time then minimize worst BD then lock both and minimize PRE cost",
+        "clock": "RECEIPT",
+        "contract_charge_offset": 0,
+        "cost_scope": "incremental PRE including holding only",
+        "day_order": "PRE complete through 0-minus; POST arrivals then zero-lead then other starts then delivery and close",
+        "domain": "integer",
+        "historical_pipeline": [],
+        "holding_cost": {
+          "rational": [
+            1,
+            16
+          ]
+        },
+        "item_cap": 24,
+        "legal_states": [
+          [
+            "O",
+            "H_A"
+          ],
+          [
+            "O",
+            "H_B"
+          ],
+          [
+            "O",
+            "M_A"
+          ],
+          [
+            "O",
+            "M_B"
+          ],
+          [
+            "O",
+            "P_A"
+          ],
+          [
+            "O",
+            "P_B"
+          ],
+          [
+            "T",
+            "G"
+          ],
+          [
+            "T",
+            "M_A"
+          ],
+          [
+            "T",
+            "M_B"
+          ],
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "materialized_purchase_charge_offset": 1,
+        "node_cap": 25,
+        "nodes": [
+          "U",
+          "T",
+          "O"
+        ],
+        "nonpurchase_charge_offset": 0,
+        "normal_opening": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "objectives": [
+          "MAX_MIN_ON_TIME_VEHICLES",
+          "MIN_MAX_BACKORDER_VEHICLE_DAYS",
+          "MIN_PRE_INCREMENTAL_COST"
+        ],
+        "orders": [
+          {
+            "assembly": "ASSEMBLE_A",
+            "delivery_state": [
+              "O",
+              "P_A"
+            ],
+            "demand": 1,
+            "due": 3,
+            "id": "A",
+            "release": 0
+          }
+        ],
+        "pipeline_or_setup_fees": 0,
+        "post_backlog_clock": "due through H-1 end-of-day, inclusive",
+        "post_caps": {
+          "NO_POST_ACQUISITION": {
+            "ASM_A": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASM_B": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "ASSEMBLY": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "BUY": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "PROC": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "TO": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "UT": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        "post_days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "post_normal_plan": null,
+        "post_terminal": "no starts with completion after H-1",
+        "post_total_purchase": 0,
+        "pre_activity_ids": [
+          "BUY_G"
+        ],
+        "pre_budget": 1,
+        "pre_buy_receipt_capacity": [
+          0,
+          1,
+          0
+        ],
+        "pre_buy_receipt_days": [
+          -2,
+          -1,
+          "0-"
+        ],
+        "pre_days": [
+          -2,
+          -1
+        ],
+        "pre_start_capacity": {
+          "BUY": [
+            0,
+            1
+          ]
+        },
+        "pre_total_purchase": 1,
+        "protection_terminal": [
+          [
+            "U",
+            "G"
+          ]
+        ],
+        "resources_by_unit": {
+          "ASM_A": "completed vehicle starts per calendar day",
+          "ASM_B": "completed vehicle starts per calendar day",
+          "ASSEMBLY": "completed vehicle starts per calendar day",
+          "BUY": "material starts per calendar day",
+          "PROC": "material starts per calendar day",
+          "TO": "material starts per calendar day",
+          "UT": "material starts per calendar day"
+        },
+        "reveal": "full POST trajectory at 0 after PRE receipts",
+        "test_type": "BOUNDARY_BUDGET",
+        "transfer_from_normal": false,
+        "variant": "INDEPENDENT_SYNTHETIC_DIRECT_VALIDATION_ONLY",
+        "volume_per_in_hand_item": 1
+      },
+      "gate": "G2_CLOCK_DIAGNOSTIC",
+      "math_sha256": "464375fe102a10883f9837b24355d4a6e71ae270b7e6d41699e5aaa5b132b75a",
+      "reference_sha256": "2703f89133d0d6b815dae0ef21e164539a88f8fc37d1f833f45fa79bce2c4098"
+    }
+  ],
+  "full_candidate_config_statistics": {
+    "A": {
+      "compiled_groups": [
+        [
+          "BASE",
+          "OF.beta.3",
+          "OF.proc_scale.2",
+          "OF.ship_scale.2",
+          "OF.acquisition_scale_other.2",
+          "INT.COST.5"
+        ],
+        [
+          "OF.proc_scale.1",
+          "INT.COST.2"
+        ],
+        [
+          "OF.proc_scale.3",
+          "INT.COST.8"
+        ],
+        [
+          "OF.ship_scale.1",
+          "INT.COST.4"
+        ],
+        [
+          "OF.ship_scale.3",
+          "INT.COST.6"
+        ]
+      ],
+      "declared_ids": 89,
+      "numeric_groups": [
+        [
+          "BASE",
+          "OF.beta.3",
+          "OF.proc_scale.2",
+          "OF.ship_scale.2",
+          "OF.acquisition_scale_other.2",
+          "INT.COST.5"
+        ],
+        [
+          "OF.proc_scale.1",
+          "INT.COST.2"
+        ],
+        [
+          "OF.proc_scale.3",
+          "INT.COST.8"
+        ],
+        [
+          "OF.ship_scale.1",
+          "INT.COST.4"
+        ],
+        [
+          "OF.ship_scale.3",
+          "INT.COST.6"
+        ]
+      ],
+      "registered_aliases": 39,
+      "unique_canonical_configs": 80,
+      "unique_mathematical_configurations": 80,
+      "unique_numeric_settings": 80
+    },
+    "B": {
+      "compiled_groups": [
+        [
+          "BASE",
+          "OF.budget.4",
+          "OF.release.3",
+          "OF.proc_scale.2",
+          "OF.ship_scale.2"
+        ],
+        [
+          "OF.risk_availability.4",
+          "OF.g_evt.1"
+        ],
+        [
+          "OF.due.1",
+          "INT.RELEASE_DUE.4",
+          "INT.RELEASE_DUE.7"
+        ]
+      ],
+      "declared_ids": 80,
+      "numeric_groups": [
+        [
+          "BASE",
+          "OF.budget.4",
+          "OF.proc_scale.2",
+          "OF.ship_scale.2"
+        ]
+      ],
+      "registered_aliases": 36,
+      "unique_canonical_configs": 73,
+      "unique_mathematical_configurations": 73,
+      "unique_numeric_settings": 77
+    }
+  },
+  "gates": {
+    "G1_CLOCK_INVARIANT": {
+      "call_cap": 6,
+      "execution_authorized": false
+    },
+    "G2_CLOCK_DIAGNOSTIC": {
+      "call_cap": 12,
+      "execution_authorized": false,
+      "requires_new_authorization": true
+    }
+  },
+  "observed": {
+    "gurobi_initializations": 0,
+    "optimize_calls": 0,
+    "requested_tasks_executed": 0
+  },
+  "planned_calls": 18,
+  "run_profile": {
+    "algorithm": "Direct finite-scenario integer extensive form",
+    "execute_on_timeout": false,
+    "feasibility_tol": {
+      "rational": [
+        1,
+        100000000
+      ]
+    },
+    "int_feas_tol": {
+      "rational": [
+        1,
+        1000000000
+      ]
+    },
+    "mip_gap": 0,
+    "mip_gap_abs": 0,
+    "retry_limit": 0,
+    "seed": 0,
+    "solver_mem_gb": 2,
+    "solver_soft_mem_gb": 1,
+    "solver_version": null,
+    "status": "PROPOSED_NOT_AUTHORIZED",
+    "threads": 1,
+    "time_limit_seconds_per_call": 30,
+    "version_resolution": "requires separate signed execution authorization",
+    "worker_count": 1
+  },
+  "run_profile_sha256": "f71aedc196ac0c6c694736668556779039ebadd2dbe5c768468aeb8aa0d43a44",
+  "schedule_is_prefix_only": true,
+  "schema": "v301-direct-validation-plan/1",
+  "shared_results_required_fields": [
+    "manifest_sha256",
+    "call_id",
+    "model_instance_sha256",
+    "execution_profile_sha256",
+    "clock",
+    "purpose",
+    "algorithm",
+    "solver_version",
+    "seed",
+    "threads",
+    "stage",
+    "prior_locks",
+    "status",
+    "incumbent_objective",
+    "best_bound",
+    "gap",
+    "exact_objective",
+    "proof_status",
+    "runtime_seconds",
+    "nodes",
+    "max_inventory_residual",
+    "max_capacity_residual",
+    "prep_policy",
+    "scenario_ledger",
+    "worst_otd_rhs_ids",
+    "worst_bd_rhs_ids",
+    "remaining_unfilled_by_scenario",
+    "source_identity",
+    "raw_log_sha256"
+  ],
+  "source_identities": {
+    "case_a_config_sha256": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+    "case_a_public_xlsb_sha256": "1ea0bcdea3225d308be913c9ca0f377585e1863847c78d6e8eec10b6de82889e",
+    "case_b_config_sha256": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+    "case_b_synthetic_source_sha256": "f9456fc88639dfff110944820c4c75d7351012127c035a8a34ca453528d367bc",
+    "formula_convention_sha256": "4924bd317f0e9f79b4ff13bdd89249780f6a83f6655d9977bc34934a8f714ac1",
+    "model_pdf_sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+  },
+  "state": "STATIC_REVIEWED_CANDIDATE_NOT_AUTHORIZED"
+}
