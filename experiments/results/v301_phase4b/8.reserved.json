@@ -1,0 +1,52 @@
+{
+  "authorization": "c8a278c176d28f47e6fe86d72451ed1116cb85538e8e4365b53a026e2cef70bf",
+  "backend": {
+    "__init__.py": "eb0e4e69510216bc8b9a7dad16fdb4324d357a2129ec12c92883a14c868ba780",
+    "adapter.py": "6f23a2aa1ece9691ac81fe03f7b59203231c4e1b4d1b7fed158ec2ebf5a12087",
+    "direct_audit.py": "82f6c1db38459ff78facd63b1a55ca5e264995518cd11df9dc5f76bcb281449f",
+    "direct_check.py": "82eeea59ab3ecf1a6e463574e743972f82e5983274508c17df88fdefd0eba278",
+    "direct_input.py": "79da73f796639d57e500e4646bee1f23aa6bb2696632043ea23d9593c988bbb6",
+    "direct_milp.py": "cb06fda46db5ac159795ed1e397a91f459851da674861d38b08b82d08dd56b15",
+    "direct_preflight.py": "2eb137d55043473959822930c5f87ab0b1a8840a080848d53fd5dbc50b7f1403",
+    "direct_stages.py": "817ba199122ef0a14d8ee2b9fa5b52db3940813e1182d7b29d1c836dd7b82a07",
+    "formula.py": "2d6e0374e44754357a27a1e38b5cad9172c2fb59c7970cb246aa908348eb9473",
+    "parameter_mapping.py": "e2cb32cbe5ea41493108b2f4e3e159982854764c32cc7d564047dc6d37aea533",
+    "phase2_identity.py": "7c2244210a2cacb86d77784d20ca14ea0dce4416c83f90089ea4977ea79a9305",
+    "verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c"
+  },
+  "baseline": "19f18ef481dc592e6c61f64446846fcd594e639d",
+  "call": "7dd2d439960ba803f3e37b9011addc6ee7dd3247f22bb84fb503defaf049b606",
+  "clock": "RECEIPT",
+  "formula": "V301_BD_EOD_INCLUSIVE_DUE_V1",
+  "input": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+  "input_file": "6941ff8f5cb2864bb684fb1cf9b6eeb30aba6b98bf4e0d7c6f400973b4f9a98d",
+  "instance": "B_BUY_RECOVERY_RECEIPT",
+  "locks": [
+    1
+  ],
+  "manifest": "6318fbceeea87aa1955f07346b2d8f12a471bdf55de0b6aba4644022e4b399eb",
+  "matrix": "b0b5aaadc175915e0c780b925de7698eff459657b8a529d3e4fbeb060d255c33",
+  "model": "769c8a5bc07ec9880e136058c0cc06bbbdc6c5ffa24c230386123716b035c243",
+  "number": 8,
+  "parameters": {
+    "FeasibilityTol": 1e-08,
+    "IntFeasTol": 1e-09,
+    "MIPGap": 0.0,
+    "MIPGapAbs": 0.0,
+    "MemLimit": 2.0,
+    "Seed": 0,
+    "SoftMemLimit": 1.0,
+    "Threads": 1,
+    "TimeLimit": 30.0
+  },
+  "previous": "5946890ecac22a13003890108daf68020bda2af1ddcafa78c5280067ed3f2ca7",
+  "remaining": 4,
+  "reserved": 8,
+  "stage": 2,
+  "start": "2026-12-13T08:58:59.023302+00:00",
+  "version": [
+    13,
+    0,
+    1
+  ]
+}
