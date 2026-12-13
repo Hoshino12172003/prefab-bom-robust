@@ -1,0 +1,8 @@
+B_T3_N2_K0 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+B_T3_N2_K1 complete event-time feasible delivery sets agree across every terminal vector in both scenarios (original-PDF BD: 0 )
+G1 verified 216 PRE traces in both clocks; 294 POST scenario/date witnesses
+B_BUY_RECOVERY_START clock placements and feasible traces verified ('0', '1', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_START clock placements and feasible traces verified ('1', '0', '1') (original-PDF BD: 0 )
+B_BUY_RECOVERY_RECEIPT clock placements and feasible traces verified ('1', '0', '0') (original-PDF BD: 0 )
+B_BUY_BOUNDARY_RECEIPT clock placements and feasible traces verified ('0', '2', '0') (original-PDF BD: 1 )
+G2 verified 42 legal/rejected date entries, including 32 feasible inventory ledgers
