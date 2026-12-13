@@ -1,0 +1,117 @@
+{
+  "hashes": {
+    "log": "09bfe58e679b2b54284d6c628705164ccce70e08c1223a212f498298e42fcf63",
+    "reserved.json": "2517bf454ff0de8bbb5cd7418cd14fa91f00dfed169455a96f0dc395e5fe1a28",
+    "returned.json": "802c18c0cbd225b38cf241913a89617ce9dc613f3e813424dec8cf4907d43834",
+    "sol": "cc99ee2d2b773efc3903b169ef76f57b223cab85ff0c445dc2eb2cb9e6fb05ec"
+  },
+  "id": "K4-P2-B48-L3",
+  "proof": {
+    "actions": [
+      [
+        "x",
+        "PRE",
+        -3,
+        "BUY_G",
+        1
+      ],
+      [
+        "x",
+        "PRE",
+        -2,
+        "SHIP_G",
+        1
+      ],
+      [
+        "x",
+        "PRE",
+        -1,
+        "MAKE_B",
+        1
+      ],
+      [
+        "x",
+        "A_OPEN",
+        1,
+        "SHIP_B",
+        1
+      ],
+      [
+        "x",
+        "A_OPEN",
+        3,
+        "ASSEMBLE_B",
+        1
+      ],
+      [
+        "y",
+        "A_OPEN",
+        3,
+        "ORDER_B",
+        1
+      ],
+      [
+        "x",
+        "B_OPEN",
+        0,
+        "SHIP_B",
+        1
+      ],
+      [
+        "x",
+        "B_OPEN",
+        2,
+        "ASSEMBLE_B",
+        1
+      ],
+      [
+        "y",
+        "B_OPEN",
+        2,
+        "ORDER_B",
+        1
+      ]
+    ],
+    "exact_residual": 0,
+    "fees": {
+      "basis": "PRE",
+      "holding": "0",
+      "processing": "1/2",
+      "purchase": "1",
+      "source": "SYNTHETIC_PRE",
+      "total": "7/4",
+      "transport": "1/4"
+    },
+    "hold": 0,
+    "independent_ticks": [
+      0,
+      43,
+      28
+    ],
+    "raw": 28,
+    "replay": [
+      0,
+      43,
+      "7/4"
+    ],
+    "scale": 16,
+    "scenario_label": "JOINT_TRACE_NOT_EXACT_Q",
+    "scenarios": {
+      "A_OPEN": [
+        0,
+        43,
+        7
+      ],
+      "B_OPEN": [
+        1,
+        42,
+        7
+      ]
+    },
+    "stock": [
+      0,
+      0,
+      1
+    ]
+  }
+}

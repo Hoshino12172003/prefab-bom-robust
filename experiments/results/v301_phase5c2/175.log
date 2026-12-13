@@ -1,0 +1,52 @@
+
+Gurobi 13.0.1 (win64) logging started Sun Dec 13 21:55:53 2026
+
+Set parameter OutputFlag to value 1
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 225H, instruction set [SSE2|AVX|AVX2]
+Thread count: 14 physical cores, 14 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  30
+MemLimit  2
+SoftMemLimit  1
+FeasibilityTol  1e-08
+IntFeasTol  1e-09
+MIPGap  0
+MIPGapAbs  0
+LogToConsole  0
+Threads  1
+
+Optimize a model with 686 rows, 416 columns and 2182 nonzeros (Max)
+Model fingerprint: 0x1e65c91d
+Model has 1 linear objective coefficients
+Variable types: 0 continuous, 416 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 2e+01]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [2e+00, 5e+01]
+  RHS range        [2e+00, 1e+02]
+
+Found heuristic solution: objective -0.0000000
+Presolve removed 582 rows and 292 columns
+Presolve time: 0.00s
+Presolved: 104 rows, 124 columns, 428 nonzeros
+Variable types: 0 continuous, 124 integer (0 binary)
+
+Root relaxation: objective 1.500000e+00, 22 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0    1.50000    0   10   -0.00000    1.50000      -     -    0s
+H    0     0                       1.0000000    1.50000  50.0%     -    0s
+     0     0    1.50000    0   10    1.00000    1.50000  50.0%     -    0s
+
+Explored 1 nodes (25 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 14 available processors)
+
+Solution count 2: 1 -0 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 1.000000000000e+00, best bound 1.000000000000e+00, gap 0.0000%
