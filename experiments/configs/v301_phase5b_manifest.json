@@ -1,0 +1,514 @@
+{
+  "execution_authorized": false,
+  "configuration": "B_L2_T_ONLY_V1",
+  "sources": {
+    "docs/v301_phase2/V301_PHASE2_FORMULA_CONVENTION.json": "c7f05e5724ad9503cbdd9d4af618e16320637f14cc08c9732c3411c1ccfe05e6",
+    "experiments/configs/v301_caseB_parameter_scenarios_v1.json": "eb12a502a7d97aed074e5f4fdb38d0242d9c74f066c3bff60a3db54792c37195",
+    "experiments/configs/v301_phase5b_witness.json": "b8618c55698e6cf2cba3cba04052faf901d2a5175c1583d6dc966b253e7e03dd",
+    "src/prefab_v301/__init__.py": "eb0e4e69510216bc8b9a7dad16fdb4324d357a2129ec12c92883a14c868ba780",
+    "src/prefab_v301/adapter.py": "6f23a2aa1ece9691ac81fe03f7b59203231c4e1b4d1b7fed158ec2ebf5a12087",
+    "src/prefab_v301/direct_audit.py": "82f6c1db38459ff78facd63b1a55ca5e264995518cd11df9dc5f76bcb281449f",
+    "src/prefab_v301/direct_check.py": "82eeea59ab3ecf1a6e463574e743972f82e5983274508c17df88fdefd0eba278",
+    "src/prefab_v301/direct_input.py": "79da73f796639d57e500e4646bee1f23aa6bb2696632043ea23d9593c988bbb6",
+    "src/prefab_v301/direct_milp.py": "cb06fda46db5ac159795ed1e397a91f459851da674861d38b08b82d08dd56b15",
+    "src/prefab_v301/direct_preflight.py": "2eb137d55043473959822930c5f87ab0b1a8840a080848d53fd5dbc50b7f1403",
+    "src/prefab_v301/direct_stages.py": "817ba199122ef0a14d8ee2b9fa5b52db3940813e1182d7b29d1c836dd7b82a07",
+    "src/prefab_v301/formula.py": "2d6e0374e44754357a27a1e38b5cad9172c2fb59c7970cb246aa908348eb9473",
+    "src/prefab_v301/mechanism/benchmark.py": "0d0c9f64cb2d79082d650a6b2e2250daaa6a9038d544d4f7a7f1c9dbb137b0bf",
+    "src/prefab_v301/mechanism/costs.py": "02ad86c48b5195eefdced0db0a52ea063bb75218b27229187eb540b47a94ad76",
+    "src/prefab_v301/mechanism/inputs.py": "2950a03b521147579247638776af8aba8f4c1cec5acae6347f6608df52a88741",
+    "src/prefab_v301/mechanism/models.py": "d8f8aaa14308cecde09bbe52a48709709622b48b26a22c29fad9520a4fbcaf29",
+    "src/prefab_v301/mechanism/plan.py": "6da6ecc47df10ced08e57a928080041c5a045b5a9cf0c94c8462d00ca813dafe",
+    "src/prefab_v301/parameter_mapping.py": "e2cb32cbe5ea41493108b2f4e3e159982854764c32cc7d564047dc6d37aea533",
+    "src/prefab_v301/phase2_identity.py": "7c2244210a2cacb86d77784d20ca14ea0dce4416c83f90089ea4977ea79a9305",
+    "src/prefab_v301/verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c"
+  },
+  "mode": "ADAPTIVE_USE",
+  "main": [
+    {
+      "id": "K0-P1-L1",
+      "k": 0,
+      "domain": "P1",
+      "level": 1,
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "previous": null
+    },
+    {
+      "id": "K0-P1-L2",
+      "k": 0,
+      "domain": "P1",
+      "level": 2,
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "previous": "K0-P1-L1"
+    },
+    {
+      "id": "K0-P1-L3",
+      "k": 0,
+      "domain": "P1",
+      "level": 3,
+      "identity": "04dae8209d180ed40dea32d229b220edafcd639dd488263714d554821efa782e",
+      "previous": "K0-P1-L2"
+    },
+    {
+      "id": "K0-P2-L1",
+      "k": 0,
+      "domain": "P2",
+      "level": 1,
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "previous": null
+    },
+    {
+      "id": "K0-P2-L2",
+      "k": 0,
+      "domain": "P2",
+      "level": 2,
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "previous": "K0-P2-L1"
+    },
+    {
+      "id": "K0-P2-L3",
+      "k": 0,
+      "domain": "P2",
+      "level": 3,
+      "identity": "a9db8b9964e0ddea1a6596cbbba30d425c4a2d04121d389e40c85dd6bd5350f2",
+      "previous": "K0-P2-L2"
+    },
+    {
+      "id": "K0-P3-L1",
+      "k": 0,
+      "domain": "P3",
+      "level": 1,
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "previous": null
+    },
+    {
+      "id": "K0-P3-L2",
+      "k": 0,
+      "domain": "P3",
+      "level": 2,
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "previous": "K0-P3-L1"
+    },
+    {
+      "id": "K0-P3-L3",
+      "k": 0,
+      "domain": "P3",
+      "level": 3,
+      "identity": "18c46bd5142018061eab57c07b9465c035972bb32b056d7d8a0dc5cf0a763592",
+      "previous": "K0-P3-L2"
+    },
+    {
+      "id": "K0-OPEN-L1",
+      "k": 0,
+      "domain": "OPEN",
+      "level": 1,
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "previous": null
+    },
+    {
+      "id": "K0-OPEN-L2",
+      "k": 0,
+      "domain": "OPEN",
+      "level": 2,
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "previous": "K0-OPEN-L1"
+    },
+    {
+      "id": "K0-OPEN-L3",
+      "k": 0,
+      "domain": "OPEN",
+      "level": 3,
+      "identity": "8b0a9ca5a6bc6a4edcd9c57c9ee572290ce3560e548e0f21fcf15989ba43c240",
+      "previous": "K0-OPEN-L2"
+    },
+    {
+      "id": "K1-P1-L1",
+      "k": 1,
+      "domain": "P1",
+      "level": 1,
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "previous": null
+    },
+    {
+      "id": "K1-P1-L2",
+      "k": 1,
+      "domain": "P1",
+      "level": 2,
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "previous": "K1-P1-L1"
+    },
+    {
+      "id": "K1-P1-L3",
+      "k": 1,
+      "domain": "P1",
+      "level": 3,
+      "identity": "74a0b1345f3478d84e39b341a3c8d19bf8e75f4fa9ba34eb32d44b64495010b8",
+      "previous": "K1-P1-L2"
+    },
+    {
+      "id": "K1-P2-L1",
+      "k": 1,
+      "domain": "P2",
+      "level": 1,
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "previous": null
+    },
+    {
+      "id": "K1-P2-L2",
+      "k": 1,
+      "domain": "P2",
+      "level": 2,
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "previous": "K1-P2-L1"
+    },
+    {
+      "id": "K1-P2-L3",
+      "k": 1,
+      "domain": "P2",
+      "level": 3,
+      "identity": "ce09625394facaf1a97f7979785ca68a2f40b14538515473366e6f2239c1e52c",
+      "previous": "K1-P2-L2"
+    },
+    {
+      "id": "K1-P3-L1",
+      "k": 1,
+      "domain": "P3",
+      "level": 1,
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "previous": null
+    },
+    {
+      "id": "K1-P3-L2",
+      "k": 1,
+      "domain": "P3",
+      "level": 2,
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "previous": "K1-P3-L1"
+    },
+    {
+      "id": "K1-P3-L3",
+      "k": 1,
+      "domain": "P3",
+      "level": 3,
+      "identity": "ec41c563127b54199322bb484ce84ce631442d79d41f6a650d92ff5a95b3f45f",
+      "previous": "K1-P3-L2"
+    },
+    {
+      "id": "K1-OPEN-L1",
+      "k": 1,
+      "domain": "OPEN",
+      "level": 1,
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "previous": null
+    },
+    {
+      "id": "K1-OPEN-L2",
+      "k": 1,
+      "domain": "OPEN",
+      "level": 2,
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "previous": "K1-OPEN-L1"
+    },
+    {
+      "id": "K1-OPEN-L3",
+      "k": 1,
+      "domain": "OPEN",
+      "level": 3,
+      "identity": "62963540effaf4cb912f52b178a008848e594b71933216488a386f34f8128b29",
+      "previous": "K1-OPEN-L2"
+    },
+    {
+      "id": "K2-P1-L1",
+      "k": 2,
+      "domain": "P1",
+      "level": 1,
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "previous": null
+    },
+    {
+      "id": "K2-P1-L2",
+      "k": 2,
+      "domain": "P1",
+      "level": 2,
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "previous": "K2-P1-L1"
+    },
+    {
+      "id": "K2-P1-L3",
+      "k": 2,
+      "domain": "P1",
+      "level": 3,
+      "identity": "04d42ffcb36171c966de3cbdf35f81020968526eb99cf92c879e4de579548440",
+      "previous": "K2-P1-L2"
+    },
+    {
+      "id": "K2-P2-L1",
+      "k": 2,
+      "domain": "P2",
+      "level": 1,
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "previous": null
+    },
+    {
+      "id": "K2-P2-L2",
+      "k": 2,
+      "domain": "P2",
+      "level": 2,
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "previous": "K2-P2-L1"
+    },
+    {
+      "id": "K2-P2-L3",
+      "k": 2,
+      "domain": "P2",
+      "level": 3,
+      "identity": "e59a2aba39906aaa00f25c2d9992fbc85561cd5357437dd24a2c9fa0e4a73cf0",
+      "previous": "K2-P2-L2"
+    },
+    {
+      "id": "K2-P3-L1",
+      "k": 2,
+      "domain": "P3",
+      "level": 1,
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "previous": null
+    },
+    {
+      "id": "K2-P3-L2",
+      "k": 2,
+      "domain": "P3",
+      "level": 2,
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "previous": "K2-P3-L1"
+    },
+    {
+      "id": "K2-P3-L3",
+      "k": 2,
+      "domain": "P3",
+      "level": 3,
+      "identity": "13076670253df94ff40dcb44a83979b421fad6c784a506d4f15d086cf8f64cfc",
+      "previous": "K2-P3-L2"
+    },
+    {
+      "id": "K2-OPEN-L1",
+      "k": 2,
+      "domain": "OPEN",
+      "level": 1,
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "previous": null
+    },
+    {
+      "id": "K2-OPEN-L2",
+      "k": 2,
+      "domain": "OPEN",
+      "level": 2,
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "previous": "K2-OPEN-L1"
+    },
+    {
+      "id": "K2-OPEN-L3",
+      "k": 2,
+      "domain": "OPEN",
+      "level": 3,
+      "identity": "5a042f86638d40854cc9d4c2eb5f1ffa4cc5132355154043b35ebdc1f4891acc",
+      "previous": "K2-OPEN-L2"
+    },
+    {
+      "id": "K3-P1-L1",
+      "k": 3,
+      "domain": "P1",
+      "level": 1,
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "previous": null
+    },
+    {
+      "id": "K3-P1-L2",
+      "k": 3,
+      "domain": "P1",
+      "level": 2,
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "previous": "K3-P1-L1"
+    },
+    {
+      "id": "K3-P1-L3",
+      "k": 3,
+      "domain": "P1",
+      "level": 3,
+      "identity": "4bacaf227ed85e0cb03433d0a480b8728dc9b6cfb81e15f33de54e63149a198f",
+      "previous": "K3-P1-L2"
+    },
+    {
+      "id": "K3-P2-L1",
+      "k": 3,
+      "domain": "P2",
+      "level": 1,
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "previous": null
+    },
+    {
+      "id": "K3-P2-L2",
+      "k": 3,
+      "domain": "P2",
+      "level": 2,
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "previous": "K3-P2-L1"
+    },
+    {
+      "id": "K3-P2-L3",
+      "k": 3,
+      "domain": "P2",
+      "level": 3,
+      "identity": "b29987824767c91fcee09bb766e404ee8371b30bc52f5a48576fb84487e8ced8",
+      "previous": "K3-P2-L2"
+    },
+    {
+      "id": "K3-P3-L1",
+      "k": 3,
+      "domain": "P3",
+      "level": 1,
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "previous": null
+    },
+    {
+      "id": "K3-P3-L2",
+      "k": 3,
+      "domain": "P3",
+      "level": 2,
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "previous": "K3-P3-L1"
+    },
+    {
+      "id": "K3-P3-L3",
+      "k": 3,
+      "domain": "P3",
+      "level": 3,
+      "identity": "96b9d42590094db5799dd4f5d78995a4031d7038fbe2c43ad31ff3a2a6cd0fc3",
+      "previous": "K3-P3-L2"
+    },
+    {
+      "id": "K3-OPEN-L1",
+      "k": 3,
+      "domain": "OPEN",
+      "level": 1,
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "previous": null
+    },
+    {
+      "id": "K3-OPEN-L2",
+      "k": 3,
+      "domain": "OPEN",
+      "level": 2,
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "previous": "K3-OPEN-L1"
+    },
+    {
+      "id": "K3-OPEN-L3",
+      "k": 3,
+      "domain": "OPEN",
+      "level": 3,
+      "identity": "e6c7f59d7fa9ecf7a1b3be04a51c97b42094bb804c28993b71939cc4c7090571",
+      "previous": "K3-OPEN-L2"
+    },
+    {
+      "id": "K4-P1-L1",
+      "k": 4,
+      "domain": "P1",
+      "level": 1,
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "previous": null
+    },
+    {
+      "id": "K4-P1-L2",
+      "k": 4,
+      "domain": "P1",
+      "level": 2,
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "previous": "K4-P1-L1"
+    },
+    {
+      "id": "K4-P1-L3",
+      "k": 4,
+      "domain": "P1",
+      "level": 3,
+      "identity": "e05b961e3e97dad416e1b793ff019f113dfe653d5697e44c5859e7d23dddb6fb",
+      "previous": "K4-P1-L2"
+    },
+    {
+      "id": "K4-P2-L1",
+      "k": 4,
+      "domain": "P2",
+      "level": 1,
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "previous": null
+    },
+    {
+      "id": "K4-P2-L2",
+      "k": 4,
+      "domain": "P2",
+      "level": 2,
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "previous": "K4-P2-L1"
+    },
+    {
+      "id": "K4-P2-L3",
+      "k": 4,
+      "domain": "P2",
+      "level": 3,
+      "identity": "0f63af4d75ef6181cdd67230ecfcfcdbb063f183768742c58173b3baa3dff885",
+      "previous": "K4-P2-L2"
+    },
+    {
+      "id": "K4-P3-L1",
+      "k": 4,
+      "domain": "P3",
+      "level": 1,
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "previous": null
+    },
+    {
+      "id": "K4-P3-L2",
+      "k": 4,
+      "domain": "P3",
+      "level": 2,
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "previous": "K4-P3-L1"
+    },
+    {
+      "id": "K4-P3-L3",
+      "k": 4,
+      "domain": "P3",
+      "level": 3,
+      "identity": "d3fca0793e839c46b323995f28ae7f286a7ced87fb315b4c7363d88fb6f38afb",
+      "previous": "K4-P3-L2"
+    },
+    {
+      "id": "K4-OPEN-L1",
+      "k": 4,
+      "domain": "OPEN",
+      "level": 1,
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "previous": null
+    },
+    {
+      "id": "K4-OPEN-L2",
+      "k": 4,
+      "domain": "OPEN",
+      "level": 2,
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "previous": "K4-OPEN-L1"
+    },
+    {
+      "id": "K4-OPEN-L3",
+      "k": 4,
+      "domain": "OPEN",
+      "level": 3,
+      "identity": "2055d08a459f76b31fe8e4aca54c646665ab63a4742aba10a3dfb9550f575e0b",
+      "previous": "K4-OPEN-L2"
+    }
+  ],
+  "fixed_scenario": [],
+  "ranges": [],
+  "post_cost": [],
+  "counterfactual": [],
+  "ceiling": 60
+}
