@@ -1,0 +1,166 @@
+{
+  "hashes": {
+    "log": "ed1e686539640ee2df1fc592ef14ae1e61fdb9067d927b2215f702f8cefd0367",
+    "reserved.json": "e45d60be79aee2d25c1e767bfd1ad3beae141f1fa3e59b2a886dd8fbe7e67e0d",
+    "returned.json": "8d19922c234ff365de9b6d60e7e7bdb993d2bb2792ca72074274e650d499d9ad",
+    "sol": "0b77841c5bfd3e22acd75366752568dd7c81b246dbc564193e23e1bc49956450"
+  },
+  "id": "K3-P2-L3",
+  "proof": {
+    "actions": [
+      [
+        "x",
+        "PRE",
+        -3,
+        "BUY_G",
+        4
+      ],
+      [
+        "x",
+        "PRE",
+        -2,
+        "SHIP_G",
+        4
+      ],
+      [
+        "x",
+        "PRE",
+        -1,
+        "MAKE_A",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -1,
+        "MAKE_B",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        0,
+        "SHIP_A",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        2,
+        "SHIP_B",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        1,
+        "ASSEMBLE_A",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        3,
+        "ASSEMBLE_B",
+        2
+      ],
+      [
+        "y",
+        "A_OPEN",
+        2,
+        "ORDER_A",
+        2
+      ],
+      [
+        "y",
+        "A_OPEN",
+        3,
+        "ORDER_B",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        0,
+        "SHIP_A",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        0,
+        "SHIP_B",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        3,
+        "ASSEMBLE_A",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        1,
+        "ASSEMBLE_B",
+        2
+      ],
+      [
+        "y",
+        "B_OPEN",
+        2,
+        "ORDER_B",
+        2
+      ],
+      [
+        "y",
+        "B_OPEN",
+        3,
+        "ORDER_A",
+        2
+      ]
+    ],
+    "exact_residual": 0,
+    "fees": {
+      "basis": "PRE",
+      "holding": "0",
+      "processing": "2",
+      "purchase": "4",
+      "source": "SYNTHETIC_PRE",
+      "total": "7",
+      "transport": "1"
+    },
+    "hold": 0,
+    "independent_ticks": [
+      2,
+      26,
+      112
+    ],
+    "raw": 112,
+    "replay": [
+      2,
+      26,
+      "7"
+    ],
+    "scale": 16,
+    "scenario_label": "JOINT_TRACE_NOT_EXACT_Q",
+    "scenarios": {
+      "A_OPEN": [
+        2,
+        26,
+        4
+      ],
+      "B_OPEN": [
+        2,
+        26,
+        4
+      ]
+    },
+    "stock": [
+      0,
+      2,
+      2
+    ]
+  }
+}

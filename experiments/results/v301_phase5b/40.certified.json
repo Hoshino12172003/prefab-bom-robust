@@ -1,0 +1,138 @@
+{
+  "hashes": {
+    "log": "840796836c2238a4cba54a822990f5f9f2187cdf7223b80f1f2aad4a4a2274a8",
+    "reserved.json": "2a36aada59f951db0255265465d3c8cc28d9d0f99fe2a98f02282e2fe34a4e1f",
+    "returned.json": "3f8d8decb5977608adc3109a11d11ae8f9971a9e4aea6ae0235b7ba40adabfcb",
+    "sol": "286319f0dad83c2d7dd19cb1246ce19ee2e325b2c11c0a5c25649f0923ff4604"
+  },
+  "id": "K3-P2-L1",
+  "proof": {
+    "actions": [
+      [
+        "x",
+        "PRE",
+        -4,
+        "BUY_G",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -3,
+        "BUY_G",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -3,
+        "SHIP_G",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -2,
+        "SHIP_G",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -1,
+        "MAKE_A",
+        2
+      ],
+      [
+        "x",
+        "PRE",
+        -2,
+        "MAKE_B",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        0,
+        "SHIP_A",
+        2
+      ],
+      [
+        "x",
+        "A_OPEN",
+        1,
+        "ASSEMBLE_A",
+        2
+      ],
+      [
+        "y",
+        "A_OPEN",
+        2,
+        "ORDER_A",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        0,
+        "SHIP_B",
+        2
+      ],
+      [
+        "x",
+        "B_OPEN",
+        1,
+        "ASSEMBLE_B",
+        2
+      ],
+      [
+        "y",
+        "B_OPEN",
+        2,
+        "ORDER_B",
+        2
+      ]
+    ],
+    "exact_residual": 0,
+    "fees": {
+      "basis": "PRE",
+      "holding": "1/8",
+      "processing": "2",
+      "purchase": "4",
+      "source": "SYNTHETIC_PRE",
+      "total": "57/8",
+      "transport": "1"
+    },
+    "hold": 2,
+    "independent_ticks": [
+      2,
+      26,
+      112
+    ],
+    "raw": 2,
+    "replay": [
+      2,
+      36,
+      "57/8"
+    ],
+    "scale": 1,
+    "scenario_label": "JOINT_TRACE_NOT_EXACT_Q",
+    "scenarios": {
+      "A_OPEN": [
+        2,
+        36,
+        6
+      ],
+      "B_OPEN": [
+        2,
+        36,
+        6
+      ]
+    },
+    "stock": [
+      0,
+      2,
+      2
+    ]
+  }
+}
