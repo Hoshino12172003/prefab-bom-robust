@@ -1,0 +1,82 @@
+{
+  "case": "A1",
+  "clock": "START",
+  "configuration_sha": "eaaa96c2d50075bab048c02caec10bb2477a459c92cad8521f9d7d62b0b2fa23",
+  "execution_authorized": false,
+  "groups": 1286,
+  "identity": "10a429543284383e4f1d75da3f06c81cff5868aa90e79877b9dd0e8768347d43",
+  "orders": 28000,
+  "policy": "unrestricted",
+  "post_unfilled": 26000,
+  "pre_cost": "59/40",
+  "rows": {
+    "budget": 1,
+    "ceiling": 7,
+    "day": 3807,
+    "floor": 7,
+    "flow": 402143,
+    "instant": 347738,
+    "order": 333074,
+    "plan": 2695,
+    "put": 347738,
+    "receipt": 31771,
+    "slots": 1454,
+    "take": 1008730
+  },
+  "scale": 73000,
+  "scenarios": {
+    "NR": "b86280258ca8ce162bc42fda2f7def4f8303bc9ed9d9d48adec02cc534931c78",
+    "P_HIGH": "6dd58ee086018f96475535d87ef5404dac60035ae5456655ade613a7eba9739e",
+    "P_MED": "c80c5c958ca89354ae689d0dec7d9a3254fd1d2316f76258b1aad40c577dc230",
+    "S_HIGH": "a45f629544e81e12c0bddab75956dbd1bc0c2d733800b33961724ba1bf046bfe",
+    "S_MED": "cacda6deed71b229014e0f618936af9cdf7f62a5a4b533d7383262191b217b42",
+    "T_HIGH": "f41a5c182f99180296b48203f2078fb81e17e074c86e44de55b0ce4eb00e282c",
+    "T_MED": "d5d270cfca2d40fb82f89af95f447accea0a0a9d860dc6cb869ab3871ba5a88a"
+  },
+  "setting": "BASE",
+  "solver_calls": 0,
+  "sources": {
+    "__init__.py": "eb0e4e69510216bc8b9a7dad16fdb4324d357a2129ec12c92883a14c868ba780",
+    "adapter.py": "6f23a2aa1ece9691ac81fe03f7b59203231c4e1b4d1b7fed158ec2ebf5a12087",
+    "direct_audit.py": "82f6c1db38459ff78facd63b1a55ca5e264995518cd11df9dc5f76bcb281449f",
+    "direct_check.py": "82eeea59ab3ecf1a6e463574e743972f82e5983274508c17df88fdefd0eba278",
+    "direct_input.py": "79da73f796639d57e500e4646bee1f23aa6bb2696632043ea23d9593c988bbb6",
+    "direct_milp.py": "cb06fda46db5ac159795ed1e397a91f459851da674861d38b08b82d08dd56b15",
+    "direct_preflight.py": "2eb137d55043473959822930c5f87ab0b1a8840a080848d53fd5dbc50b7f1403",
+    "direct_stages.py": "817ba199122ef0a14d8ee2b9fa5b52db3940813e1182d7b29d1c836dd7b82a07",
+    "formula.py": "2d6e0374e44754357a27a1e38b5cad9172c2fb59c7970cb246aa908348eb9473",
+    "parameter_mapping.py": "e2cb32cbe5ea41493108b2f4e3e159982854764c32cc7d564047dc6d37aea533",
+    "phase2_identity.py": "7c2244210a2cacb86d77784d20ca14ea0dce4416c83f90089ea4977ea79a9305",
+    "verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c"
+  },
+  "totals": [
+    1437568,
+    2479165,
+    769785121
+  ],
+  "unmerged_terms": {
+    "budget": 6049,
+    "ceiling": 274225,
+    "day": 369275,
+    "floor": 67865,
+    "flow": 2536031,
+    "instant": 643163683,
+    "order": 990220,
+    "plan": 5145,
+    "put": 695424,
+    "receipt": 53308,
+    "slots": 54416,
+    "take": 121569480
+  },
+  "variables": {
+    "I": 402143,
+    "U": 333074,
+    "b": 1,
+    "x": 369275,
+    "y": 333074,
+    "z": 1
+  },
+  "witness": "one additional OEM pack; deliver all 2000 day-zero orders and stop; feasibility only",
+  "witness_bd": 780000,
+  "witness_otd": 2000
+}

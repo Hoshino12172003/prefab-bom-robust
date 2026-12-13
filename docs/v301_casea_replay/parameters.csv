@@ -1,0 +1,18 @@
+field,企业参数,企业值,BASE代理或处理,单位,来源及依据,物理推导或限制,人为假设,可能影响,补证资料
+release,订单释放,NULL,R0全部在POST日0可释放,日,RELEASE仅区分释放与承诺,demands只有到期日且释放不晚于到期,是,放宽提前装配机会,订单下达日志
+pre_window,准备窗口,NULL,23,日,MEND arcs,电池20+1+1及座椅23提供尺度而非预警期,是,改变可发运日及库存可达性,预警与准备记录
+remaining_proc,准备加工余量,NULL,0.5,名义量比例,MEND capacity_at_arc仅给总量,按投影日期向下取整如294得147,是,可能高估空闲加工能力,同期负荷与其他承诺
+remaining_ship,准备运输余量,NULL,0.5,名义量比例,MEND capacity_at_arc仅给总量,按日历取整如2058得1029且停运日仍为0,是,决定可准备套数与位置,承运预约及占用
+protected_allocation,已有库存中可转保护数量,NULL,0,件,MEND initial_inventories无保护标签,正常库存仅在POST入账不重复用于PRE,是,限制可预置资源,库存权属及冻结单
+supplier_contract,采购合同,NULL,独立BUY启动配额比例PRE 0.5与POST名义弧投影,件/日,无合同证据,四个根节点按各自首弧映射且未设跨期合同上限,是,影响到料及上游中断暴露,合同限量和交付节奏
+supplier_issue_lead,外购引入提前期,NULL,0,日,无直接来源,采购入源点后仍须走真实运输与加工弧,是,同日采购发运可能乐观,供应商交期记录
+acquisition_prices,采购单价,NULL,电池组件每件0.05其余可购件1,归一化单位/件,BATPAC仅分账方法,10+6+4共20件整套归一为1且等价单价未校准,是,不同形态相对吸引力,采购发票及规格
+processing_and_freight_tariffs,加工与运输增量费用,NULL,加工0.25运费电池上游0.005及Pack 0.125其他见by_arc,归一化单位/活动单位,BATPAC仅分账方法且运价无实证,只按启动量计增量不重复购买总成,是,影响预算可达量和形态选择,工艺成本及运单
+holding_rates,持有费率,NULL,0.10,年率,LUCKER仅持有费结构,期末量乘SKU参考价值乘0.10除365,是,偏向晚准备且JIT可无节点暴露,财务资金率及仓储明细
+cash_budget,准备资金,NULL,β=1对应59/40,归一化支出单位,无企业额度证据,整套1加上游0.1加工0.25下游0.125,是且金额由代理推导,只够一个到厂包不能代表企业规模,批准预算及币种基年
+risk_and_recovery,冲击和恢复,NULL,MAIN单事件6条加NR,日及能力比例,FORD和RENESAS仅机制,日3或8起剩余75%或25%持续4或7日再插值2日,是,决定最坏场景及可恢复性,逐日停工与发货记录
+node_cubage_and_inventory_size,联合库容与体积,NULL,正SKU上限沿用其余及节点1385611且每件1槽,技术槽,MEND initial_inventories仅部分上限,技术上限不反映体积重量及危险品约束,是,可能低估拥堵,库位台账和包装尺寸
+production_plan_commitment,正常计划承诺,NULL,UPPER,件/日,MEND max_flow两表与QUETSCHLICH计划解释,原数量作对应活动上界而非固定承诺,是,放宽追索且可能掩盖不可行,排产冻结规则
+tail_post_supply_calendar,观察尾窗日历,NULL,37日含外推23日,日,MEND只覆盖61至74期,日14起循环首14日名义能力不复制历史到货,是,改变延期积压及期末未交,后续能力表
+pipeline_capital_cost,在制及在途占资费,NULL,0,归一化单位/件日,无直接来源,预算不计管道暴露且在途不能领用,是,长链路可能被低估,付款节点与资金成本
+fixed_setup_cost,固定启动费,NULL,0,归一化单位/次,无直接来源,只计线性流量成本,是,可能鼓励小批量准备,启动费与最小批量
