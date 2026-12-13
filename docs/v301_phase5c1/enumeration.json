@@ -1,0 +1,33 @@
+{
+  "inventory_vectors_per_k": 231880,
+  "P4_targets": 89280,
+  "budget_cases": 26239392,
+  "strict": 4768884,
+  "empty_mixed": 1796760,
+  "P7_finite_pairs": 73800,
+  "P7_newly_feasible": 1200,
+  "mismatches": 0,
+  "first_failure": null,
+  "cost_ticks": [
+    [
+      20,
+      28
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      16
+    ],
+    [
+      32,
+      16
+    ],
+    [
+      40,
+      16
+    ]
+  ]
+}
