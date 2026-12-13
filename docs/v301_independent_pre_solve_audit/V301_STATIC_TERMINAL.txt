@@ -1,0 +1,51 @@
+CWD: D:\chatgpt\供给侧BOM\prefab-bom-robust
+COMMAND: python -m pytest -p no:cacheprovider -vv -ra tests/test_v301_unified_input.py tests/test_v301_direct_preflight.py
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-9.1.1, pluggy-1.6.0 -- C:\Program Files\Python312\python.exe
+rootdir: D:\chatgpt\供给侧BOM\prefab-bom-robust
+configfile: pyproject.toml
+collecting ... collected 40 items
+
+tests/test_v301_unified_input.py::test_parameter_contract_and_generated_crosswalk PASSED [  2%]
+tests/test_v301_unified_input.py::test_frozen_case_isolation PASSED      [  5%]
+tests/test_v301_unified_input.py::test_hash_mismatch_rejected PASSED     [  7%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[None] PASSED [ 10%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[-1] PASSED [ 12%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[2.5] PASSED [ 15%]
+tests/test_v301_unified_input.py::test_required_numeric_value_has_no_implicit_fill[True] PASSED [ 17%]
+tests/test_v301_unified_input.py::test_missing_required_field_is_reported PASSED [ 20%]
+tests/test_v301_unified_input.py::test_all_experiment_settings_materialize PASSED [ 22%]
+tests/test_v301_unified_input.py::test_equivalent_serialized_setting_ids_stay_distinct PASSED [ 25%]
+tests/test_v301_unified_input.py::test_a_bom_capacity_history_and_all_release_overlays PASSED [ 27%]
+tests/test_v301_unified_input.py::test_procurement_clock_conflict_is_explicit PASSED [ 30%]
+tests/test_v301_unified_input.py::test_case_a_group_bto_classes_have_independent_release_inputs PASSED [ 32%]
+tests/test_v301_unified_input.py::test_a_path_windows_and_reference_cost PASSED [ 35%]
+tests/test_v301_unified_input.py::test_original_planned_flows_remain_separate PASSED [ 37%]
+tests/test_v301_unified_input.py::test_combined_stock_and_duplicate_lot_rejections PASSED [ 40%]
+tests/test_v301_unified_input.py::test_missing_or_blank_unit_rejected PASSED [ 42%]
+tests/test_v301_unified_input.py::test_a_zero_lead_seat_before_group_assembly PASSED [ 45%]
+tests/test_v301_unified_input.py::test_recovery_events_aliases_and_known_catalog_counts[0-222] PASSED [ 47%]
+tests/test_v301_unified_input.py::test_recovery_events_aliases_and_known_catalog_counts[1-143] PASSED [ 50%]
+tests/test_v301_unified_input.py::test_recovery_endpoint_and_shipping_lag PASSED [ 52%]
+tests/test_v301_unified_input.py::test_rm_wrong_risk_recovery_step_is_rejected PASSED [ 55%]
+tests/test_v301_unified_input.py::test_case_b_independent_bom_and_competing_capacity PASSED [ 57%]
+tests/test_v301_unified_input.py::test_one_g_cannot_make_two_modules PASSED [ 60%]
+tests/test_v301_unified_input.py::test_invalid_transport_or_zero_lead_cycle PASSED [ 62%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[OEM_A_short_W] PASSED [ 65%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[POST_before_arrival] PASSED [ 67%]
+tests/test_v301_unified_input.py::test_time_and_available_material_negative[PRE_day_zero] PASSED [ 70%]
+tests/test_v301_unified_input.py::test_case_b_210_legal_terminal_combinations_and_budget PASSED [ 72%]
+tests/test_v301_unified_input.py::test_case_b_partial_companion_and_bto_disallow_fake_delivery PASSED [ 75%]
+tests/test_v301_unified_input.py::test_fixed_share_mask_and_case_b_nonbinding_cap PASSED [ 77%]
+tests/test_v301_unified_input.py::test_restricted_witness_all_policy_sets_and_physical_response PASSED [ 80%]
+tests/test_v301_unified_input.py::test_joint_recourse_requires_each_scenario_to_pass_both_locks PASSED [ 82%]
+tests/test_v301_unified_input.py::test_b_release_and_terminal_backlog_are_day_indexed PASSED [ 85%]
+tests/test_v301_direct_preflight.py::test_all_historical_ids_and_partition PASSED [ 87%]
+tests/test_v301_direct_preflight.py::test_numeric_types_and_seed_identity_are_separate PASSED [ 90%]
+tests/test_v301_direct_preflight.py::test_genuine_inputs_change_mathematical_hash PASSED [ 92%]
+tests/test_v301_direct_preflight.py::test_manifest_hashes_limits_and_authorization PASSED [ 95%]
+tests/test_v301_direct_preflight.py::test_supplied_stage_optima_are_physically_attained PASSED [ 97%]
+tests/test_v301_direct_preflight.py::test_ineligible_day_zero_slot_and_incomparable_order_clocks PASSED [100%]
+
+============================= 40 passed in 6.05s ==============================
+EXIT CODE: 0

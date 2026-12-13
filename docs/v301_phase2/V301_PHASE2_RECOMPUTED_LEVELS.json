@@ -1,0 +1,259 @@
+{
+  "fixture_input_sha256": {
+    "B_BUY_BOUNDARY_RECEIPT": "464375fe102a10883f9837b24355d4a6e71ae270b7e6d41699e5aaa5b132b75a",
+    "B_BUY_BOUNDARY_START": "841ba1ce4ff819c79652c058d992714583312174b7f1f12c3a3956fe73216810",
+    "B_BUY_RECOVERY_RECEIPT": "74f0c81c079e05302b626729e9fcf569f1c0b75259f698a24b6555e074d2d826",
+    "B_BUY_RECOVERY_START": "7b28baee2d0d990d8b6b3ea6576dff9b9a941eaa25a57c04148f1388120a23c7",
+    "B_T3_N2_K0": "114180dcc9ce6c6f487112c8b808438cce914ff466215e6adbf3d16beff0baae",
+    "B_T3_N2_K1": "9eca61ac2fc3a490e99d68691d62173622de3782ff40e5f6fffec26cb3b51088"
+  },
+  "formula_convention_sha256": "c7f05e5724ad9503cbdd9d4af618e16320637f14cc08c9732c3411c1ccfe05e6",
+  "formula_version": "V301_BD_EOD_INCLUSIVE_DUE_V1",
+  "historical_manifest_sha256": "e341b65916b0e3fadfb9f768a31bab20dc42fd7605f75f3b955c265f371edf03",
+  "independent_evidence_sha256": {
+    "docs/v301_independent_pre_solve_audit/enumerate_witnesses.py": "42ea43e1751b9425c2766d5a32bb031c363a882632823f27988ebcda61a31087",
+    "docs/v301_independent_pre_solve_audit/verify_witnesses.py": "dd63d40ed95e7b96cb3052c63c5ae5eb231ff3d17b5290c361643c310a48d45e",
+    "docs/v301_phase2/PHASE2_G1_COMPLETE_ENUMERATION.csv": "2cafedbdca7576d76f1ece84f261b4afe48c7d6913fec937e0c0527eb82c1497",
+    "docs/v301_phase2/PHASE2_G1_OPTIMALITY_CERTIFICATE.json": "820f108c44851c9b95b5b87ed8ab9d985600873b1332fd2054b0e6275ea78366",
+    "docs/v301_phase2/PHASE2_G2_CLOCK_ENUMERATION.csv": "4d73e38fc0709556a0120bc76787516fbdbf02a1729c42f71d47448ac094bedf",
+    "docs/v301_phase2/PHASE2_G2_INVENTORY_LEDGER.json": "a458bceb268422566b5e9bbd627ff3d63068de2b4b395b65092802b031007a6f"
+  },
+  "references": {
+    "B_BUY_BOUNDARY_RECEIPT": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 0,
+        "z2": 2,
+        "z3": 0
+      },
+      "changed_levels_vs_pdf": [
+        "z2"
+      ],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 0,
+        "z2": 1,
+        "z3": 0
+      },
+      "terminal_optima_change_vs_pdf": false
+    },
+    "B_BUY_BOUNDARY_START": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "level_2_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "level_3_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": 1
+      },
+      "changed_levels_vs_pdf": [],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "level_2_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "level_3_policy_keys": [
+          "BUY_AT_-1"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": 1
+      },
+      "terminal_optima_change_vs_pdf": false
+    },
+    "B_BUY_RECOVERY_RECEIPT": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": 0
+      },
+      "changed_levels_vs_pdf": [],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": 0
+      },
+      "terminal_optima_change_vs_pdf": false
+    },
+    "B_BUY_RECOVERY_START": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 0,
+        "z2": 1,
+        "z3": 0
+      },
+      "changed_levels_vs_pdf": [
+        "z2"
+      ],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_2_policy_keys": [
+          "NO_PRE"
+        ],
+        "level_3_policy_keys": [
+          "NO_PRE"
+        ],
+        "z1": 0,
+        "z2": 0,
+        "z3": 0
+      },
+      "terminal_optima_change_vs_pdf": false
+    },
+    "B_T3_N2_K0": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "0,1,1"
+        ],
+        "level_2_policy_keys": [
+          "0,1,1"
+        ],
+        "level_3_policy_keys": [
+          "0,1,1"
+        ],
+        "z1": 1,
+        "z2": 1,
+        "z3": {
+          "rational": [
+            7,
+            2
+          ]
+        }
+      },
+      "changed_levels_vs_pdf": [
+        "z2"
+      ],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "0,1,1"
+        ],
+        "level_2_policy_keys": [
+          "0,1,1"
+        ],
+        "level_3_policy_keys": [
+          "0,1,1"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": {
+          "rational": [
+            7,
+            2
+          ]
+        }
+      },
+      "terminal_optima_change_vs_pdf": false
+    },
+    "B_T3_N2_K1": {
+      "adopted": {
+        "level_1_policy_keys": [
+          "0,1,1",
+          "1,0,0",
+          "1,0,1",
+          "1,1,0",
+          "2,0,0"
+        ],
+        "level_2_policy_keys": [
+          "0,1,1",
+          "1,0,1",
+          "1,1,0",
+          "2,0,0"
+        ],
+        "level_3_policy_keys": [
+          "2,0,0"
+        ],
+        "z1": 1,
+        "z2": 1,
+        "z3": {
+          "rational": [
+            5,
+            2
+          ]
+        }
+      },
+      "changed_levels_vs_pdf": [
+        "z2"
+      ],
+      "historical_pdf_counterfactual": {
+        "level_1_policy_keys": [
+          "0,1,1",
+          "1,0,0",
+          "1,0,1",
+          "1,1,0",
+          "2,0,0"
+        ],
+        "level_2_policy_keys": [
+          "0,1,1",
+          "1,0,1",
+          "1,1,0",
+          "2,0,0"
+        ],
+        "level_3_policy_keys": [
+          "2,0,0"
+        ],
+        "z1": 1,
+        "z2": 0,
+        "z3": {
+          "rational": [
+            5,
+            2
+          ]
+        }
+      },
+      "terminal_optima_change_vs_pdf": false
+    }
+  },
+  "schema": "v301-phase2-recomputed-levels/1",
+  "status": "STATIC_MATHEMATICAL_CERTIFICATE_ONLY"
+}

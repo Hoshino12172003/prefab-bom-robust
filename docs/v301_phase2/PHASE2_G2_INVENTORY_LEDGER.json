@@ -1,0 +1,4576 @@
+[
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 0,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            1,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 1,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 1,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 2,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 3,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 4,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 5,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "NR",
+    "choice": 6,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 2,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 3,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 4,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 5,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_START",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 6,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_BOUNDARY_START",
+    "scenario": "NO_POST_ACQUISITION",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -2,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_BOUNDARY_START",
+    "scenario": "NO_POST_ACQUISITION",
+    "choice": -1,
+    "PRE": [
+      {
+        "day": -2,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": [
+          [
+            0,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": "0-",
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            1,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 1,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 0,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            1,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 1,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 1,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 2,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 3,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 4,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 5,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "NR",
+    "choice": 6,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 1,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            2,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 2,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            3,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": 7,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 3,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            4,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "O",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "O",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 4,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            5,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "M_A",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "M_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 5,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            6,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "T",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "T",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_RECOVERY_RECEIPT",
+    "scenario": "SUPPLY_RECOVERY",
+    "choice": 6,
+    "PRE": [
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 5,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 6,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": [
+          [
+            7,
+            "U",
+            "G",
+            1
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "arrivals": [
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ],
+          [
+            "U",
+            "G",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  },
+  {
+    "fixture_id": "B_BUY_BOUNDARY_RECEIPT",
+    "scenario": "NO_POST_ACQUISITION",
+    "choice": null,
+    "PRE": [
+      {
+        "day": -2,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": -1,
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      },
+      {
+        "day": "0-",
+        "arrivals": [],
+        "in_hand": [],
+        "pipeline": []
+      }
+    ],
+    "POST": [
+      {
+        "day": 0,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 1,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 2,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 3,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      },
+      {
+        "day": 4,
+        "arrivals": [],
+        "in_hand": [
+          [
+            "O",
+            "H_A",
+            1
+          ]
+        ],
+        "pipeline": []
+      }
+    ]
+  }
+]

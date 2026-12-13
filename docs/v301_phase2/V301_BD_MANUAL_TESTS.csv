@@ -1,0 +1,5 @@
+case_id,due_day,H_boundary,delivery_day,closing_backlog_at_d_dplus1_dplus2,OTD_vehicle,BD_eod_due_inclusive,BD_original_d_plus_1,final_unfilled_vehicle
+DUE_DAY,2,5,2,0|0|0,1,0,0,0
+NEXT_DAY,2,5,3,1|0|0,0,1,0,0
+SECOND_DAY_AND_LAST_DAY,2,5,4,1|1|0,0,2,1,0
+UNFILLED_THROUGH_LAST_CLOSE,2,5,,1|1|1,0,3,2,1

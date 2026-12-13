@@ -1,0 +1,18 @@
+{
+  "schema": "v301-formula-convention/1",
+  "formula_version": "V301_BD_EOD_INCLUSIVE_DUE_V1",
+  "unit": "vehicle_day",
+  "balance_information_time": "END_OF_DAY_AFTER_DELIVERY",
+  "balance": "U[o,t,omega] = D[o] - sum(y[o,s,omega] for r[o] <= s <= t)",
+  "sum_start": "DUE_DAY_INCLUSIVE",
+  "sum_end": "H_MINUS_ONE_INCLUSIVE",
+  "observation_boundary": "H_AFTER_FINAL_DAILY_CLOSE",
+  "period_duration_days": 1,
+  "terminal_unfilled": "U[o,H-1,omega], separately reported in vehicles",
+  "adopted_scope": "V3.0.1_PHASE2",
+  "historical_pdf": {
+    "formula_number": 20,
+    "sum_start": "DUE_DAY_PLUS_ONE",
+    "sha256": "c340faa9eb6eb53c1cba336ecf34f597b2e9940e1ff447627ecacf05314a6132"
+  }
+}
