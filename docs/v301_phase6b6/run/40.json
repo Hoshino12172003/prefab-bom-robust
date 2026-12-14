@@ -1,0 +1,30 @@
+{
+ "log": "23f6d67ad566b4959d24cfd95ac10df8bc64eff226eaba64bd13a5753c7cf0b5",
+ "peakGB": 0.000336261,
+ "result": {
+  "bound": 5.0,
+  "gap": 0.0,
+  "objective": 5.0,
+  "residual": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "unrounded": 5.0,
+  "x": {
+   "A": 0.0,
+   "G": 2.0,
+   "H": 1.0,
+   "bd": 1.0,
+   "cost": 5.0,
+   "give0": 1.0,
+   "give1": 2.0,
+   "make0": 1.0,
+   "make1": 1.0,
+   "z": 1.0
+  }
+ },
+ "seconds": 0.0009999275207519531,
+ "slot": "ebf6e578a7666456e8bcaaf2cb4c9a8d835ec8f73c4e57f6b86e3e554daa89e2",
+ "status": 2
+}

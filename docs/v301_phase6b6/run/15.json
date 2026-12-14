@@ -1,0 +1,25 @@
+{
+ "log": "78d6691497756f71212db299554945a77dc06a98e52c0de58bc06b44dd0f91bd",
+ "peakGB": 0.000327162,
+ "result": {
+  "bound": 1.0,
+  "gap": 0.0,
+  "objective": 1.0,
+  "residual": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "unrounded": 1.0,
+  "x": {
+   "bd": 0.0,
+   "day0": 0.0,
+   "day1": 1.0,
+   "ship": 0.0,
+   "z": 1.0
+  }
+ },
+ "seconds": 0.0009999275207519531,
+ "slot": "841335dcb7aaf76ad76c987d995669a0f00fd89bf770bfd9883d6c2157e62978",
+ "status": 2
+}
