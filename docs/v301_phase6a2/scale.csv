@@ -1,0 +1,7 @@
+size,mode,groups,vehicles,integers,continuous,rows,native_nnz,nnz_payload_MiB,peak_process_MiB,seconds,blocks,whole_matrix
+Small,original,94,2000,174048,0,274383,5413601,61.95,400.05,5.746,1,True
+Small,compact,94,2000,174048,0,152135,1105052,12.65,203.75,2.823,1,True
+Medium,original,633,14000,745388,0,1271407,189024896,2163.22,541.88,54.73,24,False
+Medium,compact,633,14000,745388,0,448046,2816251,32.23,638.14,10.64,1,True
+Full,original,1286,28000,1437568,0,2479165,769785121,8809.49,818.45,203.665,97,False
+Full,compact,1286,28000,1437568,0,806543,4889234,55.95,1163.89,21.757,1,True

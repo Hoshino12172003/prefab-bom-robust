@@ -1,0 +1,23 @@
+{
+  "blocks": 24,
+  "execution_authorized": false,
+  "identity": "c5cba01137a0693bf3a51992152bf91b52756ca8aad9156daa99ccf450398ad0",
+  "integer": 745388,
+  "native_nnz": {
+    "budget": 6049,
+    "ceiling": 150696,
+    "day": 200148,
+    "floor": 17696,
+    "flow": 1317825,
+    "instant": 156247050,
+    "order": 487410,
+    "plan": 5145,
+    "put": 357170,
+    "receipt": 48737,
+    "slots": 49845,
+    "take": 30137125
+  },
+  "peak_process_MiB": 541.88,
+  "rows": 1271407,
+  "seconds": 54.73
+}
