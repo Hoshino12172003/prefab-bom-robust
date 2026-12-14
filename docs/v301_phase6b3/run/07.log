@@ -1,0 +1,56 @@
+
+Gurobi 13.0.1 (win64) logging started Mon Dec 14 21:25:19 2026
+
+Set parameter LogFile to value "docs/v301_phase6b3/run/07.log"
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 225H, instruction set [SSE2|AVX|AVX2]
+Thread count: 14 physical cores, 14 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  120
+MemLimit  2
+SoftMemLimit  1
+FeasibilityTol  1e-08
+IntFeasTol  1e-09
+MIPGap  0
+MIPGapAbs  0
+LogToConsole  0
+Threads  1
+
+Optimize a model with 2299 rows, 2290 columns and 129691 nonzeros (Max)
+Model fingerprint: 0xf3050d17
+Model has 1 linear objective coefficients
+Variable types: 0 continuous, 2290 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+03]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 5e+06]
+  RHS range        [2e+00, 4e+05]
+
+Presolve removed 1684 rows and 1437 columns
+Presolve time: 0.10s
+Presolved: 615 rows, 853 columns, 25054 nonzeros
+Variable types: 0 continuous, 853 integer (3 binary)
+Found heuristic solution: objective 79033.000000
+Found heuristic solution: objective 79034.000000
+Found heuristic solution: objective 79035.000000
+Found heuristic solution: objective 79036.000000
+
+Root relaxation: objective 8.303000e+04, 274 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 83030.0000    0   23 79036.0000 83030.0000  5.05%     -    0s
+H    0     0                    83029.000000 83030.0000  0.00%     -    0s
+H    0     0                    83030.000000 83030.0000  0.00%     -    0s
+     0     0 83030.0000    0   23 83030.0000 83030.0000  0.00%     -    0s
+
+Explored 1 nodes (293 simplex iterations) in 0.13 seconds (0.26 work units)
+Thread count was 1 (of 14 available processors)
+
+Solution count 6: 83030 83029 79036 ... 79033
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 8.303000000000e+04, best bound 8.303000000000e+04, gap 0.0000%

@@ -1,0 +1,54 @@
+
+Gurobi 13.0.1 (win64) logging started Mon Dec 14 21:24:26 2026
+
+Set parameter LogFile to value "docs/v301_phase6b3/run/01.log"
+Gurobi Optimizer version 13.0.1 build v13.0.1rc0 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: Intel(R) Core(TM) Ultra 5 225H, instruction set [SSE2|AVX|AVX2]
+Thread count: 14 physical cores, 14 logical processors, using up to 1 threads
+
+Non-default parameters:
+TimeLimit  120
+MemLimit  2
+SoftMemLimit  1
+FeasibilityTol  1e-08
+IntFeasTol  1e-09
+MIPGap  0
+MIPGapAbs  0
+LogToConsole  0
+Threads  1
+
+Optimize a model with 2295 rows, 2287 columns and 129682 nonzeros (Max)
+Model fingerprint: 0x76031e85
+Model has 1 linear objective coefficients
+Variable types: 0 continuous, 2287 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+03]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [5e+01, 5e+06]
+  RHS range        [4e+01, 4e+05]
+
+Found heuristic solution: objective 74991.000000
+Presolve removed 1684 rows and 1437 columns
+Presolve time: 0.16s
+Presolved: 611 rows, 850 columns, 25045 nonzeros
+Variable types: 0 continuous, 850 integer (0 binary)
+
+Root relaxation: objective 8.303000e+04, 302 iterations, 0.01 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0 83030.0000    0   25 74991.0000 83030.0000  10.7%     -    0s
+H    0     0                    77474.000000 83030.0000  7.17%     -    0s
+H    0     0                    83029.000000 83030.0000  0.00%     -    0s
+H    0     0                    83030.000000 83030.0000  0.00%     -    0s
+     0     0 83030.0000    0   25 83030.0000 83030.0000  0.00%     -    0s
+
+Explored 1 nodes (324 simplex iterations) in 0.19 seconds (0.24 work units)
+Thread count was 1 (of 14 available processors)
+
+Solution count 4: 83030 83029 77474 74991 
+
+Optimal solution found (tolerance 0.00e+00)
+Best objective 8.303000000000e+04, best bound 8.303000000000e+04, gap 0.0000%
