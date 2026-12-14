@@ -1,0 +1,11 @@
+branch,arc,lead,remaining,first_slot,earliest_if_inputs_ready,on_time_windows
+engine,engine-supplier_prod->engine-supplier_inv,1,2,0,2,14|28|42|56
+engine,engine-supplier_inv->zp7,1,1,0,1,14|28|42|56
+gear,gear-supplier_prod->gear-supplier_inv,2,4,0,4,14|28|42|56
+gear,gear-supplier_inv->zp7,2,2,0,2,14|28|42|56
+battery,battery-supplier_trans->battery-supplier_prod,20,22,6,28,42|56
+battery,battery-supplier_prod->battery-supplier_inv,1,2,0,2,14|28|42|56
+battery,battery-supplier_inv->zp7,1,1,0,1,14|28|42|56
+seat,seat-supplier_trans->seat-supplier_prod,23,23,6,29,42|56
+seat,seat-supplier_prod->seat-supplier_inv,0,0,0,0,14|28|42|56
+seat,seat-supplier_inv->zp7,0,0,0,0,14|28|42|56

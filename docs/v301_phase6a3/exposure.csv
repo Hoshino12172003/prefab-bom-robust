@@ -1,0 +1,7 @@
+event,resource,first_loss,earliest_conditional,first_ceiling_drop,peak_ceiling_drop,last_ceiling_drop
+S_MED,BUY@battery-supplier_trans,6,28,NA,0,0
+S_HIGH,BUY@battery-supplier_trans,6,28,NA,0,0
+P_MED,battery-supplier_prod->battery-supplier_inv,3,5,7,197,0
+P_HIGH,battery-supplier_prod->battery-supplier_inv,3,5,7,663,215
+T_MED,battery-supplier_inv->zp7,8,9,9,74,0
+T_HIGH,battery-supplier_inv->zp7,8,9,9,221,0
