@@ -1,0 +1,149 @@
+{
+  "execution_authorized": false,
+  "items": [
+    {
+      "id": "normal",
+      "input": "5fac12d76173c9702bf0826b3441b34b6f4abe309f92f985eb9d9211aa81f191",
+      "target": [
+        "2",
+        "0",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR"
+      ]
+    },
+    {
+      "id": "absorbed",
+      "input": "c7017820fe8a725240907f4dedbf9088b9be5fe3b4772c71aca6369d1d1b0875",
+      "target": [
+        "2",
+        "0",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "MILD"
+      ]
+    },
+    {
+      "id": "zero",
+      "input": "837c6446aea775e7819da85f2a3e82cf12d2024db1649a0ee41c6567cd5d8803",
+      "target": [
+        "1",
+        "2",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "scarce",
+      "input": "4f7fa53c94194a48cb01042e286b9ff2508a2bcb65dd9afe7f63b8c9edae20eb",
+      "target": [
+        "1",
+        "2",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "raw",
+      "input": "d4f4d6a728df1419798edb490d89cdb928811896461396a6d4e3cf9648d9581b",
+      "target": [
+        "1",
+        "2",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "module",
+      "input": "a646e8fba7393d852177df18571374758db14f96551134234bc009a04ed08868",
+      "target": [
+        "1",
+        "2",
+        "0"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "finished",
+      "input": "4290bc80d5a2d503639ebbacccb8dd9dab045f69b187e852c8c8dd198a500f82",
+      "target": [
+        "2",
+        "0",
+        "59/40"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "open",
+      "input": "a3f1ff52ca82a1d45d5492315bb5445e1b08f011e982aca8eafc148263ea90a7",
+      "target": [
+        "2",
+        "0",
+        "59/40"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "strict",
+      "input": "bd208071f4718cfb9ac89592a70f889278d32ef99b64397526372dae09447453",
+      "target": [
+        "2",
+        "0",
+        "36139/14600"
+      ],
+      "stages": 3,
+      "fixed": [
+        "NR",
+        "STOP"
+      ]
+    },
+    {
+      "id": "strict_zero",
+      "input": "bcef4a85dbff960ab1d4a51edcf9c07535bbff24fd452f98435c0c888d1f883c",
+      "target": "INFEASIBLE",
+      "stages": 1,
+      "fixed": []
+    }
+  ],
+  "max_calls": 45,
+  "params": {
+    "Threads": 1,
+    "TimeLimit": 30,
+    "Seed": 0,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "IntFeasTol": 1e-09,
+    "FeasibilityTol": 1e-08,
+    "MemLimit": 2,
+    "SoftMemLimit": 1
+  }
+}
