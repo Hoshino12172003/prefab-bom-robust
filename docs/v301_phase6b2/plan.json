@@ -1,0 +1,68 @@
+{
+  "files": {
+    "src/prefab_auto_economics/exact.py": "5c58441d6d6ef71b39248a593c2faeafe0a32f931bbe797a5e7be098fe4ab556",
+    "src/prefab_auto_economics/limited.py": "66b4668a5a4f73309e6629ed9bfecb67a0e930fd7ddf8a3919398b6085ba3283",
+    "src/prefab_auto_economics/pilot.py": "fdc5406a6010503767f12e9323a498b7f6254b3a0efb31f46b091241785d9752",
+    "src/prefab_auto_economics/prices.py": "d442b6c205585d103c17c84d96b30062e6f79f9aaa32fc31cb100e17b92ccc86",
+    "src/prefab_auto_economics/review.py": "90183246837e20ea2f61318a5101652e5ddffbc93d0c617cdb0a11e65a3b4918",
+    "docs/v301_phase6a6c/frozen.csv": "c28efcf0958e533b51a519040096818962d933b93c34c3b5e7c6d1e04dfc0bcb",
+    "docs/v301_phase6a5/periodic.py": "0ed4d68d52b90f7e6e36d89bb81e6e053aa7880eb808ec523e91defdcec19c19",
+    "docs/v301_phase6a4/generate.py": "7d3e6a5a36741c2957fe8c6a5e9347d08a597a3341a65cb69baf03adc709420d",
+    "src/prefab_v301/verification.py": "7070fbb61038ebed1006aa61b3fcfafc989ad2a5d1c5f6d318dbd4b7a4c4b58c",
+    "src/prefab_v301_v2/model.py": "d261c517fa7825ff57881a85e612a7b55a1391f3a3428479ff1611edb1fc4c0f",
+    "src/prefab_v301_v2/design.py": "69f45fdafbe0e649251c0a4bb7788f79f1c157f3f6021704e31e15999cf0068a"
+  },
+  "params": {
+    "TimeLimit": 120,
+    "Threads": 1,
+    "Seed": 0,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "IntFeasTol": 1e-09,
+    "FeasibilityTol": 1e-08,
+    "SoftMemLimit": 1,
+    "MemLimit": 2,
+    "LogToConsole": 0
+  },
+  "digits": [
+    5,
+    5,
+    5,
+    5,
+    6,
+    3,
+    4,
+    4,
+    3
+  ],
+  "cap": 58,
+  "first_gate": 36,
+  "scope": "5 tiny then V2 NR+6 shocks, normal nonbattery witness, full kits, no early assembly, 0 then 37.6125 Raw T1, Intermediate, Finished, LFP assembly 10%",
+  "expected": [
+    [
+      "0",
+      "4",
+      "0"
+    ],
+    [
+      "1",
+      "2",
+      "111118111916667/108770000000000"
+    ],
+    [
+      "1",
+      "2",
+      "111118111916667/108770000000000"
+    ],
+    [
+      "2",
+      "0",
+      "111118111916667/54385000000000"
+    ],
+    [
+      "2",
+      "0",
+      "111118111916667/54385000000000"
+    ]
+  ]
+}
