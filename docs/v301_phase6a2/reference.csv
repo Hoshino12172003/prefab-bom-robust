@@ -1,0 +1,9 @@
+day,activity,finish,units,cost,resource,resource_day_limit
+-22,BUY@battery-supplier_trans:componment_battery1,-22,510,51/2,BUY@battery-supplier_trans,1029
+-22,BUY@battery-supplier_trans:componment_battery2,-22,306,153/10,BUY@battery-supplier_trans,1029
+-22,BUY@battery-supplier_trans:componment_battery3,-22,204,51/5,BUY@battery-supplier_trans,1029
+-22,battery-supplier_trans::battery-supplier_prod::componment_battery1,-2,510,51/20,battery-supplier_trans->battery-supplier_prod,1029
+-22,battery-supplier_trans::battery-supplier_prod::componment_battery2,-2,306,153/100,battery-supplier_trans->battery-supplier_prod,1029
+-22,battery-supplier_trans::battery-supplier_prod::componment_battery3,-2,204,51/50,battery-supplier_trans->battery-supplier_prod,1029
+-2,battery-supplier_prod::battery-supplier_inv::BEV,-1,51,51/4,battery-supplier_prod->battery-supplier_inv,147
+-1,battery-supplier_inv::zp7::BEV,0,51,51/8,battery-supplier_inv->zp7,147
