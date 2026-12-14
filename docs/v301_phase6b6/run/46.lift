@@ -1,0 +1,87 @@
+{
+ "cost": "242555596453/6449550000",
+ "kits": [
+  0,
+  7,
+  30,
+  0
+ ],
+ "pre": [
+  [
+   [
+    -22,
+    "BUY@battery-supplier_trans:componment_battery1"
+   ],
+   370
+  ],
+  [
+   [
+    -22,
+    "BUY@battery-supplier_trans:componment_battery2"
+   ],
+   222
+  ],
+  [
+   [
+    -22,
+    "BUY@battery-supplier_trans:componment_battery3"
+   ],
+   148
+  ],
+  [
+   [
+    -22,
+    "battery-supplier_trans::battery-supplier_prod::componment_battery1"
+   ],
+   370
+  ],
+  [
+   [
+    -22,
+    "battery-supplier_trans::battery-supplier_prod::componment_battery2"
+   ],
+   222
+  ],
+  [
+   [
+    -22,
+    "battery-supplier_trans::battery-supplier_prod::componment_battery3"
+   ],
+   148
+  ],
+  [
+   [
+    -2,
+    "battery-supplier_prod::battery-supplier_inv::BEV"
+   ],
+   30
+  ]
+ ],
+ "scores": {
+  "NR": [
+   83663,
+   717,
+   0
+  ],
+  "P_HIGH": [
+   83402,
+   18795,
+   0
+  ],
+  "P_MED": [
+   83412,
+   4803,
+   0
+  ],
+  "S_HIGH": [
+   83030,
+   18504,
+   0
+  ],
+  "S_MED": [
+   83372,
+   2565,
+   0
+  ]
+ }
+}
