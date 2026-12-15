@@ -1,0 +1,70 @@
+{
+  "joint": {
+    "ledger_count": 62,
+    "outcomes": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "otd_lock": 2,
+    "conditional_bd": 3
+  },
+  "cuts": {
+    "support_checks": 175284,
+    "integer_cover_checks": 87642
+  },
+  "projection": {
+    "feasible_tables": 64575,
+    "infeasible_tables": 961
+  },
+  "execution_authorized": false
+}
