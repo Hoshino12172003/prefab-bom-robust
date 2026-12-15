@@ -1,0 +1,14 @@
+{
+  "dataset":"C-v1","baseline":"27edcb8e02946d4536a018a9c4ba78407d45cdad",
+  "execution_authorized":false,"evidence":"SYNTHETIC_ALGORITHM_BENCHMARK_ONLY",
+  "classes":{
+    "S":{"branches":[3,4],"products":6,"stages":[1,1],"seed_base":7100},
+    "M":{"branches":[6,8],"products":16,"stages":[1,2],"seed_base":7200},
+    "L":{"branches":[12,13],"products":40,"stages":[2,3],"seed_base":7300}
+  },
+  "replicates":10,"panels":[16,32,64,128],"waves":[0,4,8,12],"tail":7,
+  "profiles":{"STOP":[4,1,0],"MEDIUM":[3,2,1],"LONG":[2,3,2]},
+  "clock":"START","price_ticks":{"purchase":100,"transport":10,"processing":25,"holding":1},
+  "quota_divisor":4,"budget_reference":"one complete first configuration at OEM before reveal",
+  "selection":"shuffle resource-wave-profile tuples using seed+10000, take prefixes after NR. No resampling."
+}

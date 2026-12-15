@@ -1,0 +1,26 @@
+test_all_certificates (test_v301_phase7b1.RiskPanels.test_all_certificates) ... ok
+test_calendar (test_v301_phase7b1.RiskPanels.test_calendar) ... ok
+test_direct_identity (test_v301_phase7b1.RiskPanels.test_direct_identity) ... ok
+test_gamma (test_v301_phase7b1.RiskPanels.test_gamma) ... ok
+test_regression (test_v301_phase7b1.RiskPanels.test_regression) ... ok
+test_scope (test_v301_phase7b1.RiskPanels.test_scope) ... ok
+test_timing_incomparable (test_v301_phase7b1.RiskPanels.test_timing_incomparable) ... ok
+test_baseline (test_v301_phase7b1b.Audit.test_baseline) ... ok
+test_exact (test_v301_phase7b1b.Audit.test_exact) ... ok
+test_gamma_and_panel_partition (test_v301_phase7b1b.Audit.test_gamma_and_panel_partition) ... ok
+test_time (test_v301_phase7b1b.Audit.test_time) ... ok
+test_upper_and_lower (test_v301_phase7b1b.Audit.test_upper_and_lower) ... ok
+test_budget (test_v301_phase7b2.DatasetC.test_budget) ... ok
+test_interruption (test_v301_phase7b2.DatasetC.test_interruption) ... ok
+test_missing_components (test_v301_phase7b2.DatasetC.test_missing_components) ... ok
+test_native_counts (test_v301_phase7b2.DatasetC.test_native_counts) ... ok
+test_nested (test_v301_phase7b2.DatasetC.test_nested) ... ok
+test_registry (test_v301_phase7b2.DatasetC.test_registry) ... ok
+test_reveal (test_v301_phase7b2.DatasetC.test_reveal) ... ok
+test_unregistered_panel (test_v301_phase7b2.DatasetC.test_unregistered_panel) ... ok
+test_witness_and_component_totals (test_v301_phase7b2.DatasetC.test_witness_and_component_totals) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 38.715s
+
+OK
