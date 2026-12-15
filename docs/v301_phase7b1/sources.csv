@@ -1,0 +1,20 @@
+source,resource,unit,active_days,min_to_car
+R00,BUY@battery-supplier_trans,qualified material starts per day,9,22
+R01,BUY@engine-supplier_prod,qualified material starts per day,65,2
+R02,BUY@gear-supplier_prod,qualified material starts per day,65,4
+R03,BUY@seat-supplier_trans,qualified material starts per day,9,23
+R04,battery-supplier_inv->zp7,item starts per day,65,1
+R05,battery-supplier_prod->battery-supplier_inv,item starts per day,65,2
+R06,battery-supplier_trans->battery-supplier_prod,item starts per day,9,22
+R07,engine-supplier_inv->zp7,item starts per day,65,1
+R08,engine-supplier_prod->engine-supplier_inv,item starts per day,65,2
+R09,gear-supplier_inv->zp7,item starts per day,65,2
+R10,gear-supplier_prod->gear-supplier_inv,item starts per day,65,4
+R11,seat-supplier_inv->zp7,item starts per day,65,0
+R12,seat-supplier_prod->seat-supplier_inv,item starts per day,65,0
+R13,seat-supplier_trans->seat-supplier_prod,item starts per day,9,23
+R14,zp7->zp8,source capacity units per day,65,0
+SITE_battery,BUY@battery-supplier_trans,qualified material starts per day,9,22
+SITE_battery,battery-supplier_trans->battery-supplier_prod,item starts per day,9,22
+SITE_seat,BUY@seat-supplier_trans,qualified material starts per day,9,23
+SITE_seat,seat-supplier_trans->seat-supplier_prod,item starts per day,9,23
