@@ -1,0 +1,12 @@
+test_all_certificates (test_v301_phase7b1.RiskPanels.test_all_certificates) ... ok
+test_calendar (test_v301_phase7b1.RiskPanels.test_calendar) ... ok
+test_direct_identity (test_v301_phase7b1.RiskPanels.test_direct_identity) ... ok
+test_gamma (test_v301_phase7b1.RiskPanels.test_gamma) ... ok
+test_regression (test_v301_phase7b1.RiskPanels.test_regression) ... ok
+test_scope (test_v301_phase7b1.RiskPanels.test_scope) ... ok
+test_timing_incomparable (test_v301_phase7b1.RiskPanels.test_timing_incomparable) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 13.273s
+
+OK
