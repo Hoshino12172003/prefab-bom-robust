@@ -1,0 +1,419 @@
+{
+ "matrices": [
+  [
+   -1560666707,
+   42,
+   31,
+   100
+  ],
+  [
+   -415490018,
+   42,
+   32,
+   102
+  ],
+  [
+   -1607277066,
+   42,
+   32,
+   101
+  ],
+  [
+   1811368987,
+   42,
+   33,
+   103
+  ],
+  [
+   1518492863,
+   24,
+   19,
+   56
+  ],
+  [
+   -412705628,
+   24,
+   19,
+   56
+  ],
+  [
+   -406027076,
+   24,
+   19,
+   56
+  ],
+  [
+   2642176,
+   24,
+   19,
+   56
+  ]
+ ],
+ "scope": {
+  "base": "6c872f2077450c6ea0c4d23394f03df7ff0b9025",
+  "cases": [
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      2,
+      1,
+      0
+     ]
+    ],
+    "budget": 4,
+    "domain": "Open",
+    "fixed": null,
+    "target": [
+     2,
+     3,
+     4
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      0
+     ]
+    ],
+    "budget": 4,
+    "domain": "G",
+    "fixed": null,
+    "target": [
+     1,
+     5,
+     2
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      0
+     ]
+    ],
+    "budget": 4,
+    "domain": "Dedicated",
+    "fixed": null,
+    "target": [
+     2,
+     4,
+     4
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      2,
+      1,
+      0
+     ]
+    ],
+    "budget": 4,
+    "domain": "Strict",
+    "fixed": null,
+    "target": [
+     2,
+     3,
+     4
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "budget": null,
+    "domain": "Fixed",
+    "fixed": [
+     2,
+     0,
+     1
+    ],
+    "target": [
+     2,
+     3
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "budget": null,
+    "domain": "Fixed",
+    "fixed": [
+     2,
+     0,
+     1
+    ],
+    "target": [
+     3,
+     2
+    ],
+    "tracks": [
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      2
+     ]
+    ],
+    "budget": null,
+    "domain": "Fixed",
+    "fixed": [
+     2,
+     0,
+     2
+    ],
+    "target": [
+     3,
+     1
+    ],
+    "tracks": [
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "allowed": [
+     [
+      2,
+      0,
+      2
+     ]
+    ],
+    "budget": null,
+    "domain": "Fixed",
+    "fixed": [
+     2,
+     0,
+     2
+    ],
+    "target": [
+     3,
+     2
+    ],
+    "tracks": [
+     [
+      2,
+      0,
+      1,
+      0
+     ]
+    ]
+   }
+  ],
+  "hashes": {
+   "docs/v301_phase6b7/SHA256SUMS.txt": "60b652a34f40825daba3edee712287584eaec0f218f0ead5d09f556e86aef2af",
+   "docs/v301_phase6b8/audit.py": "c7853e46b91b750a16b1fecd6c613fc216a3538715385ff20c6031c4eb692fa1",
+   "docs/v301_phase6b8/certify.py": "b51fda696dd2d52732f96abc18f3e332d41d22645b9951e3a897389358892e81",
+   "docs/v301_phase6b8/protocol.md": "beba2ea04221fefcd5538bc5dce85a46e842fb37847e847244ba6ea001797784"
+  },
+  "limit": 20,
+  "order": [
+   [
+    0,
+    "OTD"
+   ],
+   [
+    0,
+    "BD"
+   ],
+   [
+    0,
+    "cost"
+   ],
+   [
+    1,
+    "OTD"
+   ],
+   [
+    1,
+    "BD"
+   ],
+   [
+    1,
+    "cost"
+   ],
+   [
+    2,
+    "OTD"
+   ],
+   [
+    2,
+    "BD"
+   ],
+   [
+    2,
+    "cost"
+   ],
+   [
+    3,
+    "OTD"
+   ],
+   [
+    3,
+    "BD"
+   ],
+   [
+    3,
+    "cost"
+   ],
+   [
+    4,
+    "OTD"
+   ],
+   [
+    4,
+    "BD"
+   ],
+   [
+    5,
+    "OTD"
+   ],
+   [
+    5,
+    "BD"
+   ],
+   [
+    6,
+    "OTD"
+   ],
+   [
+    6,
+    "BD"
+   ],
+   [
+    7,
+    "OTD"
+   ],
+   [
+    7,
+    "BD"
+   ]
+  ],
+  "params": {
+   "FeasibilityTol": 1e-08,
+   "IntFeasTol": 1e-09,
+   "LogToConsole": 0,
+   "MIPGap": 0,
+   "MIPGapAbs": 0,
+   "MemLimit": 2,
+   "Seed": 0,
+   "SoftMemLimit": 1,
+   "Threads": 1,
+   "TimeLimit": 120
+  },
+  "version": [
+   13,
+   0,
+   1
+  ]
+ }
+}

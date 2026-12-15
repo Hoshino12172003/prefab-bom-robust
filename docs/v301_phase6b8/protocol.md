@@ -1,0 +1,5 @@
+# Phase 6B-8 · one technical session only
+
+Base 6c872f2077450c6ea0c4d23394f03df7ff0b9025. Explicit user approval for up to 20 calls. No automotive or earlier experiments. Fail closed on any discrepancy, no retries. Technical input is the previously reported first strict BD reversal in #47. Two simultaneous products each have two orders due day 0. Day 1 close inclusive. A=(1,1,1,1), B=(2,0,1,0) are daily total conversion limits followed by daily per-product conversion limits. One input per conversion, no lead, no cross-product substitution. Inventory total <=4. Prices 1,2,2.
+
+01–12 budget 4, Open/G/Dedicated/Strict in order. All 3 levels per domain. 13–20 evaluate fixed stocks (2,0,1) and (2,0,2), each A then B separately, two levels each. The latter costs 6 and is not a budget-4 candidate. Targets and all allowed optimal vectors come from independent state enumeration. Never constrain decisions to expected optimal vectors. Lock actual certified values only. Params follow #46. Scope ends at 20. No expansion to a later run.
