@@ -22,7 +22,7 @@ def verify(n):
     ref=None
     result={}
     for method in config['order']:
-        dest=root/method
+        dest=root/('no_bounds_part2' if n=='C-S-02-R128' and method=='no_bounds' else method)
         summary=json.loads((dest/'result.json').read_text())
         if summary['status']!='CERTIFIED':
             require(summary['status'] in ('MEM_LIMIT','TIME_LIMIT','METHOD_LIMIT'),'unknown')

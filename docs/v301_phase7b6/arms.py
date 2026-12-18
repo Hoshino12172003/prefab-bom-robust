@@ -136,9 +136,15 @@ def requests(data,method,env,emit):
         emit(dict(body,digest=parent))
     log(dict(event='screen',method=method,root=root,proof=proof,seconds=perf_counter()-start,
              witnesses={w:[sorted(x.items()),sorted(y.items())] for w,(x,y) in safe.items()}))
-    engine = adaptive(reduced,log,method) if method=='adaptive' or method.startswith('no_') else lccg.progress(reduced,method,log)
+    uses_bank = method=='adaptive' or method.startswith('no_')
+    engine = adaptive(reduced,log,method) if uses_bank else lccg.progress(reduced,method,log)
     try:
         q = next(engine)
+        if method=='no_bounds' and data.inst.experiment_id=='C-S-02-R128':
+            from recover import first
+            plan,digest=first(pool,q,root)
+            log(dict(event='resume',source=digest,previous_calls=1))
+            q=engine.send((plan,digest))
         while True:
             t = perf_counter()
             d = pool.get(q)
@@ -157,7 +163,7 @@ def requests(data,method,env,emit):
                      bound=m.ObjBoundC if ans else None,objective=m.ObjVal if ans else None,
                      gap=m.MIPGap if ans else None,values=list(map(round,m.getAttr('X'))) if ans else None))
             try:
-                q = engine.send((ans,parent) if method=='adaptive' else ans)
+                q = engine.send((ans,parent) if uses_bank else ans)
             except StopIteration as done:
                 return done.value
     except Exception as err:

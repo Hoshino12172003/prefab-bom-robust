@@ -29,7 +29,7 @@ local.requests = requests
 
 def freeze(n):
     check(n in SIZES and gp.gurobi.version()==(13,0,1),'environment')
-    check(not git('status','--porcelain') and git('rev-parse','HEAD^')==BASE,'baseline')
+    check(not git('status','--porcelain') and git('rev-parse','HEAD^')=='04a6d04b9fcf65b336e4a57e951455847f1b9673','baseline')
     name,risk=n.rsplit('-R',1)
     data=load(name,int(risk))
     with (ROOT/'docs/v301_phase7b2/instances.csv').open() as f:
@@ -53,22 +53,32 @@ def main(n):
     print(n,manifest['limits'],flush=True)
     if sys.argv[1]=='--check':
         return
+    check(n in SIZES[-2:],'only outstanding panels')
+    resume=n==SIZES[-2]
     dest=OUT/data.inst.experiment_id
-    methods=manifest['order']
+    if resume:
+        original=json.loads((dest/'manifest.json').read_text())
+        check(dict(manifest,head='04a6d04b9fcf65b336e4a57e951455847f1b9673')==original,'changed configuration')
+        manifest['limits']['no_bounds']-=1
+    suffix='continuation_' if resume else ''
+    methods=manifest['order'][4:] if resume else manifest['order']
     if sys.argv[1]=='--worker':
         m=sys.argv[3]
-        check(json.loads((dest/'manifest.json').read_text())==manifest,'worker identity')
-        check(m in methods and not (dest/m).exists(),'duplicate')
-        (dest/m).mkdir()
-        local.run(data,m,dest/m,manifest['limits'][m],json.loads(sys.argv[4]))
+        check(json.loads((dest/(suffix+'manifest.json')).read_text())==manifest,'worker identity')
+        folder=dest/('no_bounds_part2' if resume and m=='no_bounds' else m)
+        check(m in methods and not folder.exists(),'duplicate')
+        folder.mkdir()
+        local.run(data,m,folder,manifest['limits'][m],json.loads(sys.argv[4]))
         return
     check(sys.argv[1]=='--run' and psutil.virtual_memory().available>=12*GIB,'admission')
     for k in SIZES[:SIZES.index(n)]:
         check((OUT/k/'verified.json').is_file(),'prior review missing')
-    dest.mkdir(parents=True,exist_ok=False)
-    (dest/'manifest.json').write_text(json.dumps(manifest,indent=2))
-    ref=None
-    with (dest/'summary.csv').open('x',newline='') as f:
+    if not resume:
+        dest.mkdir(parents=True,exist_ok=False)
+    with (dest/(suffix+'manifest.json')).open('x') as out:
+        json.dump(manifest,out,indent=2)
+    ref=json.loads((dest/'D/result.json').read_text())['levels'] if resume else None
+    with (dest/(suffix+'summary.csv')).open('x',newline='') as f:
         writer=csv.writer(f)
         writer.writerow('method status calls masters cuts solver_s wall_s levels peak_MiB'.split())
         for m in methods:
@@ -89,7 +99,8 @@ def main(n):
                 if proc.poll() is None:
                     proc.kill()
                     proc.wait()
-            row=json.loads((dest/m/'result.json').read_text())
+            folder=dest/('no_bounds_part2' if resume and m=='no_bounds' else m)
+            row=json.loads((folder/'result.json').read_text())
             writer.writerow([*row.values(),round(peak/2**20,1)])
             f.flush()
             print(row,flush=True)
