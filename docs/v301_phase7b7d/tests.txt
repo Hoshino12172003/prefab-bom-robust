@@ -1,0 +1,17 @@
+PASS 30 files and 19 panel identities (U14 registry only)
+test_all_arms (__main__.Candidate.test_all_arms) ... ok
+test_build_only (__main__.Candidate.test_build_only) ... ok
+test_dynamic (__main__.Candidate.test_dynamic) ... ok
+test_dynamic_limit (__main__.Candidate.test_dynamic_limit) ... ok
+test_gating (__main__.Candidate.test_gating) ... ok
+test_known_service (__main__.Candidate.test_known_service) ... ok
+test_matrix_replay_all_levels (__main__.Candidate.test_matrix_replay_all_levels) ... ok
+test_no_oracle_cuts_on_failure (__main__.Candidate.test_no_oracle_cuts_on_failure) ... ok
+test_reject_wrong_fixed_policy (__main__.Candidate.test_reject_wrong_fixed_policy) ... ok
+test_single_vs_multi (__main__.Candidate.test_single_vs_multi) ... ok
+test_static_parity (__main__.Candidate.test_static_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.981s
+
+OK
