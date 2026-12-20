@@ -1,0 +1,103 @@
+{
+  "execution_authorized": false,
+  "panels": [
+    {
+      "name": "H7H-S-01-ordinary-R16",
+      "size": "S",
+      "multi": false,
+      "input": "da1e516a14e532e9e0ff793384dd62237e81acc145e83e7a59de3e468ac232ab",
+      "order": [
+        "D",
+        "DA",
+        "B",
+        "BScreen",
+        "BA"
+      ],
+      "limits": {
+        "D": 3,
+        "DA": 3,
+        "B": 675,
+        "BScreen": 675,
+        "BA": 675
+      }
+    },
+    {
+      "name": "H7H-S-01-multi-R16",
+      "size": "S",
+      "multi": true,
+      "input": "0ba283aaa740ea01272cb0f87f88aa9c643529cfab3e25a429a330ea251e6322",
+      "order": [
+        "DA",
+        "B",
+        "BScreen",
+        "BA",
+        "D"
+      ],
+      "limits": {
+        "DA": 3,
+        "B": 675,
+        "BScreen": 675,
+        "BA": 675,
+        "D": 3
+      }
+    },
+    {
+      "name": "H7H-M-01-ordinary-R16",
+      "size": "M",
+      "multi": false,
+      "input": "5823e02c51bd82cd70e4499b62631d5e9abace319581e970536f751cd44a6154",
+      "order": [
+        "B",
+        "BScreen",
+        "BA",
+        "D",
+        "DA"
+      ],
+      "limits": {
+        "B": 675,
+        "BScreen": 675,
+        "BA": 675,
+        "D": 3,
+        "DA": 3
+      }
+    },
+    {
+      "name": "H7H-M-01-multi-R16",
+      "size": "M",
+      "multi": true,
+      "input": "134522760e1e266aa233d360b34fd295e0cbdda4fddf2dabdb2324874f8ac5d0",
+      "order": [
+        "BScreen",
+        "BA",
+        "D",
+        "DA",
+        "B"
+      ],
+      "limits": {
+        "BScreen": 675,
+        "BA": 675,
+        "D": 3,
+        "DA": 3,
+        "B": 675
+      }
+    }
+  ],
+  "params": {
+    "Threads": 1,
+    "TimeLimit": 300,
+    "Seed": 0,
+    "MIPGap": 0,
+    "MIPGapAbs": 0,
+    "IntFeasTol": 1e-09,
+    "FeasibilityTol": 1e-08,
+    "SoftMemLimit": 8,
+    "MemLimit": 12,
+    "DualReductions": 0
+  },
+  "solver": [
+    13,
+    0,
+    1
+  ],
+  "base": "b213cbd59e7604d163e059b0a3dc891afb8a8057"
+}
