@@ -1,0 +1,70 @@
+[
+  {
+    "method": "BOM",
+    "levels": [
+      26065,
+      33280,
+      {
+        "rational": [
+          12051,
+          9125
+        ]
+      }
+    ],
+    "wall_s": 1864.7173804994673,
+    "calls": 8,
+    "status": "CERTIFIED",
+    "events_sha256": "387847317baf900403d0011460893801ca34b7c83bddce2dc739c515e7205276"
+  },
+  {
+    "method": "D3",
+    "levels": [
+      26065,
+      33280,
+      {
+        "rational": [
+          12051,
+          9125
+        ]
+      }
+    ],
+    "wall_s": 2196.76052790042,
+    "calls": 3,
+    "status": "CERTIFIED",
+    "events_sha256": "dbcf6b25d0bd3bd366ed9c97fb96096779ab3e1a31d7944a8691364ba59ee4ee"
+  },
+  {
+    "method": "G",
+    "levels": [
+      26065,
+      33280,
+      {
+        "rational": [
+          12051,
+          9125
+        ]
+      }
+    ],
+    "wall_s": 2381.7275688992813,
+    "calls": 23,
+    "status": "CERTIFIED",
+    "events_sha256": "e71ce6d4da84b3e5bab7a17e2399d3eaee8beb977340a591b6a47ae68748d6df"
+  },
+  {
+    "method": "D",
+    "levels": [
+      26065,
+      33280,
+      {
+        "rational": [
+          12051,
+          9125
+        ]
+      }
+    ],
+    "wall_s": 6412.635574599728,
+    "calls": 3,
+    "status": "CERTIFIED",
+    "events_sha256": "563e61eec1be10ede1c8a342aee7a464656dc9e13f68b55726b3cd7bc56dd4eb"
+  }
+]
