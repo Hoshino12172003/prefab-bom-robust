@@ -1,0 +1,501 @@
+{
+  "execution_authorized": false,
+  "panels": [
+    {
+      "name": "H7D-S-01-ordinary-R16",
+      "input": "3547e4231f393e98c6a657a0c1c20254e155920ca867464b650ac7b8f8b3f1ed",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS"
+      ],
+      "caps": {
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675
+      }
+    },
+    {
+      "name": "H7D-S-01-multi-R16",
+      "input": "37aa6e3be05a4c963f8cb814ee8e27111520a91c7a8d223faae7ef91e12d68fa",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D"
+      ],
+      "caps": {
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3
+      }
+    },
+    {
+      "name": "H7D-S-02-ordinary-R16",
+      "input": "b5ddf7f8291e3d48202fd18e3978c8d022513491a3bf3d6b6935f28826d8ed93",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G"
+      ],
+      "caps": {
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675
+      }
+    },
+    {
+      "name": "H7D-S-02-multi-R16",
+      "input": "a80c5b7923886df538b4af27bb3466869fbdb5f97d6e7d15ed552eeac80890d7",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B"
+      ],
+      "caps": {
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675
+      }
+    },
+    {
+      "name": "H7D-S-03-ordinary-R16",
+      "input": "f101d08a45ece33ff0829c3b3bb19f40b6cf6844556ce5f4fdc460d4c2eb87ca",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ"
+      ],
+      "caps": {
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3
+      }
+    },
+    {
+      "name": "H7D-S-03-multi-R16",
+      "input": "266beba8fdcdd4faca91ebb88333e18175125cdc4b0a8953df0bb663c19ee08b",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM"
+      ],
+      "caps": {
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3
+      }
+    },
+    {
+      "name": "H7D-M-01-ordinary-R16",
+      "input": "373397506c318fef11dcd218c56779aca2c1df690ff51655cc7343c4cc51d466",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ"
+      ],
+      "caps": {
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720
+      }
+    },
+    {
+      "name": "H7D-M-01-multi-R16",
+      "input": "c3394d55db895d8625a5e91970f9d4a75858e58fd311d595b9bc8282902ef071",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM"
+      ],
+      "caps": {
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720
+      }
+    },
+    {
+      "name": "H7D-M-02-ordinary-R16",
+      "input": "3e3808979dacc09ece378ae9132ece6f8996c780ab7b3388a935b002b2417465",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS"
+      ],
+      "caps": {
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675
+      }
+    },
+    {
+      "name": "H7D-M-02-multi-R16",
+      "input": "d32d995693f51f4f42d3542fee4b4d797bcfc9ef09c476938eff8bb2c184765a",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D"
+      ],
+      "caps": {
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3
+      }
+    },
+    {
+      "name": "H7D-M-03-ordinary-R16",
+      "input": "7fc0d7b51197d7a266f51302e479a28980fc7edb466a3c318761771e0de4adff",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G"
+      ],
+      "caps": {
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675
+      }
+    },
+    {
+      "name": "H7D-M-03-multi-R16",
+      "input": "7ae67960f7901ec3e2301840d36abff908c4caea6ba5fe234621bbf8a0a7871d",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B"
+      ],
+      "caps": {
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675
+      }
+    },
+    {
+      "name": "H7D-L-01-ordinary-R16",
+      "input": "6fd2f72c88d96cff8eaa1f4da4729dc1cb0329bfc1b18697d4c7175ae3b5e233",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ"
+      ],
+      "caps": {
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3
+      }
+    },
+    {
+      "name": "H7D-L-01-multi-R16",
+      "input": "f05c77b3b8215c3207ce97a2489bd65a2b078c958ea245ab73ebe573f7cc9422",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM"
+      ],
+      "caps": {
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3
+      }
+    },
+    {
+      "name": "H7D-L-02-ordinary-R16",
+      "input": "7237a5a2f39c68e2cacb7a8f531b2acf838cfdbdb8b822ece3b33389eafc1469",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BM",
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ"
+      ],
+      "caps": {
+        "BM": 720,
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720
+      }
+    },
+    {
+      "name": "H7D-L-02-multi-R16",
+      "input": "932eb8418aa24337e46a36eba4a55645b71a594ca62432ae61462afacdd3c96f",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "BS",
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM"
+      ],
+      "caps": {
+        "BS": 675,
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720
+      }
+    },
+    {
+      "name": "H7D-L-03-ordinary-R16",
+      "input": "0f2d6462f59c9c48852f07bc8761f1731b2e479cd238e39ce0cf8a16493d4360",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "D",
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS"
+      ],
+      "caps": {
+        "D": 3,
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675
+      }
+    },
+    {
+      "name": "H7D-L-03-multi-R16",
+      "input": "1664223bce97e336d12652f318f2007715194c06714383b79c59b8bb56022cbf",
+      "tracks": 16,
+      "representatives": 15,
+      "order": [
+        "G",
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D"
+      ],
+      "caps": {
+        "G": 675,
+        "B": 675,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 720,
+        "BM": 720,
+        "BS": 675,
+        "D": 3
+      }
+    },
+    {
+      "name": "U14",
+      "input": "10a429543284383e4f1d75da3f06c81cff5868aa90e79877b9dd0e8768347d43",
+      "tracks": 7,
+      "representatives": 3,
+      "order": [
+        "B",
+        "DJ",
+        "DM",
+        "BJ",
+        "BM",
+        "BS",
+        "D",
+        "G"
+      ],
+      "caps": {
+        "B": 27,
+        "DJ": 3,
+        "DM": 3,
+        "BJ": 36,
+        "BM": 36,
+        "BS": 27,
+        "D": 3,
+        "G": 27
+      }
+    }
+  ],
+  "methods": 152,
+  "call_ceiling": 62694
+}
