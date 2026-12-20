@@ -30,8 +30,8 @@ def disabled(mode):
 def config():
     check(__debug__ and ROOT==run.Path.cwd() and os.getenv('PYTHONHASHSEED')=='0','root or seed')
     check(gp.gurobi.version()==(13,0,1) and not local.git('status','--porcelain')
-          and local.git('rev-parse','HEAD^')==BASE,'version or checkout')
-    check(sha(alg.HERE/'freeze.json')=='11854a02d548053bc0d5a446806b010eeecd971463796e1d71674a61bb24859d5','freeze')
+          and local.git('rev-parse','HEAD^')==local.git('rev-parse','746e6720'),'version or checkout')
+    check(sha(alg.HERE/'freeze.json')=='11854a02d548053bc0d5a446806b010eecd971463796e1d71674a61bb24859d5','freeze')
     verify()
     rows=json.loads((alg.HERE/'panels.json').read_text())['panels'][2:12]
     # All ten primary panels first. Independent supplemental block follows.
